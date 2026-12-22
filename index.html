@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBA Props</title>
+<style>
+  :root { --bg:#0f1419; --panel:#171e26; --line:#26303b; --text:#e6edf3; --mute:#8b98a5; --green:#3fb950;
+          --red:#f85149; --amber:#d29922; --blue:#58a6ff; --chip:#1f2a35; }
+  @media (prefers-color-scheme: light) {
+    :root { --bg:#f6f8fa; --panel:#ffffff; --line:#d8dee4; --text:#1f2328; --mute:#59636e; --chip:#eef1f4; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--text); }
+  header { padding:14px 16px 0; max-width:1000px; margin:auto; }
+  h1 { font-size:20px; margin:0 0 2px; } .sub { color:var(--mute); font-size:13px; }
+  nav { display:flex; gap:4px; overflow-x:auto; margin-top:12px; border-bottom:1px solid var(--line); }
+  nav button { background:none; border:0; color:var(--mute); padding:9px 12px; font:inherit; cursor:pointer; border-bottom:2px solid transparent; white-space:nowrap; }
+  nav button.on { color:var(--text); border-bottom-color:var(--blue); }
+  main { max-width:1000px; margin:auto; padding:14px 16px 60px; }
+  .banner { border:1px solid var(--line); background:var(--panel); border-radius:10px; padding:12px 14px; margin-bottom:14px; }
+  .banner b.paper { color:var(--amber); } .banner b.live { color:var(--green); }
+  .bars { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-top:10px; }
+  .bar { height:8px; background:var(--chip); border-radius:5px; overflow:hidden; margin-top:4px; }
+  .bar i { display:block; height:100%; background:var(--blue); }
+  .card { border:1px solid var(--line); background:var(--panel); border-radius:10px; padding:12px 14px; margin-bottom:10px; }
+  .card.faded { opacity:.55; }
+  .row { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; align-items:baseline; }
+  .big { font-size:18px; font-weight:650; }
+  .mute { color:var(--mute); font-size:13px; }
+  .chip { display:inline-block; background:var(--chip); border-radius:999px; padding:1px 9px; font-size:12px; margin:4px 4px 0 0; }
+  .tag { font-size:11px; font-weight:700; padding:2px 7px; border-radius:5px; }
+  .tag.paper { background:rgba(210,153,34,.18); color:var(--amber); } .tag.drop { background:rgba(248,81,73,.18); color:var(--red); } .tag.live { background:rgba(63,185,80,.18); color:var(--green); }
+  .W { color:var(--green); font-weight:600; } .L { color:var(--red); font-weight:600; }
+  .pos { color:var(--green); } .neg { color:var(--red); }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:7px 6px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--mute); font-weight:500; font-size:12px; }
+  .scroll { overflow-x:auto; }
+  .btn { background:var(--chip); color:var(--text); border:1px solid var(--line); border-radius:7px; padding:6px 11px; font:inherit; font-size:13px; cursor:pointer; }
+  .btn.pri { background:var(--blue); color:#fff; border-color:var(--blue); }
+  .btns { margin-top:9px; display:flex; gap:6px; flex-wrap:wrap; }
+  input, select { background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:7px; padding:7px 9px; font:inherit; width:100%; }
+  label { display:block; margin:10px 0 4px; font-size:13px; color:var(--mute); }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; }
+  .stat { border:1px solid var(--line); background:var(--panel); border-radius:10px; padding:10px 12px; }
+  .stat .v { font-size:20px; font-weight:650; } .stat .k { color:var(--mute); font-size:12px; }
+  .empty { color:var(--mute); padding:20px 4px; }
+  h2 { font-size:16px; margin:20px 0 8px; }
+  .flag { margin-top:6px; color:var(--amber); font-size:14px; }
+  .hide { display:none; }
+  dialog { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:12px; max-width:360px; width:92%; }
+  dialog::backdrop { background:rgba(0,0,0,.5); }
+  code { background:var(--chip); padding:1px 5px; border-radius:4px; font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🏀 NBA Props · paper tracker</h1>
+  <div class="sub" id="updated">Loading…</div>
+  <nav id="tabs">
+    <button data-t="plays" class="on">Plays</button>
+    <button data-t="games">All props</button>
+    <button data-t="tracker">Tracker</button>
+    <button data-t="mine">My bets</button>
+    <button data-t="settings">Settings</button>
+    <button data-t="how">How it works</button>
+  </nav>
+</header>
+<main>
+  <section id="t-plays"></section>
+  <section id="t-games" class="hide"></section>
+  <section id="t-tracker" class="hide"></section>
+  <section id="t-mine" class="hide"></section>
+  <section id="t-settings" class="hide"></section>
+  <section id="t-how" class="hide"></section>
+</main>
+
+<dialog id="dlg"><form method="dialog" id="dlgform"></form></dialog>
+
+<script>
+const KEY = "nba-props-v1";
+let S = load();                 // {bets:{}, skips:{}, settings:{}}
+let D = null;                   // site.json
+
+function load() {
+  try { return Object.assign({bets:{}, skips:{}, settings:{unit:10}}, JSON.parse(localStorage.getItem(KEY) || "{}")); }
+  catch (e) { return {bets:{}, skips:{}, settings:{unit:10}}; }
+}
+function save(sync = true) {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {}
+  if (sync) pushSync();
+}
+
+const $ = s => document.querySelector(s);
+const am = a => a == null ? "—" : (a > 0 ? "+" + Math.round(a) : String(Math.round(a)));
+const pct = (x, d = 1) => x == null ? "—" : (x * 100).toFixed(d) + "%";
+const spct = (x, d = 1) => x == null ? "—" : (x >= 0 ? "+" : "") + (x * 100).toFixed(d) + "%";
+const units = u => (u >= 0 ? "+" : "") + u.toFixed(2) + "u";
+const money = u => { const v = u * (S.settings.unit || 10); return (v >= 0 ? "+$" : "−$") + Math.abs(v).toFixed(0); };
+const ct = iso => new Date(iso).toLocaleString("en-US", {timeZone: "America/Chicago", weekday: "short", hour: "numeric", minute: "2-digit"});
+const ctDate = iso => new Date(iso).toLocaleDateString("en-US", {timeZone: "America/Chicago", month: "short", day: "numeric"});
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const profitAt = (price, won) => won ? (price > 0 ? price / 100 : 100 / -price) : -1;
+
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#tabs button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll("main section").forEach(s => s.classList.toggle("hide", s.id !== "t-" + b.dataset.t));
+});
+
+async function fetchData() {
+  const r = await fetch("data/site.json?t=" + Date.now(), {cache: "no-store"});
+  if (!r.ok) throw new Error("data/site.json not found yet — run the workflow once");
+  return r.json();
+}
+
+async function refreshView() {
+  try { D = await fetchData(); }
+  catch (e) { $("#updated").textContent = e.message; renderSettings(); renderHow(); return; }
+  const late = (Date.now() - new Date(D.updated)) / 36e5 > 14;
+  $("#updated").innerHTML = `Updated ${ct(D.updated)} CT · box scores through ${esc(D.box_latest)} · DraftKings prices` + (late ? ` · <b class="neg">data is old, tap ↻ in Settings</b>` : "");
+  renderPlays(); renderGames(); renderTracker(); renderMine(); renderSettings(); renderHow();
+}
+const MKS = () => Object.keys(D.rules), what = (p, line) => `${esc(p.name)} U${line} ${esc(D.short[p.market])}`;
+const vtag = v => `<span class="tag ${v === "PASSED" ? "live" : v === "DROP" ? "drop" : "paper"}">${v}</span>`;
+const started = p => new Date(p.start) <= new Date();
+
+// ---------- Plays ----------
+function banner() {
+  const one = mk => { const t = D.status[mk], tr = t.tracker, n = Math.min(1, tr.bets / t.track_min);
+    return `<div>${vtag(t.verdict)} <b>${esc(D.label[mk])}</b>
+      <div class="mute">Tracker: <b>${tr.bets}</b> of ${t.track_min} plays · ${tr.bets ? spct(tr.roi) : "no results yet"}</div><div class="bar"><i style="width:${n * 100}%"></i></div></div>`; };
+  return (D.warnings || []).map(w => `<div class="banner"><b class="paper">⚠ ${esc(w)}</b></div>`).join("") + `<div class="banner"><b class="paper">Paper only.</b> <span class="mute">None of these is proven. Save bets here to track them, not to stake them.</span><div class="bars">${MKS().map(one).join("")}</div></div>`;
+}
+function playCard(p) {
+  const key = p.key, saved = S.bets[key], skipped = S.skips[key], l = p.last, f = p.first, faded = p.status === "faded", other = p.dup ? D.plays.find(x => x.game_id === p.game_id && x.player_id === p.player_id && !x.dup && x.status === "play") : null;
+  const moved = f.price !== l.price || f.line !== l.line ? ` <span class="mute">(first U${f.line} ${esc(f.price)})</span>` : "";
+  return `<div class="card ${faded ? "faded" : ""}">
+    <div class="row"><div class="big">${what(p, l.line)} ${esc(l.price)}${moved}</div><div><span class="tag paper">PAPER</span> <span class="mute">1u</span></div></div>
+    <div class="mute">${esc(p.game)} · ${ct(p.start)} CT · DraftKings</div>
+    ${faded ? `<div style="margin-top:6px"><b>Edge is gone.</b> Don't bet it.</div>` : `<div style="margin-top:6px">EV <b>${spct(l.ev)}</b> · projection <b>${l.mu.toFixed(1)}</b> · under hits ${pct(l.p_under)} vs. ${pct(l.q_under)} in the line</div>
+    <div style="margin-top:6px"><b>Bet U${l.line} at ${esc(l.bet_at)} or better</b></div>
+    <div>${l.alts.map(a => `<span class="chip">Different line? U${a.line} at ${esc(a.bet_at)} or better</span>`).join("")}</div>${(p.flags || []).map(f => `<div class="flag">⚠ ${esc(f)}.</div>`).join("")}${p.dup ? `<div class="flag">Same player as his ${other ? esc(D.short[other.market]) : "other"} play. Take only one.</div>` : ""}`}
+    ${!faded || saved ? `<div class="btns">${saved ? `<span class="chip">✅ Saved U${saved.line} at ${am(saved.price)}${saved.book ? " · " + esc(saved.book) : ""}</span><button class="btn" onclick="unsave('${key}')">Undo</button>`
+      : skipped ? `<span class="chip">Skipped: ${esc(skipped.reason)}</span><button class="btn" onclick="unskip('${key}')">Undo</button>`
+      : `<button class="btn pri" onclick="saveBet('${key}')">Save bet</button><button class="btn" onclick="skipBet('${key}')">Skip…</button>`}</div>` : ""}</div>`;
+}
+function renderPlays() {
+  const t = D.plays.filter(p => p.date === D.today), up = t.filter(p => !started(p)), by = s => up.filter(p => p.status === s).sort((a, b) => b.last.ev - a.last.ev);
+  const on = t.filter(p => started(p) && p.status === "play"), pl = by("play"), fd = by("faded");
+  $("#t-plays").innerHTML = banner() + (D.out && D.out.length ? `<p class="mute">Counted as out tonight: ${esc(D.out.join(", "))}.</p>` : "") + (pl.length ? `<p class="mute">${pl.length} play${pl.length === 1 ? "" : "s"}, biggest edge first.</p>` + pl.map(playCard).join("") : `<div class="empty">No plays right now. Prices are checked every 30 minutes from about 8 AM to 10:55 PM CT. After October, most nights have 0–3 plays.</div>`)
+    + (on.length ? `<h2>Game started</h2>` + on.map(p => `<div class="card"><b>${what(p, p.last.line)} ${esc(p.last.price)}</b> <span class="mute">${esc(p.game)}${S.bets[p.key] ? " · ✅ saved" : ""}</span></div>`).join("") : "")
+    + (fd.length ? `<h2>Faded (don't bet)</h2>` + fd.map(playCard).join("") : "");
+}
+
+// ---------- All props ----------
+function renderGames() {
+  if (!D.props.length) { $("#t-games").innerHTML = `<div class="empty">No blocks, points + rebounds or threes props priced yet for ${D.games.length} game${D.games.length === 1 ? "" : "s"} today.</div>`; return; }
+  $("#t-games").innerHTML = `<div class="scroll"><table><tr><th>Player</th><th>Under</th><th>Price</th><th>Proj.</th><th>Under %<br>model / line</th><th>EV</th><th>Bet at</th></tr>` + D.props.map(r =>
+    `<tr><td><b>${esc(r.name)}</b> <span class="mute">${esc(r.team)}</span><br><span class="mute">${esc(r.game)} · ${ct(r.start)}</span></td><td>${r.line} ${esc(D.short[r.market])}</td><td>${am(r.dec >= 2 ? (r.dec - 1) * 100 : -100 / (r.dec - 1))}</td>
+     <td>${r.mu.toFixed(1)}</td><td>${pct(r.p_under, 0)} / ${pct(r.q_under, 0)}</td><td class="${r.ev >= D.rules[r.market].ev ? "pos" : ""}">${spct(r.ev)}</td><td>${esc(r.bet_at)}</td></tr>`).join("") + `</table></div>
+    <p class="mute">Unders only. A play needs EV ≥ 3% at DraftKings' price.${D.unmatched.length ? " Not priced (new or unmatched players): " + esc(D.unmatched.join(", ")) + "." : ""}</p>`;
+}
+
+// ---------- Tracker ----------
+function statBox(k, v) { return `<div class="stat"><div class="v">${v}</div><div class="k">${k}</div></div>`; }
+const rec = s => !s || !(s.n ?? s.bets) ? "—" : `${s.n ?? s.bets} bets · ${spct(s.roi)}${s.se ? " ± " + (s.se * 100).toFixed(1) : ""}`;
+function renderTracker() {
+  const done = D.plays.filter(p => p.counted && p.result), T = D.status.total, t = T.tracker, ks = MKS(), row = (n, f) => `<tr><td>${n}</td>${ks.map(k => `<td>${f(D.status[k], k)}</td>`).join("")}<td>${f(T, null)}</td></tr>`;
+  let h = `<div class="grid2">${statBox("Record", `${t.w}-${t.l}`)}${statBox("Units", units(t.units))}${statBox("ROI", t.bets ? spct(t.roi) : "—")}</div>
+  <h2>Keep or drop?</h2><div class="scroll"><table><tr><th></th>${ks.map(k => `<th>${esc(D.label[k])}</th>`).join("")}<th>All (one per player)</th></tr>
+  ${row("Verdict", s => s.verdict ? vtag(s.verdict) : "")}${row("<b>Live tracker</b>", s => `<b>${rec(s.tracker)}</b>`)}${row("Plays until judged", s => s.track_min ? Math.max(0, s.track_min - s.tracker.bets) : "")}
+  ${row("Backtest, DraftKings", s => rec(s.base.dk))}${row("Backtest, ESPN BET", s => rec(s.base.espnbet))}${row("DraftKings backtest + tracker", s => s.pooled ? `${rec(s.pooled)} · z ${s.pooled.z.toFixed(2)}` : "")}</table></div>
+  <p class="mute">Judged at ${ks.map(k => `${D.rules[k].track} graded plays (${D.short[k]})`).join(", ")}. <b>DROP</b>: the tracker lost money. <b>PASSED</b>: it made money and the last row reaches z ≥ ${D.z_min.toFixed(1)}. <b>UNPROVEN</b>: it made money, but z is still short. ± is one standard error: a true edge of zero often lands that far away.</p>
+  <h2>Do bigger edges pay more?</h2><div class="scroll"><table><tr><th></th>${ks.map(k => `<th>${esc(D.label[k])}</th>`).join("")}</tr>
+  ${[["Tracker, EV 3–5%", s => s.small], ["Tracker, EV 5%+", s => s.big], ["Backtest, EV 3–5%", s => s.base.small.all], ["Backtest, EV 5%+", s => s.base.big.all]].map(([n, f]) => `<tr><td>${n}</td>${ks.map(k => `<td>${rec(f(D.status[k]))}</td>`).join("")}</tr>`).join("")}</table></div>
+  <p class="mute">In the backtest, nearly all of the blocks profit came from the smaller edges. That's odd for a real edge, so watch it here.</p>`;
+  const m = Object.entries(D.monthly || {});
+  if (m.length) h += `<h2>By month</h2><table><tr><th>Month</th><th>Record</th><th>Units</th><th>ROI</th></tr>` + m.map(([k, s]) => `<tr><td>${k}</td><td>${s.w}-${s.l}</td><td class="${s.units >= 0 ? "pos" : "neg"}">${units(s.units)}</td><td>${spct(s.roi)}</td></tr>`).join("") + `</table>`;
+  h += `<h2>Graded plays</h2>` + (done.length ? `<div class="scroll"><table><tr><th>Date</th><th>Play</th><th>Price</th><th>Actual</th><th>Result</th></tr>` + done.map(p => `<tr><td>${ctDate(p.start)}</td><td>${what(p, p.last.line)}<br><span class="mute">${esc(p.game)}</span></td><td>${esc(p.last.price)}</td>
+    <td>${p.actual ?? esc(p.note || "—")}${p.dup ? "<br><span class='mute'>2nd play on him</span>" : ""}</td><td class="${p.result}">${p.result === "V" ? "Void" : p.result + " " + units(p.profit)}</td></tr>`).join("") + `</table></div>` : `<div class="empty">Nothing graded yet. Results appear the next morning.</div>`);
+  const z = D.plays.filter(p => p.counted === false && ["W", "L"].includes(p.result));
+  if (z.length) h += `<p class="mute">Faded, not counted: ${z.length} plays, ${units(z.reduce((x, p) => x + p.profit, 0))}.</p>`;
+  $("#t-tracker").innerHTML = h;
+}
+
+// ---------- My bets (graded at your own line and price) ----------
+function mine(b, p) { if (!p || !p.result) return null; if (p.actual == null || p.actual === b.line) return {r: "V", u: 0}; const w = p.actual < b.line; return {r: w ? "W" : "L", u: profitAt(b.price, w)}; }
+function renderMine() {
+  const all = Object.fromEntries(D.plays.map(p => [p.key, p]));
+  for (const [k, b] of Object.entries(S.bets)) if (all[k] && (all[k].result && !(b.p || {}).result)) { b.p = all[k]; b.ts = new Date().toISOString(); save(); }     // keep results after they leave the site file
+  const rows = Object.entries(S.bets).map(([k, b]) => ({k, b, p: all[k] || b.p})).sort((x, y) => ((y.p || {}).start || "").localeCompare((x.p || {}).start || "")); let w = 0, l = 0, u = 0;
+  const body = rows.map(({k, b, p}) => { const g = mine(b, p); if (g) { u += g.u; g.r === "W" ? w++ : g.r === "L" ? l++ : 0; }
+    return `<tr><td>${p ? ctDate(p.start) : "—"}</td><td>${p ? what(p, b.line) : esc(k)}<br><span class="mute">${esc(p ? p.game : "")}</span></td><td>${am(b.price)}${b.book ? "<br><span class='mute'>" + esc(b.book) + "</span>" : ""}</td><td class="${g ? g.r : ""}">${g ? (g.r === "V" ? "Void" : g.r + " " + units(g.u)) : "open"}</td><td><button class="btn" onclick="unsave('${k}')">✕</button></td></tr>`; }).join("");
+  const sk = Object.entries(S.skips).map(([k, s]) => ({s, p: all[k]})).filter(x => x.p), gr = sk.filter(x => x.p.result);
+  $("#t-mine").innerHTML = `<div class="grid2">${statBox("My record", `${w}-${l}`)}${statBox("Units", units(u))}${statBox("At $" + (S.settings.unit || 10) + "/unit", money(u))}</div><h2>Saved bets</h2>`
+    + (rows.length ? `<div class="scroll"><table><tr><th>Date</th><th>Bet</th><th>Your price</th><th>Result</th><th></th></tr>${body}</table></div>` : `<div class="empty">Tap <b>Save bet</b> on a play to track it at your own line and price.</div>`)
+    + `<h2>Skipped</h2>` + (sk.length ? `<p class="mute">${sk.length} skipped. The ${gr.length} graded ones would have been ${units(gr.reduce((a, x) => a + x.p.profit, 0))}.</p>` : `<div class="empty">None.</div>`);
+}
+
+// ---------- save / skip ----------
+const findPlay = key => D.plays.find(p => p.key === key), BOOKS = ["DraftKings", "FanDuel", "BetMGM", "Caesars", "theScore", "Fanatics", "bet365"];
+function saveBet(key) {
+  const p = findPlay(key);
+  dialog(`<h3 style="margin-top:0">Save ${esc(p.name)} under</h3><label>Your line</label><input id="f-line" value="${p.last.line}" inputmode="decimal"><label>Your price</label><input id="f-price" value="${esc(p.last.price)}">
+    <label>Book</label><select id="f-book">${BOOKS.map(b => `<option>${b}</option>`).join("")}</select>
+    <p class="mute">Bet only U${p.last.line} at ${esc(p.last.bet_at)} or better${p.last.alts.map(a => `, U${a.line} at ${esc(a.bet_at)}`).join("")}.</p>
+    <div class="btns"><button class="btn pri" value="ok">Save</button><button class="btn" value="cancel">Cancel</button></div>`,
+    () => { const pr = parseFloat($("#f-price").value.replace("+", "")), ln = parseFloat($("#f-line").value);
+      if (!isFinite(pr) || Math.abs(pr) < 100 || !(ln > 0)) { alertMsg("Enter a line like 1.5 and American odds like -115 or +130."); return; }
+      S.bets[key] = {price: pr, line: ln, book: $("#f-book").value, p, ts: new Date().toISOString()}; delete S.skips[key]; save(); refreshLocal(); });
+}
+function skipBet(key) {
+  dialog(`<h3 style="margin-top:0">Skip this play</h3><label>Reason</label><select id="f-reason"><option>Couldn't find the price</option><option>Player questionable or out</option><option>Injury / lineup news</option><option>Gut feel</option><option>Too many plays tonight</option><option>Other</option></select>
+    <div class="btns"><button class="btn pri" value="ok">Skip</button><button class="btn" value="cancel">Cancel</button></div>`, () => { S.skips[key] = {reason: $("#f-reason").value, ts: new Date().toISOString()}; save(); refreshLocal(); });
+}
+function unsave(key) { S.skips[key] && delete S.skips[key]; delete S.bets[key]; save(); refreshLocal(); }
+function unskip(key) { delete S.skips[key]; save(); refreshLocal(); }
+function refreshLocal() { renderPlays(); renderMine(); }
+function dialog(html, onOk) { const d = $("#dlg"); $("#dlgform").innerHTML = html; d.returnValue = ""; d.showModal(); d.onclose = () => { if (d.returnValue === "ok") onOk(); }; }
+function alertMsg(m) { dialog(`<p>${esc(m)}</p><div class="btns"><button class="btn" value="cancel">OK</button></div>`, () => {}); }
+
+// ---------- settings: unit, sync (gist), refresh (workflow) ----------
+function repoGuess() {
+  const m = location.hostname.match(/^([^.]+)\.github\.io$/);
+  const path = location.pathname.split("/").filter(Boolean)[0];
+  return m && path ? `${m[1]}/${path}` : "";
+}
+function renderSettings() {
+  const s = S.settings;
+  $("#t-settings").innerHTML = `
+  <div class="card"><b>Unit size</b><label>Dollars per 1u</label><input id="s-unit" type="number" value="${s.unit || 10}"></div>
+  <div class="card"><b>Cross-device sync</b><p class="mute">Saves your bets and skips to a private GitHub gist. Token needs <i>Gists: Read and write</i>.</p>
+    <label>GitHub token</label><input id="s-token" type="password" value="${esc(s.token || "")}" placeholder="github_pat_…">
+    <div class="btns"><button class="btn pri" onclick="saveSettings(true)">Save &amp; sync now</button></div><div class="mute" id="s-sync">${esc(s.syncMsg || "")}</div></div>
+  <div class="card"><b>↻ Refresh lines now</b><p class="mute">Runs the update workflow right away (normally every 30 minutes). The token from your other models works if you add this repo to it. It needs <i>Actions: Read and write</i> on this repo.</p>
+    <label>Repository (owner/name)</label><input id="s-repo" value="${esc(s.repo || repoGuess())}">
+    <div class="btns"><button class="btn pri" onclick="runRefresh()">↻ Refresh now</button></div><div class="mute" id="s-ref"></div></div>`;
+  $("#s-unit").onchange = () => { S.settings.unit = parseFloat($("#s-unit").value) || 10; save(false); renderMine(); };
+}
+function saveSettings(doSync) {
+  S.settings.token = $("#s-token").value.trim(); S.settings.repo = $("#s-repo").value.trim();
+  save(false); if (doSync) pullSync(true);
+}
+const GH = (path, opt = {}) => fetch("https://api.github.com" + path, Object.assign({}, opt, {
+  headers: Object.assign({"Authorization": "Bearer " + S.settings.token, "Accept": "application/vnd.github+json"}, opt.headers || {})}));
+async function findGist() {
+  if (S.settings.gist) return S.settings.gist;
+  const r = await GH("/gists?per_page=100"); if (!r.ok) throw new Error("token rejected (" + r.status + ")");
+  const g = (await r.json()).find(x => x.files && x.files["nba-props-sync.json"]);
+  if (g) { S.settings.gist = g.id; return g.id; }
+  const c = await GH("/gists", {method: "POST", body: JSON.stringify({description: "nba-props sync", public: false,
+    files: {"nba-props-sync.json": {content: JSON.stringify({bets: {}, skips: {}})}}})});
+  if (!c.ok) throw new Error("couldn't create gist (" + c.status + ")");
+  S.settings.gist = (await c.json()).id; return S.settings.gist;
+}
+function merge(a, b) {           // newest timestamp wins per key
+  const out = Object.assign({}, a);
+  for (const [k, v] of Object.entries(b || {})) if (!out[k] || (v.ts || "") > (out[k].ts || "")) out[k] = v;
+  return out;
+}
+async function pullSync(push) {
+  if (!S.settings.token) return;
+  try {
+    const id = await findGist(); const r = await GH("/gists/" + id); const g = await r.json();
+    const remote = JSON.parse(g.files["nba-props-sync.json"].content || "{}");
+    S.bets = merge(S.bets, remote.bets); S.skips = merge(S.skips, remote.skips);
+    for (const k of Object.keys(S.bets)) if (S.skips[k] && (S.skips[k].ts || "") > (S.bets[k].ts || "")) delete S.bets[k];
+    S.settings.syncMsg = "Synced " + new Date().toLocaleTimeString(); save(false);
+    if (push) await pushSync(); if (D) refreshLocal();
+  } catch (e) { S.settings.syncMsg = "Sync failed: " + e.message; save(false); }
+  const el = $("#s-sync"); if (el) el.textContent = S.settings.syncMsg;
+}
+let pushTimer = null;
+function pushSync() {
+  if (!S.settings.token) return;
+  clearTimeout(pushTimer);
+  pushTimer = setTimeout(async () => {
+    try { const id = await findGist();
+      await GH("/gists/" + id, {method: "PATCH", body: JSON.stringify({files: {"nba-props-sync.json": {content: JSON.stringify({bets: S.bets, skips: S.skips})}}})});
+    } catch (e) {}
+  }, 800);
+}
+async function runRefresh() {
+  saveSettings(false);
+  const el = $("#s-ref"), repo = S.settings.repo;
+  if (!S.settings.token || !repo) { el.textContent = "Add a token and the repository first."; return; }
+  el.textContent = "Starting…";
+  const r = await GH(`/repos/${repo}/actions/workflows/live.yml/dispatches`, {method: "POST", body: JSON.stringify({ref: "main"})});
+  if (r.status !== 204) { el.textContent = `GitHub said ${r.status}. Check the token has Actions: Read and write on ${repo}.`; return; }
+  const before = D ? D.updated : null; el.textContent = "Running… the page reloads when new data lands (usually 1–3 minutes).";
+  for (let i = 0; i < 18; i++) {
+    await new Promise(r => setTimeout(r, 15000));
+    try { const d = await fetchData(); if (d.updated !== before) { el.textContent = "Done."; refreshView(); return; } } catch (e) {}
+  }
+  el.textContent = "Still running. Check the Actions tab.";
+}
+
+// ---------- how it works ----------
+function renderHow() {
+  const w = k => D && D.anchors ? Math.round(D.anchors[k][1] * 100) + "%" : "…";
+  $("#t-how").innerHTML = `<div class="card"><p>Three unders on trial: <b>blocks, points + rebounds and threes</b>. Blocks passed the backtest but look fragile. The other two came close. This site finds out which ones hold up.</p>
+  <ul><li><b>Projection:</b> expected minutes, per-minute rate, opponent, pace, rest and teammates out, from games before today.</li>
+  <li><b>Anchor:</b> DraftKings' no-vig line, moved part of the way toward the projection (blocks ${w("blk")}, points + rebounds ${w("pr")}, threes ${w("tpm")}). Refitted on the 1st of each month.</li>
+  <li><b>Play:</b> EV ≥ 3% at DraftKings' price, 1u. Every play counts in its own market. The combined record counts one per player.</li>
+  <li><b>Injuries:</b> players listed Out or Doubtful are removed and their teammates' projections change. Questionable ones are flagged for you to confirm. If ESPN's injury report fails, plays are held.</li></ul>
+  <p class="mute">Graded at the last DraftKings price seen before tip-off. If a player doesn't play, it's void. For entertainment and research, not financial advice.</p></div>`;
+}
+
+refreshView();
+pullSync(false);
+setInterval(refreshView, 5 * 60 * 1000);
+</script>
+</body>
+</html>
