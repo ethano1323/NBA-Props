@@ -1,0 +1,760 @@
+{
+"updated": "2026-12-21T23:07-06:00",
+"today": "2026-12-22",
+"box_latest": "2026-12-20",
+"warnings": [],
+"unmatched": [],
+"rules": {
+"blk": {
+"ev": 0.03,
+"track": 100
+},
+"pr": {
+"ev": 0.03,
+"track": 50
+},
+"tpm": {
+"ev": 0.03,
+"track": 50
+}
+},
+"label": {
+"blk": "Blocks",
+"pr": "Points + rebounds",
+"tpm": "Threes"
+},
+"short": {
+"blk": "blocks",
+"pr": "pts + reb",
+"tpm": "threes"
+},
+"z_min": 2.0,
+"status": {
+"blk": {
+"verdict": "TESTING",
+"tracker": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"small": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"big": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"track_min": 100,
+"pooled": {
+"bets": 139,
+"roi": 0.09246339179964126,
+"se": 0.08462487893051555,
+"z": 1.0926265770561612
+},
+"base": {
+"all": {
+"n": 1327,
+"roi": 0.08904275482500423,
+"se": 0.027310046493719087,
+"z": 3.2604395179438
+},
+"espnbet": {
+"n": 1188,
+"roi": 0.08864252878167547,
+"se": 0.028853449175629875,
+"z": 3.0721640328721773
+},
+"dk": {
+"n": 139,
+"roi": 0.09246339179964126,
+"se": 0.08462487893051555,
+"z": 1.0926265770561612
+},
+"small": {
+"all": {
+"n": 545,
+"roi": 0.18669226367295252,
+"se": 0.040946594314711426,
+"z": 4.559408829903031
+},
+"espnbet": {
+"n": 483,
+"roi": 0.18404558870108825,
+"se": 0.04347524678892244,
+"z": 4.2333420117119
+},
+"dk": {
+"n": 62,
+"roi": 0.20731071546989502,
+"se": 0.12195060705001862,
+"z": 1.699956404356934
+}
+},
+"big": {
+"all": {
+"n": 782,
+"roi": 0.020987790218697556,
+"se": 0.03506098189392316,
+"z": 0.5986081702502234
+},
+"espnbet": {
+"n": 705,
+"roi": 0.023281283475184173,
+"se": 0.036933630309706006,
+"z": 0.6303545922769999
+},
+"dk": {
+"n": 77,
+"roi": -1.1076610173414875e-05,
+"se": 0.1115165107867576,
+"z": -9.932708704091021e-05
+}
+}
+}
+},
+"pr": {
+"verdict": "TESTING",
+"tracker": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"small": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"big": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"track_min": 50,
+"pooled": {
+"bets": 77,
+"roi": 0.04919195137387571,
+"se": 0.09430715253734628,
+"z": 0.5216142153628842
+},
+"base": {
+"all": {
+"n": 297,
+"roi": 0.08856305518472644,
+"se": 0.053516459642296704,
+"z": 1.6548750753820547
+},
+"espnbet": {
+"n": 220,
+"roi": 0.1023429415185242,
+"se": 0.0642080105342786,
+"z": 1.5939279330868938
+},
+"dk": {
+"n": 77,
+"roi": 0.04919195137387571,
+"se": 0.09430715253734628,
+"z": 0.5216142153628842
+},
+"small": {
+"all": {
+"n": 149,
+"roi": 0.07039040227444254,
+"se": 0.0770321112485996,
+"z": 0.9137799955563622
+},
+"espnbet": {
+"n": 104,
+"roi": 0.12313149755810639,
+"se": 0.09395422335402676,
+"z": 1.3105477663748804
+},
+"dk": {
+"n": 45,
+"roi": -0.05150012904780274,
+"se": 0.13187083217492873,
+"z": -0.3905346481736538
+}
+},
+"big": {
+"all": {
+"n": 148,
+"roi": 0.10685849629035009,
+"se": 0.07307897586166849,
+"z": 1.4622330845553035
+},
+"espnbet": {
+"n": 116,
+"roi": 0.08370492575889878,
+"se": 0.08457197258951699,
+"z": 0.9897478230190213
+},
+"dk": {
+"n": 32,
+"roi": 0.19079018946686105,
+"se": 0.1426363445140996,
+"z": 1.33759870330946
+}
+}
+}
+},
+"tpm": {
+"verdict": "TESTING",
+"tracker": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"small": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"big": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"track_min": 50,
+"pooled": {
+"bets": 83,
+"roi": 0.13860778871898868,
+"se": 0.11838785399627313,
+"z": 1.1707939965137983
+},
+"base": {
+"all": {
+"n": 648,
+"roi": 0.05716812265026208,
+"se": 0.039883163406276685,
+"z": 1.4333898760213475
+},
+"espnbet": {
+"n": 565,
+"roi": 0.045204419493263294,
+"se": 0.04231373712328405,
+"z": 1.0683154589148447
+},
+"dk": {
+"n": 83,
+"roi": 0.13860778871898868,
+"se": 0.11838785399627313,
+"z": 1.1707939965137983
+},
+"small": {
+"all": {
+"n": 367,
+"roi": 0.07026654692805204,
+"se": 0.053131244321294624,
+"z": 1.3225089648406692
+},
+"espnbet": {
+"n": 325,
+"roi": 0.06288265737384076,
+"se": 0.056010733462296944,
+"z": 1.1226894112388224
+},
+"dk": {
+"n": 42,
+"roi": 0.12740378752611553,
+"se": 0.16641869906137496,
+"z": 0.7655617322133327
+}
+},
+"big": {
+"all": {
+"n": 281,
+"roi": 0.04006092795293495,
+"se": 0.06158547821961616,
+"z": 0.6504930888102575
+},
+"espnbet": {
+"n": 240,
+"roi": 0.02126513902998132,
+"se": 0.06654981450738884,
+"z": 0.31953716456445286
+},
+"dk": {
+"n": 41,
+"roi": 0.15008505823363918,
+"se": 0.16152734498599897,
+"z": 0.9291619214483369
+}
+}
+}
+},
+"total": {
+"tracker": {
+"bets": 0,
+"w": 0,
+"l": 0,
+"units": 0.0,
+"roi": null,
+"se": null
+},
+"base": {
+"all": {
+"n": 2107,
+"roi": 0.08532425736643655,
+"se": 0.021230506014666094,
+"z": 4.018946006632828
+},
+"espnbet": {
+"n": 1849,
+"roi": 0.08561290917348892,
+"se": 0.022855703621259774,
+"z": 3.745800636557697
+},
+"dk": {
+"n": 258,
+"roi": 0.08325558608256123,
+"se": 0.05685004132736115,
+"z": 1.4644771426488208
+}
+}
+}
+},
+"model_month": "2026-12",
+"anchors": {
+"blk": [
+-0.008451921934984428,
+0.48584386662122625
+],
+"pr": [
+-0.046257659364087114,
+0.12115939692678254
+],
+"tpm": [
+-0.02132771988914322,
+0.20942935834891968
+]
+},
+"out": [
+"Ajay Mitchell",
+"Alex Caruso",
+"Cade Cunningham",
+"Cason Wallace",
+"Chet Holmgren",
+"De'Anthony Melton",
+"Jalen Duren",
+"Jalen Williams",
+"Jamir Watkins",
+"Jimmy Butler III",
+"Justin Champagnie",
+"Kawhi Leonard",
+"Kristaps Porzingis",
+"Kyrie Irving",
+"Moses Moody",
+"P.J. Washington",
+"Scottie Barnes",
+"Taurean Prince"
+],
+"games": [
+{
+"id": 401910169,
+"start": "2026-12-23T00:00Z",
+"away": "TOR",
+"home": "WSH"
+},
+{
+"id": 401910170,
+"start": "2026-12-23T01:00Z",
+"away": "DET",
+"home": "OKC"
+},
+{
+"id": 401910171,
+"start": "2026-12-23T03:30Z",
+"away": "DAL",
+"home": "GS"
+}
+],
+"props": [
+{
+"mu": 7.831517648542562,
+"q_under": 0.47062398703403563,
+"p_under": 0.4954410408024037,
+"ev": -0.014023275234820387,
+"bet_at": "+108",
+"alts": [
+{
+"line": 7.5,
+"bet_at": "+141"
+},
+{
+"line": 9.5,
+"bet_at": "-121"
+}
+],
+"key": "401910169:pr:5104155",
+"game_id": 401910169,
+"player_id": 5104155,
+"name": "Bilal Coulibaly",
+"market": "pr",
+"line": 8.5,
+"dec": 1.99009900990099,
+"updated": "2026-12-22T07:48Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 22.826583863754617,
+"q_under": 0.5040451438048623,
+"p_under": 0.5268474873570198,
+"ev": -0.0228555149019376,
+"bet_at": "-105",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+115"
+},
+{
+"line": 25.5,
+"bet_at": "-126"
+}
+],
+"key": "401910169:pr:5142718",
+"game_id": 401910169,
+"player_id": 5142718,
+"name": "AJ Dybantsa",
+"market": "pr",
+"line": 24.5,
+"dec": 1.8547008547008548,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 1.9566111387573024,
+"q_under": 0.39239526914999445,
+"p_under": 0.40756343317404,
+"ev": -0.02592339471404459,
+"bet_at": "+153",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+562"
+},
+{
+"line": 2.5,
+"bet_at": "-173"
+}
+],
+"key": "401910169:tpm:5174563",
+"game_id": 401910169,
+"player_id": 5174563,
+"name": "Kyshawn George",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.3899999999999997,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 19.159601290325124,
+"q_under": 0.48581617766250607,
+"p_under": 0.5034182783248182,
+"ev": -0.030453686189238938,
+"bet_at": "+105",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+127"
+},
+{
+"line": 20.5,
+"bet_at": "-116"
+}
+],
+"key": "401910169:pr:5174563",
+"game_id": 401910169,
+"player_id": 5174563,
+"name": "Kyshawn George",
+"market": "pr",
+"line": 19.5,
+"dec": 1.925925925925926,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 34.140309238784994,
+"q_under": 0.4898785425101214,
+"p_under": 0.5059398172004811,
+"ev": -0.03411489443544513,
+"bet_at": "+104",
+"alts": [
+{
+"line": 33.5,
+"bet_at": "+125"
+},
+{
+"line": 35.5,
+"bet_at": "-116"
+}
+],
+"key": "401910169:pr:6583",
+"game_id": 401910169,
+"player_id": 6583,
+"name": "Anthony Davis",
+"market": "pr",
+"line": 34.5,
+"dec": 1.9090909090909092,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 1.1457907933258304,
+"q_under": 0.6219257599674117,
+"p_under": 0.639318075333986,
+"ev": -0.036154982872112496,
+"bet_at": "-164",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+246"
+},
+{
+"line": 2.5,
+"bet_at": "-505"
+}
+],
+"key": "401910169:tpm:5142718",
+"game_id": 401910169,
+"player_id": 5142718,
+"name": "AJ Dybantsa",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.5076142131979695,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 0.47124861659005735,
+"q_under": 0.57225837591332,
+"p_under": 0.5876132257545594,
+"ev": -0.038110834274383665,
+"bet_at": "-133",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-723"
+}
+],
+"key": "401910169:tpm:6583",
+"game_id": 401910169,
+"player_id": 6583,
+"name": "Anthony Davis",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.6369426751592355,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 16.410474284812885,
+"q_under": 0.5101214574898785,
+"p_under": 0.5235441196211454,
+"ev": -0.04016911402789991,
+"bet_at": "-103",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+119"
+},
+{
+"line": 17.5,
+"bet_at": "-127"
+}
+],
+"key": "401910169:pr:5160992",
+"game_id": 401910169,
+"player_id": 5160992,
+"name": "Alex Sarr",
+"market": "pr",
+"line": 16.5,
+"dec": 1.8333333333333335,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 20.010702019201897,
+"q_under": 0.49287110966270176,
+"p_under": 0.5043423782163052,
+"ev": -0.04129511888612247,
+"bet_at": "+104",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+127"
+},
+{
+"line": 20.5,
+"bet_at": "-117"
+}
+],
+"key": "401910169:pr:4277905",
+"game_id": 401910169,
+"player_id": 4277905,
+"name": "Trae Young",
+"market": "pr",
+"line": 19.5,
+"dec": 1.900900900900901,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 1.1793338135723708,
+"q_under": 0.34030140982012635,
+"p_under": 0.34232811323219636,
+"ev": -0.055174407479138154,
+"bet_at": "+201",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-197"
+}
+],
+"key": "401910169:tpm:5160992",
+"game_id": 401910169,
+"player_id": 5160992,
+"name": "Alex Sarr",
+"market": "tpm",
+"line": 0.5,
+"dec": 2.76,
+"updated": "2026-12-22T07:45Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 2.334656038813608,
+"q_under": 0.6169989506820567,
+"p_under": 0.6170497589430608,
+"ev": -0.061570158274094955,
+"bet_at": "-149",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+170"
+},
+{
+"line": 3.5,
+"bet_at": "-331"
+}
+],
+"key": "401910169:tpm:4277905",
+"game_id": 401910169,
+"player_id": 4277905,
+"name": "Trae Young",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.5208333333333335,
+"updated": "2026-12-22T07:52Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [
+"Teammate questionable: Will Riley. If he sits, wait for the next update"
+],
+"started": false
+}
+],
+"plays": [],
+"monthly": {}
+}
