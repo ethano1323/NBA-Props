@@ -1,0 +1,53 @@
+name: NBA props live
+on:
+  schedule:
+    - cron: "26,56 14-23 * * *"      # every 30 min, about 8:30 AM - 6 PM CT
+    - cron: "26,56 0-4 * * *"        # ... and until about 11 PM CT (an hour later in summer time)
+    - cron: "47 12 1 * *"            # 1st of the month: new prices, refit, fresh report
+  workflow_dispatch:
+    inputs:
+      monthly:
+        description: "Also run the monthly refit (normally leave off)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: nba-props
+  cancel-in-progress: false
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      MONTHLY: ${{ github.event.schedule == '47 12 1 * *' || inputs.monthly == true }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: "3.12", cache: pip }
+      - name: Check repo layout
+        run: |
+          for f in index.html requirements.txt scripts/common.py scripts/fetch_box.py scripts/fetch_props.py scripts/project.py scripts/backtest.py scripts/live.py data/live_model.json; do
+            [ -f "$f" ] || { echo "::error::Missing file: $f  (upload it into that folder)"; exit 1; }
+          done
+      - run: pip install -q -r requirements.txt
+      - run: echo "M=$(date -u +%Y%m)" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with: { path: data/box, key: "box-${{ env.M }}" }
+      - name: Box scores
+        run: python scripts/fetch_box.py
+      - name: Monthly prices + refit
+        if: env.MONTHLY == 'true'
+        run: python scripts/fetch_props.py && python scripts/project.py && python scripts/backtest.py
+      - name: Plays
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python scripts/live.py
+      - name: Save
+        run: |
+          git config user.name "props-bot"; git config user.email "props-bot@users.noreply.github.com"
+          git add data/site.json data/live_plays.json data/live_alerts.json
+          [ "$MONTHLY" = "true" ] && git add data/raw_*.parquet data/done.json data/live_model.json reports COLLECTED.md
+          git commit -q -m "live $(date -u +%FT%H:%M)" || { echo "nothing new"; exit 0; }
+          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && exit 0; sleep 5; done
+          echo "::error::could not save"; exit 1
