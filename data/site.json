@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T14:28-06:00",
+"updated": "2026-12-22T18:51-06:00",
 "today": "2026-12-22",
 "box_latest": "2026-12-21",
 "warnings": [],
@@ -365,6 +365,8 @@
 "Cason Wallace",
 "Chet Holmgren",
 "De'Anthony Melton",
+"Draymond Green",
+"Jakob Poeltl",
 "Jalen Duren",
 "Jalen Williams",
 "Jamir Watkins",
@@ -376,6 +378,7 @@
 "Moses Moody",
 "P.J. Washington",
 "Scottie Barnes",
+"Stephen Curry",
 "Taurean Prince"
 ],
 "games": [
@@ -400,19 +403,19 @@
 ],
 "props": [
 {
-"mu": 1.3316273895251736,
-"q_under": 0.43474525302861067,
-"p_under": 0.5305456946962435,
-"ev": 0.14067324359692335,
-"bet_at": "-106",
+"mu": 1.3902809116869532,
+"q_under": 0.4288622634582653,
+"p_under": 0.5178744680091235,
+"ev": 0.12896634025988907,
+"bet_at": "-101",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+370"
+"bet_at": "+386"
 },
 {
 "line": 2.5,
-"bet_at": "-309"
+"bet_at": "-291"
 }
 ],
 "key": "401910170:blk:5174983",
@@ -421,7 +424,7 @@
 "name": "Aday Mara",
 "market": "blk",
 "line": 1.5,
-"dec": 2.15,
+"dec": 2.1799999999999997,
 "updated": "2026-12-22T14:32Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "OKC",
@@ -431,19 +434,19 @@
 "started": false
 },
 {
-"mu": 2.916371546495173,
-"q_under": 0.5322580645161291,
-"p_under": 0.6295698763675492,
-"ev": 0.10651675240357128,
-"bet_at": "-157",
+"mu": 3.4834189709596792,
+"q_under": 0.48173997727641615,
+"p_under": 0.5610115312101639,
+"ev": 0.09026769272918633,
+"bet_at": "-120",
 "alts": [
 {
-"line": 8.5,
-"bet_at": "-102"
+"line": 7.5,
+"bet_at": "+124"
 },
 {
-"line": 10.5,
-"bet_at": "-237"
+"line": 9.5,
+"bet_at": "-177"
 }
 ],
 "key": "401910170:pr:5159925",
@@ -451,9 +454,9 @@
 "player_id": 5159925,
 "name": "Nikola Topic",
 "market": "pr",
-"line": 9.5,
-"dec": 1.7575757575757576,
-"updated": "2026-12-22T21:47Z",
+"line": 8.5,
+"dec": 1.9433962264150944,
+"updated": "2026-12-23T02:17Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "OKC",
 "opp": "DET",
@@ -462,19 +465,19 @@
 "started": false
 },
 {
-"mu": 1.113235392281073,
-"q_under": 0.6085087743313166,
-"p_under": 0.6550826475114128,
-"ev": 0.007277619291742088,
-"bet_at": "-175",
+"mu": 1.1833885194947065,
+"q_under": 0.5573641750553295,
+"p_under": 0.617725433690127,
+"ev": 0.03510748348075343,
+"bet_at": "-150",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+230"
+"bet_at": "+266"
 },
 {
 "line": 2.5,
-"bet_at": "-522"
+"bet_at": "-444"
 }
 ],
 "key": "401910169:blk:5093267",
@@ -483,62 +486,29 @@
 "name": "Collin Murray-Boyles",
 "market": "blk",
 "line": 1.5,
-"dec": 1.5376344086021505,
-"updated": "2026-12-22T14:32Z",
+"dec": 1.6756756756756757,
+"updated": "2026-12-23T01:38Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "TOR",
 "opp": "WSH",
 "game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 11.902659411762993,
-"q_under": 0.47969543147208116,
-"p_under": 0.5152318660628448,
-"ev": 0.00592888136079206,
-"bet_at": "-100",
-"alts": [
-{
-"line": 13.5,
-"bet_at": "+125"
-},
-{
-"line": 15.5,
-"bet_at": "-125"
-}
-],
-"key": "401910170:pr:3133626",
-"game_id": 401910170,
-"player_id": 3133626,
-"name": "Kenrich Williams",
-"market": "pr",
-"line": 14.5,
-"dec": 1.9523809523809523,
-"updated": "2026-12-22T21:50Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "OKC",
-"opp": "DET",
-"game": "DET @ OKC",
 "flags": [],
-"started": false
+"started": true
 },
 {
-"mu": 1.2734545512098918,
-"q_under": 0.49393105680530835,
-"p_under": 0.5298788054269661,
-"ev": 0.0029848817010429407,
-"bet_at": "-106",
+"mu": 1.3008645073093172,
+"q_under": 0.467741935483871,
+"p_under": 0.5071486244517641,
+"ev": 0.014297248903528237,
+"bet_at": "+103",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+373"
+"bet_at": "+406"
 },
 {
 "line": 2.5,
-"bet_at": "-323"
+"bet_at": "-294"
 }
 ],
 "key": "401910170:tpm:3133626",
@@ -547,8 +517,8 @@
 "name": "Kenrich Williams",
 "market": "tpm",
 "line": 1.5,
-"dec": 1.8928571428571428,
-"updated": "2026-12-22T14:32Z",
+"dec": 2.0,
+"updated": "2026-12-23T02:15Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "OKC",
 "opp": "DET",
@@ -557,52 +527,19 @@
 "started": false
 },
 {
-"mu": 15.427460900420868,
-"q_under": 0.4919057833178194,
-"p_under": 0.5269764737931795,
-"ev": 0.0017300537870348354,
-"bet_at": "-105",
-"alts": [
-{
-"line": 17.5,
-"bet_at": "+117"
-},
-{
-"line": 19.5,
-"bet_at": "-129"
-}
-],
-"key": "401910170:pr:4278562",
-"game_id": 401910170,
-"player_id": 4278562,
-"name": "Paul Reed",
-"market": "pr",
-"line": 18.5,
-"dec": 1.900900900900901,
-"updated": "2026-12-22T23:06Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.6160942485548098,
-"q_under": 0.6156081580894008,
-"p_under": 0.6556961224660078,
-"ev": -0.0010074783371295526,
-"bet_at": "-175",
+"mu": 1.663864606725519,
+"q_under": 0.5961820851688693,
+"p_under": 0.6378572808260397,
+"ev": 0.002347155583776628,
+"bet_at": "-163",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+161"
+"bet_at": "+172"
 },
 {
 "line": 3.5,
-"bet_at": "-450"
+"bet_at": "-414"
 }
 ],
 "key": "401910170:tpm:5241364",
@@ -611,8 +548,8 @@
 "name": "Bennett Stirtz",
 "market": "tpm",
 "line": 2.5,
-"dec": 1.5235602094240837,
-"updated": "2026-12-22T23:06Z",
+"dec": 1.5714285714285714,
+"updated": "2026-12-23T00:52Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "OKC",
 "opp": "DET",
@@ -621,19 +558,112 @@
 "started": false
 },
 {
-"mu": 2.3182562622841703,
-"q_under": 0.4747311393223903,
-"p_under": 0.505844123840285,
-"ev": -0.003045076314778128,
+"mu": 12.096584057907155,
+"q_under": 0.5182600227235838,
+"p_under": 0.5544448760695951,
+"ev": 0.001577840641849182,
+"bet_at": "-117",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+107"
+},
+{
+"line": 16.5,
+"bet_at": "-146"
+}
+],
+"key": "401910170:pr:3133626",
+"game_id": 401910170,
+"player_id": 3133626,
+"name": "Kenrich Williams",
+"market": "pr",
+"line": 15.5,
+"dec": 1.8064516129032258,
+"updated": "2026-12-23T03:07Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "OKC",
+"opp": "DET",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 33.291278546986035,
+"q_under": 0.48378005758079556,
+"p_under": 0.5171031573720923,
+"ev": 0.00037713622451507334,
+"bet_at": "-101",
+"alts": [
+{
+"line": 35.5,
+"bet_at": "+119"
+},
+{
+"line": 37.5,
+"bet_at": "-122"
+}
+],
+"key": "401910170:pr:4278073",
+"game_id": 401910170,
+"player_id": 4278073,
+"name": "Shai Gilgeous-Alexander",
+"market": "pr",
+"line": 36.5,
+"dec": 1.9345794392523366,
+"updated": "2026-12-23T03:07Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "OKC",
+"opp": "DET",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 10.54878602938598,
+"q_under": 0.47764591123394573,
+"p_under": 0.5097668709679393,
+"ev": -7.267617827289019e-05,
+"bet_at": "+102",
+"alts": [
+{
+"line": 11.5,
+"bet_at": "+129"
+},
+{
+"line": 13.5,
+"bet_at": "-124"
+}
+],
+"key": "401910170:pr:5241364",
+"game_id": 401910170,
+"player_id": 5241364,
+"name": "Bennett Stirtz",
+"market": "pr",
+"line": 12.5,
+"dec": 1.9615384615384617,
+"updated": "2026-12-23T02:16Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "OKC",
+"opp": "DET",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.324947924074081,
+"q_under": 0.47268091306459437,
+"p_under": 0.5038841235196097,
+"ev": -0.00211183381410629,
 "bet_at": "+104",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+266"
+"bet_at": "+268"
 },
 {
 "line": 3.5,
-"bet_at": "-219"
+"bet_at": "-217"
 }
 ],
 "key": "401910170:tpm:4683778",
@@ -642,8 +672,8 @@
 "name": "Jared McCain",
 "market": "tpm",
 "line": 2.5,
-"dec": 1.970873786407767,
-"updated": "2026-12-22T14:32Z",
+"dec": 1.9803921568627452,
+"updated": "2026-12-23T02:15Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "OKC",
 "opp": "DET",
@@ -652,10 +682,10 @@
 "started": false
 },
 {
-"mu": 17.87127489356838,
-"q_under": 0.48784883956417835,
-"p_under": 0.5195615733624822,
-"ev": -0.0037764327269835807,
+"mu": 18.392621394654245,
+"q_under": 0.4919057833178194,
+"p_under": 0.5197443501094894,
+"ev": -0.012017496638718317,
 "bet_at": "-102",
 "alts": [
 {
@@ -667,47 +697,14 @@
 "bet_at": "-124"
 }
 ],
-"key": "401910169:pr:5093267",
-"game_id": 401910169,
-"player_id": 5093267,
-"name": "Collin Murray-Boyles",
+"key": "401910170:pr:5174983",
+"game_id": 401910170,
+"player_id": 5174983,
+"name": "Aday Mara",
 "market": "pr",
 "line": 20.5,
-"dec": 1.9174311926605505,
-"updated": "2026-12-22T13:00Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "TOR",
-"opp": "WSH",
-"game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 10.302192106860906,
-"q_under": 0.49393105680530835,
-"p_under": 0.5260778797493675,
-"ev": -0.004209727617268677,
-"bet_at": "-104",
-"alts": [
-{
-"line": 11.5,
-"bet_at": "+122"
-},
-{
-"line": 13.5,
-"bet_at": "-132"
-}
-],
-"key": "401910170:pr:5241364",
-"game_id": 401910170,
-"player_id": 5241364,
-"name": "Bennett Stirtz",
-"market": "pr",
-"line": 12.5,
-"dec": 1.8928571428571428,
-"updated": "2026-12-22T14:32Z",
+"dec": 1.900900900900901,
+"updated": "2026-12-23T00:52Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "OKC",
 "opp": "DET",
@@ -716,19 +713,207 @@
 "started": false
 },
 {
-"mu": 15.034693447817666,
-"q_under": 0.4887892376681614,
-"p_under": 0.5139986245660648,
-"ev": -0.014443004272407745,
+"mu": 13.922426811250215,
+"q_under": 0.48784883956417835,
+"p_under": 0.5143165449158464,
+"ev": -0.013833413876954914,
 "bet_at": "+100",
 "alts": [
 {
-"line": 15.5,
+"line": 14.5,
 "bet_at": "+124"
 },
 {
-"line": 17.5,
+"line": 16.5,
 "bet_at": "-123"
+}
+],
+"key": "401910169:pr:5149115",
+"game_id": 401910169,
+"player_id": 5149115,
+"name": "Allen Graves",
+"market": "pr",
+"line": 15.5,
+"dec": 1.9174311926605505,
+"updated": "2026-12-23T01:41Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "TOR",
+"opp": "WSH",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 1.8744059054222826,
+"q_under": 0.39239526914999445,
+"p_under": 0.4117272443910447,
+"ev": -0.015971885905403327,
+"bet_at": "+150",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+555"
+},
+{
+"line": 2.5,
+"bet_at": "-178"
+}
+],
+"key": "401910171:tpm:5175737",
+"game_id": 401910171,
+"player_id": 5175737,
+"name": "Yaxel Lendeborg",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.3899999999999997,
+"updated": "2026-12-22T23:15Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "GS",
+"opp": "DAL",
+"game": "DAL @ GS",
+"flags": [
+"Teammate questionable: Charles Bassey. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 22.82866981561644,
+"q_under": 0.48581617766250607,
+"p_under": 0.5108353021888039,
+"ev": -0.01616904763637761,
+"bet_at": "+102",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+123"
+},
+{
+"line": 25.5,
+"bet_at": "-119"
+}
+],
+"key": "401910169:pr:5142718",
+"game_id": 401910169,
+"player_id": 5142718,
+"name": "AJ Dybantsa",
+"market": "pr",
+"line": 24.5,
+"dec": 1.925925925925926,
+"updated": "2026-12-22T22:30Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 17.502373486811198,
+"q_under": 0.5162199424192044,
+"p_under": 0.5406236136441986,
+"ev": -0.019844993149135792,
+"bet_at": "-110",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+111"
+},
+{
+"line": 20.5,
+"bet_at": "-135"
+}
+],
+"key": "401910170:pr:4683778",
+"game_id": 401910170,
+"player_id": 4683778,
+"name": "Jared McCain",
+"market": "pr",
+"line": 19.5,
+"dec": 1.8130081300813008,
+"updated": "2026-12-23T03:07Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "OKC",
+"opp": "DET",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 18.742058801773748,
+"q_under": 0.5040451438048623,
+"p_under": 0.5281581469734687,
+"ev": -0.0204246333910878,
+"bet_at": "-105",
+"alts": [
+{
+"line": 19.5,
+"bet_at": "+116"
+},
+{
+"line": 21.5,
+"bet_at": "-128"
+}
+],
+"key": "401910170:pr:4222252",
+"game_id": 401910170,
+"player_id": 4222252,
+"name": "Isaiah Hartenstein",
+"market": "pr",
+"line": 20.5,
+"dec": 1.8547008547008548,
+"updated": "2026-12-23T02:17Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "OKC",
+"opp": "DET",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 19.214095020649594,
+"q_under": 0.5232248162210196,
+"p_under": 0.5480062046861512,
+"ev": -0.020492846742076187,
+"bet_at": "-114",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+107"
+},
+{
+"line": 22.5,
+"bet_at": "-138"
+}
+],
+"key": "401910169:pr:5093267",
+"game_id": 401910169,
+"player_id": 5093267,
+"name": "Collin Murray-Boyles",
+"market": "pr",
+"line": 21.5,
+"dec": 1.7874015748031495,
+"updated": "2026-12-23T01:38Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "TOR",
+"opp": "WSH",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 15.03469344781746,
+"q_under": 0.5091687041564792,
+"p_under": 0.5318718678948553,
+"ev": -0.021176982613669626,
+"bet_at": "-107",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+115"
+},
+{
+"line": 17.5,
+"bet_at": "-131"
 }
 ],
 "key": "401910171:pr:4873153",
@@ -737,7 +922,7 @@
 "name": "Morez Johnson Jr.",
 "market": "pr",
 "line": 16.5,
-"dec": 1.9174311926605505,
+"dec": 1.8403361344537816,
 "updated": "2026-12-22T23:15Z",
 "start": "2026-12-23T03:30:00+00:00",
 "team": "DAL",
@@ -749,304 +934,50 @@
 "started": false
 },
 {
-"mu": 18.065556899950302,
-"q_under": 0.5162199424192044,
-"p_under": 0.5431366533519018,
-"ev": -0.015288831727852892,
-"bet_at": "-112",
+"mu": 29.306046971828984,
+"q_under": 0.48674443266171785,
+"p_under": 0.5082258275895288,
+"ev": -0.021194702420166633,
+"bet_at": "+103",
 "alts": [
 {
-"line": 19.5,
-"bet_at": "+109"
+"line": 29.5,
+"bet_at": "+123"
 },
 {
-"line": 21.5,
-"bet_at": "-136"
+"line": 31.5,
+"bet_at": "-117"
 }
 ],
-"key": "401910170:pr:5174983",
-"game_id": 401910170,
-"player_id": 5174983,
-"name": "Aday Mara",
-"market": "pr",
-"line": 20.5,
-"dec": 1.8130081300813008,
-"updated": "2026-12-22T23:06Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "OKC",
-"opp": "DET",
-"game": "DET @ OKC",
-"flags": [],
-"started": false
-},
-{
-"mu": 33.61690800995769,
-"q_under": 0.48784883956417835,
-"p_under": 0.512996443293315,
-"ev": -0.016364617905478607,
-"bet_at": "+101",
-"alts": [
-{
-"line": 34.5,
-"bet_at": "+121"
-},
-{
-"line": 36.5,
-"bet_at": "-119"
-}
-],
-"key": "401910170:pr:4278073",
-"game_id": 401910170,
-"player_id": 4278073,
-"name": "Shai Gilgeous-Alexander",
-"market": "pr",
-"line": 35.5,
-"dec": 1.9174311926605505,
-"updated": "2026-12-22T18:24Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "OKC",
-"opp": "DET",
-"game": "DET @ OKC",
-"flags": [],
-"started": false
-},
-{
-"mu": 13.196563400116396,
-"q_under": 0.5273190869354054,
-"p_under": 0.5540538608891301,
-"ev": -0.016447022142551893,
-"bet_at": "-116",
-"alts": [
-{
-"line": 14.5,
-"bet_at": "+107"
-},
-{
-"line": 16.5,
-"bet_at": "-144"
-}
-],
-"key": "401910169:pr:5149115",
+"key": "401910169:pr:4395625",
 "game_id": 401910169,
-"player_id": 5149115,
-"name": "Allen Graves",
+"player_id": 4395625,
+"name": "RJ Barrett",
 "market": "pr",
-"line": 15.5,
-"dec": 1.7751937984496124,
-"updated": "2026-12-22T18:01Z",
+"line": 30.5,
+"dec": 1.925925925925926,
+"updated": "2026-12-23T02:03Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "TOR",
 "opp": "WSH",
 "game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 22.82866981561654,
-"q_under": 0.4898785425101214,
-"p_under": 0.5144053122963367,
-"ev": -0.01795349470699359,
-"bet_at": "+100",
-"alts": [
-{
-"line": 23.5,
-"bet_at": "+121"
-},
-{
-"line": 25.5,
-"bet_at": "-120"
-}
-],
-"key": "401910169:pr:5142718",
-"game_id": 401910169,
-"player_id": 5142718,
-"name": "AJ Dybantsa",
-"market": "pr",
-"line": 24.5,
-"dec": 1.9090909090909092,
-"updated": "2026-12-22T22:30Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "WSH",
-"opp": "TOR",
-"game": "TOR @ WSH",
 "flags": [],
-"started": false
+"started": true
 },
 {
-"mu": 17.53509254045849,
-"q_under": 0.47677518377898054,
-"p_under": 0.4995837898162313,
-"ev": -0.020047181514315504,
-"bet_at": "+106",
-"alts": [
-{
-"line": 17.5,
-"bet_at": "+130"
-},
-{
-"line": 19.5,
-"bet_at": "-115"
-}
-],
-"key": "401910170:pr:4683778",
-"game_id": 401910170,
-"player_id": 4683778,
-"name": "Jared McCain",
-"market": "pr",
-"line": 18.5,
-"dec": 1.9615384615384617,
-"updated": "2026-12-22T20:23Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "OKC",
-"opp": "DET",
-"game": "DET @ OKC",
-"flags": [],
-"started": false
-},
-{
-"mu": 16.93310931296252,
-"q_under": 0.47969543147208116,
-"p_under": 0.4997696086792781,
-"ev": -0.02425933543569514,
-"bet_at": "+106",
-"alts": [
-{
-"line": 16.5,
-"bet_at": "+130"
-},
-{
-"line": 18.5,
-"bet_at": "-115"
-}
-],
-"key": "401910170:pr:4395702",
-"game_id": 401910170,
-"player_id": 4395702,
-"name": "Isaiah Joe",
-"market": "pr",
-"line": 17.5,
-"dec": 1.9523809523809523,
-"updated": "2026-12-22T23:09Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.5274501840686567,
+"mu": 22.78830507835579,
 "q_under": 0.4908312958435208,
-"p_under": 0.510045948690383,
-"ev": -0.026275916136541455,
+"p_under": 0.509617562070934,
+"ev": -0.02709374513730778,
 "bet_at": "+102",
 "alts": [
 {
-"line": 0.5,
-"bet_at": "+387"
+"line": 22.5,
+"bet_at": "+123"
 },
 {
-"line": 2.5,
-"bet_at": "-277"
-}
-],
-"key": "401910170:tpm:4066372",
-"game_id": 401910170,
-"player_id": 4066372,
-"name": "Kevin Huerter",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.9090909090909092,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 19.161352145991167,
-"q_under": 0.5101214574898785,
-"p_under": 0.5308366944132057,
-"ev": -0.026799393575789532,
-"bet_at": "-106",
-"alts": [
-{
-"line": 19.5,
-"bet_at": "+114"
-},
-{
-"line": 21.5,
-"bet_at": "-129"
-}
-],
-"key": "401910169:pr:5174563",
-"game_id": 401910169,
-"player_id": 5174563,
-"name": "Kyshawn George",
-"market": "pr",
-"line": 20.5,
-"dec": 1.8333333333333335,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "WSH",
-"opp": "TOR",
-"game": "TOR @ WSH",
-"flags": [],
-"started": false
-},
-{
-"mu": 18.86490181499268,
-"q_under": 0.5252688606776098,
-"p_under": 0.5459485621913389,
-"ev": -0.027529123596677585,
-"bet_at": "-113",
-"alts": [
-{
-"line": 19.5,
-"bet_at": "+108"
-},
-{
-"line": 21.5,
-"bet_at": "-137"
-}
-],
-"key": "401910170:pr:4222252",
-"game_id": 401910170,
-"player_id": 4222252,
-"name": "Isaiah Hartenstein",
-"market": "pr",
-"line": 20.5,
-"dec": 1.78125,
-"updated": "2026-12-22T23:06Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "OKC",
-"opp": "DET",
-"game": "DET @ OKC",
-"flags": [],
-"started": false
-},
-{
-"mu": 21.987373739232247,
-"q_under": 0.48581617766250607,
-"p_under": 0.504122843990612,
-"ev": -0.02909674490696934,
-"bet_at": "+104",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+126"
-},
-{
-"line": 23.5,
-"bet_at": "-116"
+"line": 24.5,
+"bet_at": "-118"
 }
 ],
 "key": "401910169:pr:4395724",
@@ -1054,28 +985,90 @@
 "player_id": 4395724,
 "name": "Immanuel Quickley",
 "market": "pr",
-"line": 22.5,
-"dec": 1.925925925925926,
-"updated": "2026-12-22T19:39Z",
+"line": 23.5,
+"dec": 1.9090909090909092,
+"updated": "2026-12-23T01:40Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "TOR",
 "opp": "WSH",
 "game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 26.73852146504725,
+"q_under": 0.49490917976704407,
+"p_under": 0.5131086391924715,
+"ev": -0.028758647242821844,
+"bet_at": "+101",
+"alts": [
+{
+"line": 26.5,
+"bet_at": "+121"
+},
+{
+"line": 28.5,
+"bet_at": "-119"
+}
+],
+"key": "401910171:pr:5175737",
+"game_id": 401910171,
+"player_id": 5175737,
+"name": "Yaxel Lendeborg",
+"market": "pr",
+"line": 27.5,
+"dec": 1.8928571428571428,
+"updated": "2026-12-23T02:05Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "GS",
+"opp": "DAL",
+"game": "DAL @ GS",
 "flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
+"Teammate questionable: Charles Bassey. If he sits, wait for the next update"
 ],
 "started": false
 },
 {
-"mu": 1.0079424172644285,
-"q_under": 0.34790935205872964,
-"p_under": 0.3593228250125122,
-"ev": -0.029828372466216946,
-"bet_at": "+187",
+"mu": 0.47125373820281213,
+"q_under": 0.5515529555059332,
+"p_under": 0.5714081248680695,
+"ev": -0.029005773825588332,
+"bet_at": "-125",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "-222"
+"bet_at": "-686"
+}
+],
+"key": "401910169:tpm:6583",
+"game_id": 401910169,
+"player_id": 6583,
+"name": "Anthony Davis",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.6993006993006992,
+"updated": "2026-12-22T14:32Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 1.0585631893073277,
+"q_under": 0.636064803944588,
+"p_under": 0.6570685096496499,
+"ev": -0.030041723850516733,
+"bet_at": "-176",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+234"
+},
+{
+"line": 2.5,
+"bet_at": "-562"
 }
 ],
 "key": "401910169:tpm:5149115",
@@ -1083,118 +1076,21 @@
 "player_id": 5149115,
 "name": "Allen Graves",
 "market": "tpm",
-"line": 0.5,
-"dec": 2.7,
-"updated": "2026-12-22T14:32Z",
+"line": 1.5,
+"dec": 1.4761904761904763,
+"updated": "2026-12-22T08:20Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "TOR",
 "opp": "WSH",
 "game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 19.548760325809965,
-"q_under": 0.5101214574898785,
-"p_under": 0.5284186285800625,
-"ev": -0.03123251426988538,
-"bet_at": "-105",
-"alts": [
-{
-"line": 19.5,
-"bet_at": "+115"
-},
-{
-"line": 21.5,
-"bet_at": "-128"
-}
-],
-"key": "401910170:pr:4684742",
-"game_id": 401910170,
-"player_id": 4684742,
-"name": "Ausar Thompson",
-"market": "pr",
-"line": 20.5,
-"dec": 1.8333333333333335,
-"updated": "2026-12-22T22:44Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 7.832233550797052,
-"q_under": 0.5191532258064516,
-"p_under": 0.5380483002146035,
-"ev": -0.031513059613713756,
-"bet_at": "-109",
-"alts": [
-{
-"line": 7.5,
-"bet_at": "+120"
-},
-{
-"line": 9.5,
-"bet_at": "-142"
-}
-],
-"key": "401910169:pr:5104155",
-"game_id": 401910169,
-"player_id": 5104155,
-"name": "Bilal Coulibaly",
-"market": "pr",
-"line": 8.5,
-"dec": 1.8,
-"updated": "2026-12-22T19:39Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "WSH",
-"opp": "TOR",
-"game": "TOR @ WSH",
 "flags": [],
-"started": false
+"started": true
 },
 {
-"mu": 1.95663240112496,
-"q_under": 0.4002764499222484,
-"p_under": 0.4138653158661185,
-"ev": -0.031555160873282695,
-"bet_at": "+149",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+548"
-},
-{
-"line": 2.5,
-"bet_at": "-177"
-}
-],
-"key": "401910169:tpm:5174563",
-"game_id": 401910169,
-"player_id": 5174563,
-"name": "Kyshawn George",
-"market": "tpm",
-"line": 1.5,
-"dec": 2.34,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "WSH",
-"opp": "TOR",
-"game": "TOR @ WSH",
-"flags": [],
-"started": false
-},
-{
-"mu": 1.3293539276374926,
+"mu": 1.3293539276374293,
 "q_under": 0.5541401273885351,
-"p_under": 0.5730662790163306,
-"ev": -0.03171559752413111,
+"p_under": 0.5730662790163349,
+"ev": -0.031715597524123784,
 "bet_at": "-125",
 "alts": [
 {
@@ -1224,10 +1120,10 @@
 "started": false
 },
 {
-"mu": 15.889413335215805,
-"q_under": 0.5080942166821805,
-"p_under": 0.5251894642885034,
-"ev": -0.033474851435443154,
+"mu": 15.889413335215064,
+"q_under": 0.5091687041564792,
+"p_under": 0.5261315611910854,
+"ev": -0.03174107646346458,
 "bet_at": "-104",
 "alts": [
 {
@@ -1257,15 +1153,108 @@
 "started": false
 },
 {
-"mu": 0.2754147144949955,
-"q_under": 0.6903385631709331,
-"p_under": 0.708398573198787,
-"ev": -0.03400194563801773,
+"mu": 7.8322335507963805,
+"q_under": 0.46979581974145224,
+"p_under": 0.4863056371576945,
+"ev": -0.03220363298320206,
+"bet_at": "+112",
+"alts": [
+{
+"line": 6.5,
+"bet_at": "+148"
+},
+{
+"line": 8.5,
+"bet_at": "-117"
+}
+],
+"key": "401910169:pr:5104155",
+"game_id": 401910169,
+"player_id": 5104155,
+"name": "Bilal Coulibaly",
+"market": "pr",
+"line": 7.5,
+"dec": 1.99009900990099,
+"updated": "2026-12-22T19:39Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 16.933109312963147,
+"q_under": 0.5132555673382821,
+"p_under": 0.5292427571970459,
+"ev": -0.03336653437564341,
+"bet_at": "-106",
+"alts": [
+{
+"line": 16.5,
+"bet_at": "+116"
+},
+{
+"line": 18.5,
+"bet_at": "-129"
+}
+],
+"key": "401910170:pr:4395702",
+"game_id": 401910170,
+"player_id": 4395702,
+"name": "Isaiah Joe",
+"market": "pr",
+"line": 17.5,
+"dec": 1.8264462809917354,
+"updated": "2026-12-22T23:09Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 19.10158544100099,
+"q_under": 0.5030539946249695,
+"p_under": 0.518924628238359,
+"ev": -0.033726554314779666,
+"bet_at": "-102",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+120"
+},
+{
+"line": 20.5,
+"bet_at": "-123"
+}
+],
+"key": "401910170:pr:5107199",
+"game_id": 401910170,
+"player_id": 5107199,
+"name": "Daniss Jenkins",
+"market": "pr",
+"line": 19.5,
+"dec": 1.8620689655172413,
+"updated": "2026-12-22T23:06Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 0.27541471449500177,
+"q_under": 0.6896337678460583,
+"p_under": 0.707860197713754,
+"ev": -0.03473609402669908,
 "bet_at": "-220",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "-1398"
+"bet_at": "-1396"
 }
 ],
 "key": "401910171:tpm:4278049",
@@ -1286,52 +1275,19 @@
 "started": false
 },
 {
-"mu": 28.31245004154257,
-"q_under": 0.5211864406779663,
-"p_under": 0.5384643566802388,
-"ev": -0.034182979287825654,
-"bet_at": "-110",
-"alts": [
-{
-"line": 28.5,
-"bet_at": "+110"
-},
-{
-"line": 30.5,
-"bet_at": "-131"
-}
-],
-"key": "401910169:pr:4395625",
-"game_id": 401910169,
-"player_id": 4395625,
-"name": "RJ Barrett",
-"market": "pr",
-"line": 29.5,
-"dec": 1.7936507936507935,
-"updated": "2026-12-22T22:30Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "TOR",
-"opp": "WSH",
-"game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.145803244911441,
-"q_under": 0.6215220949263502,
-"p_under": 0.6390041737338795,
-"ev": -0.034973288646794276,
+"mu": 1.1458032449114373,
+"q_under": 0.6201635228223781,
+"p_under": 0.63795099172603,
+"ev": -0.03489465354267263,
 "bet_at": "-163",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+246"
+"bet_at": "+247"
 },
 {
 "line": 2.5,
-"bet_at": "-505"
+"bet_at": "-503"
 }
 ],
 "key": "401910169:tpm:5142718",
@@ -1340,128 +1296,29 @@
 "name": "AJ Dybantsa",
 "market": "tpm",
 "line": 1.5,
-"dec": 1.510204081632653,
+"dec": 1.5128205128205128,
 "updated": "2026-12-22T14:32Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "WSH",
 "opp": "TOR",
 "game": "TOR @ WSH",
 "flags": [],
-"started": false
+"started": true
 },
 {
-"mu": 11.64724070516076,
-"q_under": 0.49287110966270176,
-"p_under": 0.5074531575790524,
-"ev": -0.035381835592972366,
-"bet_at": "+103",
-"alts": [
-{
-"line": 10.5,
-"bet_at": "+130"
-},
-{
-"line": 12.5,
-"bet_at": "-122"
-}
-],
-"key": "401910171:pr:3138160",
-"game_id": 401910171,
-"player_id": 3138160,
-"name": "Caleb Martin",
-"market": "pr",
-"line": 11.5,
-"dec": 1.900900900900901,
-"updated": "2026-12-22T23:15Z",
-"start": "2026-12-23T03:30:00+00:00",
-"team": "DAL",
-"opp": "GS",
-"game": "DAL @ GS",
-"flags": [
-"Teammate questionable: Naji Marshall. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.0607461254026902,
-"q_under": 0.6520906479412704,
-"p_under": 0.6692407590332621,
-"ev": -0.03593952333093975,
-"bet_at": "-186",
+"mu": 1.3200697163934267,
+"q_under": 0.5646164478230822,
+"p_under": 0.5819172569665759,
+"ev": -0.035242442397518836,
+"bet_at": "-130",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+221"
+"bet_at": "+300"
 },
 {
 "line": 2.5,
-"bet_at": "-587"
-}
-],
-"key": "401910169:tpm:4432241",
-"game_id": 401910169,
-"player_id": 4432241,
-"name": "Jamal Shead",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.4405286343612334,
-"updated": "2026-12-22T18:21Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "TOR",
-"opp": "WSH",
-"game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.2466457933816477,
-"q_under": 0.5894160583941606,
-"p_under": 0.6065344821227928,
-"ev": -0.03668052839321134,
-"bet_at": "-143",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+275"
-},
-{
-"line": 2.5,
-"bet_at": "-430"
-}
-],
-"key": "401910171:tpm:3138160",
-"game_id": 401910171,
-"player_id": 3138160,
-"name": "Caleb Martin",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.5882352941176472,
-"updated": "2026-12-22T23:15Z",
-"start": "2026-12-23T03:30:00+00:00",
-"team": "DAL",
-"opp": "GS",
-"game": "DAL @ GS",
-"flags": [
-"Teammate questionable: Naji Marshall. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.3200697163932675,
-"q_under": 0.57225837591332,
-"p_under": 0.5878965900929545,
-"ev": -0.03764698309624659,
-"bet_at": "-133",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+293"
-},
-{
-"line": 2.5,
-"bet_at": "-392"
+"bet_at": "-383"
 }
 ],
 "key": "401910171:tpm:4593125",
@@ -1470,7 +1327,7 @@
 "name": "Santi Aldama",
 "market": "tpm",
 "line": 1.5,
-"dec": 1.6369426751592355,
+"dec": 1.6578947368421053,
 "updated": "2026-12-22T23:15Z",
 "start": "2026-12-23T03:30:00+00:00",
 "team": "DAL",
@@ -1482,19 +1339,271 @@
 "started": false
 },
 {
-"mu": 16.368675509173137,
-"q_under": 0.5020223264843877,
-"p_under": 0.516709651870773,
-"ev": -0.03785099306821582,
-"bet_at": "-101",
+"mu": 1.5274501840686547,
+"q_under": 0.5132555673382821,
+"p_under": 0.5277499952390938,
+"ev": -0.03609298390215099,
+"bet_at": "-105",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+360"
+},
+{
+"line": 2.5,
+"bet_at": "-296"
+}
+],
+"key": "401910170:tpm:4066372",
+"game_id": 401910170,
+"player_id": 4066372,
+"name": "Kevin Huerter",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.8264462809917354,
+"updated": "2026-12-22T14:32Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 19.161352145990623,
+"q_under": 0.5040451438048623,
+"p_under": 0.5194213952600346,
+"ev": -0.03662869426130333,
+"bet_at": "-102",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+120"
+},
+{
+"line": 20.5,
+"bet_at": "-124"
+}
+],
+"key": "401910169:pr:5174563",
+"game_id": 401910169,
+"player_id": 5174563,
+"name": "Kyshawn George",
+"market": "pr",
+"line": 19.5,
+"dec": 1.8547008547008548,
+"updated": "2026-12-22T08:05Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 1.2466457933817392,
+"q_under": 0.5925704014379869,
+"p_under": 0.608993827715963,
+"ev": -0.03693999337940723,
+"bet_at": "-145",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+272"
+},
+{
+"line": 2.5,
+"bet_at": "-434"
+}
+],
+"key": "401910171:tpm:3138160",
+"game_id": 401910171,
+"player_id": 3138160,
+"name": "Caleb Martin",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.5813953488372094,
+"updated": "2026-12-22T23:15Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "DAL",
+"opp": "GS",
+"game": "DAL @ GS",
+"flags": [
+"Teammate questionable: Naji Marshall. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 20.059738420226793,
+"q_under": 0.47969543147208116,
+"p_under": 0.4924521839284165,
+"ev": -0.03854573613975831,
+"bet_at": "+109",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+133"
+},
+{
+"line": 20.5,
+"bet_at": "-111"
+}
+],
+"key": "401910171:pr:4397886",
+"game_id": 401910171,
+"player_id": 4397886,
+"name": "Charles Bassey",
+"market": "pr",
+"line": 19.5,
+"dec": 1.9523809523809523,
+"updated": "2026-12-22T23:56Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "GS",
+"opp": "DAL",
+"game": "DAL @ GS",
+"flags": [
+"He's questionable: confirm he's active"
+],
+"started": false
+},
+{
+"mu": 0.5169901269731905,
+"q_under": 0.5515529555059332,
+"p_under": 0.5656906645100719,
+"ev": -0.0387214582101576,
+"bet_at": "-122",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-639"
+}
+],
+"key": "401910169:tpm:5093267",
+"game_id": 401910169,
+"player_id": 5093267,
+"name": "Collin Murray-Boyles",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.6993006993006992,
+"updated": "2026-12-23T01:38Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "TOR",
+"opp": "WSH",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 15.104635430684596,
+"q_under": 0.5252688606776098,
+"p_under": 0.5389960527777464,
+"ev": -0.0399132809896392,
+"bet_at": "-110",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+113"
+},
+{
+"line": 16.5,
+"bet_at": "-135"
+}
+],
+"key": "401910171:pr:4997536",
+"game_id": 401910171,
+"player_id": 4997536,
+"name": "Gui Santos",
+"market": "pr",
+"line": 15.5,
+"dec": 1.78125,
+"updated": "2026-12-22T23:15Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "GS",
+"opp": "DAL",
+"game": "DAL @ GS",
+"flags": [
+"Teammate questionable: Charles Bassey. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 19.548760325808768,
+"q_under": 0.5,
+"p_under": 0.5134610928004117,
+"ev": -0.040051000416621574,
+"bet_at": "+101",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+123"
+},
+{
+"line": 20.5,
+"bet_at": "-121"
+}
+],
+"key": "401910170:pr:4684742",
+"game_id": 401910170,
+"player_id": 4684742,
+"name": "Ausar Thompson",
+"market": "pr",
+"line": 19.5,
+"dec": 1.8695652173913042,
+"updated": "2026-12-23T02:35Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.777831962724745,
+"q_under": 0.46855983772819476,
+"p_under": 0.47984783620687566,
+"ev": -0.04030432758624869,
+"bet_at": "+115",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+286"
+},
+{
+"line": 3.5,
+"bet_at": "-188"
+}
+],
+"key": "401910171:tpm:4709138",
+"game_id": 401910171,
+"player_id": 4709138,
+"name": "Brandin Podziemski",
+"market": "tpm",
+"line": 2.5,
+"dec": 2.0,
+"updated": "2026-12-22T23:15Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "GS",
+"opp": "DAL",
+"game": "DAL @ GS",
+"flags": [
+"Teammate questionable: Charles Bassey. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 16.368675509175223,
+"q_under": 0.5141838223374939,
+"p_under": 0.527379812221654,
+"ev": -0.04034165317043292,
+"bet_at": "-105",
 "alts": [
 {
 "line": 15.5,
-"bet_at": "+122"
+"bet_at": "+117"
 },
 {
 "line": 17.5,
-"bet_at": "-123"
+"bet_at": "-129"
 }
 ],
 "key": "401910171:pr:4593125",
@@ -1503,8 +1612,8 @@
 "name": "Santi Aldama",
 "market": "pr",
 "line": 16.5,
-"dec": 1.8620689655172413,
-"updated": "2026-12-22T23:15Z",
+"dec": 1.819672131147541,
+"updated": "2026-12-23T00:23Z",
 "start": "2026-12-23T03:30:00+00:00",
 "team": "DAL",
 "opp": "GS",
@@ -1515,143 +1624,112 @@
 "started": false
 },
 {
-"mu": 13.212324765328312,
-"q_under": 0.5203045685279188,
-"p_under": 0.5342977309669472,
-"ev": -0.03826408425949501,
-"bet_at": "-108",
+"mu": 34.14342894330513,
+"q_under": 0.5141838223374939,
+"p_under": 0.5272597952694231,
+"ev": -0.04056004467367269,
+"bet_at": "-105",
 "alts": [
 {
-"line": 12.5,
-"bet_at": "+116"
+"line": 33.5,
+"bet_at": "+115"
 },
 {
-"line": 14.5,
-"bet_at": "-134"
+"line": 35.5,
+"bet_at": "-126"
 }
 ],
-"key": "401910170:pr:4066372",
-"game_id": 401910170,
-"player_id": 4066372,
-"name": "Kevin Huerter",
-"market": "pr",
-"line": 13.5,
-"dec": 1.8,
-"updated": "2026-12-22T23:06Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 16.411972986095403,
-"q_under": 0.5040451438048623,
-"p_under": 0.5182024511159886,
-"ev": -0.03888947100709805,
-"bet_at": "-101",
-"alts": [
-{
-"line": 15.5,
-"bet_at": "+121"
-},
-{
-"line": 17.5,
-"bet_at": "-124"
-}
-],
-"key": "401910169:pr:5160992",
-"game_id": 401910169,
-"player_id": 5160992,
-"name": "Alex Sarr",
-"market": "pr",
-"line": 16.5,
-"dec": 1.8547008547008548,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "WSH",
-"opp": "TOR",
-"game": "TOR @ WSH",
-"flags": [],
-"started": false
-},
-{
-"mu": 2.661892911291178,
-"q_under": 0.48581617766250607,
-"p_under": 0.4985124849821043,
-"ev": -0.0399018807752064,
-"bet_at": "+107",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+267"
-},
-{
-"line": 3.5,
-"bet_at": "-204"
-}
-],
-"key": "401910169:tpm:4395724",
-"game_id": 401910169,
-"player_id": 4395724,
-"name": "Immanuel Quickley",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.925925925925926,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "TOR",
-"opp": "WSH",
-"game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 0.4712537382028128,
-"q_under": 0.5796296890543272,
-"p_under": 0.5933823562070095,
-"ev": -0.04033223872693514,
-"bet_at": "-136",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-737"
-}
-],
-"key": "401910169:tpm:6583",
+"key": "401910169:pr:6583",
 "game_id": 401910169,
 "player_id": 6583,
 "name": "Anthony Davis",
-"market": "tpm",
+"market": "pr",
+"line": 34.5,
+"dec": 1.819672131147541,
+"updated": "2026-12-23T02:00Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 1.7874899447623844,
+"q_under": 0.45420136260408783,
+"p_under": 0.4656775158193611,
+"ev": -0.04070431741211611,
+"bet_at": "+121",
+"alts": [
+{
 "line": 0.5,
-"dec": 1.617283950617284,
+"bet_at": "+449"
+},
+{
+"line": 2.5,
+"bet_at": "-222"
+}
+],
+"key": "401910170:tpm:4278073",
+"game_id": 401910170,
+"player_id": 4278073,
+"name": "Shai Gilgeous-Alexander",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.06,
+"updated": "2026-12-22T14:32Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "OKC",
+"opp": "DET",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.956632401124903,
+"q_under": 0.4197991987102747,
+"p_under": 0.42942497798765034,
+"ev": -0.042382299087539765,
+"bet_at": "+140",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+514"
+},
+{
+"line": 2.5,
+"bet_at": "-188"
+}
+],
+"key": "401910169:tpm:5174563",
+"game_id": 401910169,
+"player_id": 5174563,
+"name": "Kyshawn George",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.23,
 "updated": "2026-12-22T14:32Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "WSH",
 "opp": "TOR",
 "game": "TOR @ WSH",
 "flags": [],
-"started": false
+"started": true
 },
 {
-"mu": 1.761647216946832,
-"q_under": 0.4665004423711092,
-"p_under": 0.47686468773813395,
-"ev": -0.041501977646350885,
-"bet_at": "+116",
+"mu": 1.7616472169468327,
+"q_under": 0.4628717746700808,
+"p_under": 0.47398854680329394,
+"ev": -0.042543135457346226,
+"bet_at": "+117",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+431"
+"bet_at": "+436"
 },
 {
 "line": 2.5,
-"bet_at": "-233"
+"bet_at": "-230"
 }
 ],
 "key": "401910171:tpm:5041939",
@@ -1660,7 +1738,7 @@
 "name": "Cooper Flagg",
 "market": "tpm",
 "line": 1.5,
-"dec": 2.01,
+"dec": 2.02,
 "updated": "2026-12-22T23:15Z",
 "start": "2026-12-23T03:30:00+00:00",
 "team": "DAL",
@@ -1672,19 +1750,178 @@
 "started": false
 },
 {
-"mu": 10.400370574362457,
-"q_under": 0.5232248162210196,
-"p_under": 0.5361398179075615,
-"ev": -0.04170284515735079,
-"bet_at": "-109",
+"mu": 11.647240705161558,
+"q_under": 0.5182600227235838,
+"p_under": 0.5297389390117349,
+"ev": -0.04305223920460799,
+"bet_at": "-106",
 "alts": [
 {
-"line": 9.5,
-"bet_at": "+118"
+"line": 10.5,
+"bet_at": "+119"
 },
 {
+"line": 12.5,
+"bet_at": "-133"
+}
+],
+"key": "401910171:pr:3138160",
+"game_id": 401910171,
+"player_id": 3138160,
+"name": "Caleb Martin",
+"market": "pr",
 "line": 11.5,
-"bet_at": "-138"
+"dec": 1.8064516129032258,
+"updated": "2026-12-22T23:15Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "DAL",
+"opp": "GS",
+"game": "DAL @ GS",
+"flags": [
+"Teammate questionable: Naji Marshall. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 16.411972986095424,
+"q_under": 0.5273190869354054,
+"p_under": 0.5386114149921621,
+"ev": -0.04386035633174312,
+"bet_at": "-110",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+112"
+},
+{
+"line": 17.5,
+"bet_at": "-134"
+}
+],
+"key": "401910169:pr:5160992",
+"game_id": 401910169,
+"player_id": 5160992,
+"name": "Alex Sarr",
+"market": "pr",
+"line": 16.5,
+"dec": 1.7751937984496124,
+"updated": "2026-12-23T02:26Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 1.1337659417527823,
+"q_under": 0.6557927685284362,
+"p_under": 0.6665250736520478,
+"ev": -0.044935933424987695,
+"bet_at": "-183",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+219"
+},
+{
+"line": 2.5,
+"bet_at": "-562"
+}
+],
+"key": "401910169:tpm:4432241",
+"game_id": 401910169,
+"player_id": 4432241,
+"name": "Jamal Shead",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.432900432900433,
+"updated": "2026-12-23T01:43Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "TOR",
+"opp": "WSH",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 1.2615513322317287,
+"q_under": 0.6113779888810924,
+"p_under": 0.6226084167834275,
+"ev": -0.046216893438153606,
+"bet_at": "-153",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+256"
+},
+{
+"line": 2.5,
+"bet_at": "-454"
+}
+],
+"key": "401910171:tpm:4997536",
+"game_id": 401910171,
+"player_id": 4997536,
+"name": "Gui Santos",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.5319148936170213,
+"updated": "2026-12-22T23:15Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "GS",
+"opp": "DAL",
+"game": "DAL @ GS",
+"flags": [
+"Teammate questionable: Charles Bassey. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 3.159795422114637,
+"q_under": 0.41650294695481327,
+"p_under": 0.42341194965922013,
+"ev": -0.047323113266754646,
+"bet_at": "+143",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+354"
+},
+{
+"line": 3.5,
+"bet_at": "-147"
+}
+],
+"key": "401910170:tpm:4395702",
+"game_id": 401910170,
+"player_id": 4395702,
+"name": "Isaiah Joe",
+"market": "tpm",
+"line": 2.5,
+"dec": 2.25,
+"updated": "2026-12-23T03:03Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 10.400370574363178,
+"q_under": 0.5030539946249695,
+"p_under": 0.5108671502964438,
+"ev": -0.04873013393075987,
+"bet_at": "+102",
+"alts": [
+{
+"line": 8.5,
+"bet_at": "+131"
+},
+{
+"line": 10.5,
+"bet_at": "-125"
 }
 ],
 "key": "401910170:pr:4683771",
@@ -1692,54 +1929,209 @@
 "player_id": 4683771,
 "name": "Ronald Holland II",
 "market": "pr",
-"line": 10.5,
-"dec": 1.7874015748031495,
-"updated": "2026-12-22T21:46Z",
+"line": 9.5,
+"dec": 1.8620689655172413,
+"updated": "2026-12-23T02:23Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "DET",
 "opp": "OKC",
 "game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 13.212324765328336,
+"q_under": 0.5101214574898785,
+"p_under": 0.5184705851910982,
+"ev": -0.0494705938163198,
+"bet_at": "-101",
+"alts": [
+{
+"line": 11.5,
+"bet_at": "+124"
+},
+{
+"line": 13.5,
+"bet_at": "-126"
+}
+],
+"key": "401910170:pr:4066372",
+"game_id": 401910170,
+"player_id": 4066372,
+"name": "Kevin Huerter",
+"market": "pr",
+"line": 12.5,
+"dec": 1.8333333333333335,
+"updated": "2026-12-23T02:36Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 14.949971153967024,
+"q_under": 0.5211864406779663,
+"p_under": 0.5298844877298858,
+"ev": -0.04957226804004611,
+"bet_at": "-106",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+117"
+},
+{
+"line": 15.5,
+"bet_at": "-131"
+}
+],
+"key": "401910171:pr:4278594",
+"game_id": 401910171,
+"player_id": 4278594,
+"name": "Naji Marshall",
+"market": "pr",
+"line": 14.5,
+"dec": 1.7936507936507935,
+"updated": "2026-12-23T02:05Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "DAL",
+"opp": "GS",
+"game": "DAL @ GS",
 "flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
+"He's questionable: confirm he's active"
 ],
 "started": false
 },
 {
-"mu": 34.143428943305025,
-"q_under": 0.48173997727641615,
-"p_under": 0.4929376165955821,
-"ev": -0.04202689605009513,
-"bet_at": "+109",
+"mu": 20.01253126598808,
+"q_under": 0.47881355932203395,
+"p_under": 0.4858165305428407,
+"ev": -0.05150105941635874,
+"bet_at": "+112",
 "alts": [
 {
-"line": 32.5,
-"bet_at": "+132"
+"line": 17.5,
+"bet_at": "+137"
 },
 {
-"line": 34.5,
-"bet_at": "-111"
+"line": 19.5,
+"bet_at": "-109"
 }
 ],
-"key": "401910169:pr:6583",
+"key": "401910169:pr:4277905",
 "game_id": 401910169,
-"player_id": 6583,
-"name": "Anthony Davis",
+"player_id": 4277905,
+"name": "Trae Young",
 "market": "pr",
-"line": 33.5,
-"dec": 1.9433962264150944,
-"updated": "2026-12-22T22:30Z",
+"line": 18.5,
+"dec": 1.9523809523809523,
+"updated": "2026-12-23T02:22Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "WSH",
 "opp": "TOR",
 "game": "TOR @ WSH",
 "flags": [],
+"started": true
+},
+{
+"mu": 17.123282066093477,
+"q_under": 0.47969543147208116,
+"p_under": 0.4857523813948529,
+"ev": -0.05162630299100157,
+"bet_at": "+112",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+139"
+},
+{
+"line": 16.5,
+"bet_at": "-110"
+}
+],
+"key": "401910170:pr:3157465",
+"game_id": 401910170,
+"player_id": 3157465,
+"name": "Duncan Robinson",
+"market": "pr",
+"line": 15.5,
+"dec": 1.9523809523809523,
+"updated": "2026-12-23T02:47Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
 "started": false
 },
 {
-"mu": 19.101585441001752,
-"q_under": 0.49490917976704407,
-"p_under": 0.5056203462068722,
-"ev": -0.04293291610842043,
+"mu": 15.427460900419485,
+"q_under": 0.5101214574898785,
+"p_under": 0.5169925413810919,
+"ev": -0.05218034080133149,
+"bet_at": "-101",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+123"
+},
+{
+"line": 15.5,
+"bet_at": "-124"
+}
+],
+"key": "401910170:pr:4278562",
+"game_id": 401910170,
+"player_id": 4278562,
+"name": "Paul Reed",
+"market": "pr",
+"line": 14.5,
+"dec": 1.8333333333333335,
+"updated": "2026-12-22T21:45Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.8490772305481875,
+"q_under": 0.4628717746700808,
+"p_under": 0.46920191673036904,
+"ev": -0.052212128204654484,
+"bet_at": "+120",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+441"
+},
+{
+"line": 2.5,
+"bet_at": "-223"
+}
+],
+"key": "401910170:tpm:3908845",
+"game_id": 401910170,
+"player_id": 3908845,
+"name": "John Collins",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.02,
+"updated": "2026-12-22T14:32Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 19.804931822057274,
+"q_under": 0.4989820846905537,
+"p_under": 0.504832194920459,
+"ev": -0.052332546377383826,
 "bet_at": "+104",
 "alts": [
 {
@@ -1751,366 +2143,13 @@
 "bet_at": "-117"
 }
 ],
-"key": "401910170:pr:5107199",
-"game_id": 401910170,
-"player_id": 5107199,
-"name": "Daniss Jenkins",
-"market": "pr",
-"line": 18.5,
-"dec": 1.8928571428571428,
-"updated": "2026-12-22T23:04Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.7966083251461835,
-"q_under": 0.4561503960301555,
-"p_under": 0.4667222652368489,
-"ev": -0.04321935626445983,
-"bet_at": "+121",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+447"
-},
-{
-"line": 2.5,
-"bet_at": "-223"
-}
-],
-"key": "401910170:tpm:4278073",
-"game_id": 401910170,
-"player_id": 4278073,
-"name": "Shai Gilgeous-Alexander",
-"market": "tpm",
-"line": 1.5,
-"dec": 2.05,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "OKC",
-"opp": "DET",
-"game": "DET @ OKC",
-"flags": [],
-"started": false
-},
-{
-"mu": 14.949971153966631,
-"q_under": 0.5040451438048623,
-"p_under": 0.5148402442361054,
-"ev": -0.04512535898089842,
-"bet_at": "+100",
-"alts": [
-{
-"line": 13.5,
-"bet_at": "+124"
-},
-{
-"line": 15.5,
-"bet_at": "-123"
-}
-],
-"key": "401910171:pr:4278594",
-"game_id": 401910171,
-"player_id": 4278594,
-"name": "Naji Marshall",
-"market": "pr",
-"line": 14.5,
-"dec": 1.8547008547008548,
-"updated": "2026-12-22T23:15Z",
-"start": "2026-12-23T03:30:00+00:00",
-"team": "DAL",
-"opp": "GS",
-"game": "DAL @ GS",
-"flags": [
-"He's questionable: confirm he's active"
-],
-"started": false
-},
-{
-"mu": 3.159795422114529,
-"q_under": 0.5888861719036558,
-"p_under": 0.5992470607559761,
-"ev": -0.04616887962510319,
-"bet_at": "-139",
-"alts": [
-{
-"line": 2.5,
-"bet_at": "+151"
-},
-{
-"line": 4.5,
-"bet_at": "-271"
-}
-],
-"key": "401910170:tpm:4395702",
-"game_id": 401910170,
-"player_id": 4395702,
-"name": "Isaiah Joe",
-"market": "tpm",
-"line": 3.5,
-"dec": 1.5917159763313609,
-"updated": "2026-12-22T23:04Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 20.025002725824134,
-"q_under": 0.47764591123394573,
-"p_under": 0.4847123167157634,
-"ev": -0.049218147980617855,
-"bet_at": "+112",
-"alts": [
-{
-"line": 17.5,
-"bet_at": "+138"
-},
-{
-"line": 19.5,
-"bet_at": "-108"
-}
-],
-"key": "401910169:pr:3134908",
-"game_id": 401910169,
-"player_id": 3134908,
-"name": "Jakob Poeltl",
-"market": "pr",
-"line": 18.5,
-"dec": 1.9615384615384617,
-"updated": "2026-12-22T22:07Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "TOR",
-"opp": "WSH",
-"game": "TOR @ WSH",
-"flags": [
-"He's questionable: confirm he's active"
-],
-"started": false
-},
-{
-"mu": 17.123282066093758,
-"q_under": 0.5162199424192044,
-"p_under": 0.5242864966795746,
-"ev": -0.049464319028088344,
-"bet_at": "-104",
-"alts": [
-{
-"line": 15.5,
-"bet_at": "+119"
-},
-{
-"line": 17.5,
-"bet_at": "-127"
-}
-],
-"key": "401910170:pr:3157465",
-"game_id": 401910170,
-"player_id": 3157465,
-"name": "Duncan Robinson",
-"market": "pr",
-"line": 16.5,
-"dec": 1.8130081300813008,
-"updated": "2026-12-22T21:10Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.179346637906253,
-"q_under": 0.6546672247802428,
-"p_under": 0.6623195495185195,
-"ev": -0.049715428951689566,
-"bet_at": "-180",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+220"
-},
-{
-"line": 2.5,
-"bet_at": "-543"
-}
-],
-"key": "401910169:tpm:5160992",
-"game_id": 401910169,
-"player_id": 5160992,
-"name": "Alex Sarr",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.434782608695652,
-"updated": "2026-12-22T19:39Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "WSH",
-"opp": "TOR",
-"game": "TOR @ WSH",
-"flags": [],
-"started": false
-},
-{
-"mu": 0.690988556792001,
-"q_under": 0.49694600537503053,
-"p_under": 0.5038395125511399,
-"ev": -0.05028481262484241,
-"bet_at": "+104",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-446"
-}
-],
-"key": "401910170:tpm:4683771",
-"game_id": 401910170,
-"player_id": 4683771,
-"name": "Ronald Holland II",
-"market": "tpm",
-"line": 0.5,
-"dec": 1.8849557522123894,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 1.849077230548099,
-"q_under": 0.46086548976722386,
-"p_under": 0.46761289654706506,
-"ev": -0.05074582000945782,
-"bet_at": "+120",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+444"
-},
-{
-"line": 2.5,
-"bet_at": "-221"
-}
-],
-"key": "401910170:tpm:3908845",
-"game_id": 401910170,
-"player_id": 3908845,
-"name": "John Collins",
-"market": "tpm",
-"line": 1.5,
-"dec": 2.0300000000000002,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"He's questionable: confirm he's active"
-],
-"started": false
-},
-{
-"mu": 1.8379225039181408,
-"q_under": 0.4656926428557153,
-"p_under": 0.472035873591269,
-"ev": -0.051207894081549465,
-"bet_at": "+118",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+437"
-},
-{
-"line": 2.5,
-"bet_at": "-226"
-}
-],
-"key": "401910169:tpm:4395625",
-"game_id": 401910169,
-"player_id": 4395625,
-"name": "RJ Barrett",
-"market": "tpm",
-"line": 1.5,
-"dec": 2.01,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "TOR",
-"opp": "WSH",
-"game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
-},
-{
-"mu": 20.0125312659875,
-"q_under": 0.48581617766250607,
-"p_under": 0.49197540894399605,
-"ev": -0.052491804996748326,
-"bet_at": "+109",
-"alts": [
-{
-"line": 17.5,
-"bet_at": "+134"
-},
-{
-"line": 19.5,
-"bet_at": "-111"
-}
-],
-"key": "401910169:pr:4277905",
-"game_id": 401910169,
-"player_id": 4277905,
-"name": "Trae Young",
-"market": "pr",
-"line": 18.5,
-"dec": 1.925925925925926,
-"updated": "2026-12-22T22:07Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "WSH",
-"opp": "TOR",
-"game": "TOR @ WSH",
-"flags": [],
-"started": false
-},
-{
-"mu": 19.804931822056968,
-"q_under": 0.49393105680530835,
-"p_under": 0.5003930361792043,
-"ev": -0.05282746723222054,
-"bet_at": "+106",
-"alts": [
-{
-"line": 17.5,
-"bet_at": "+129"
-},
-{
-"line": 19.5,
-"bet_at": "-115"
-}
-],
 "key": "401910171:pr:4278049",
 "game_id": 401910171,
 "player_id": 4278049,
 "name": "Daniel Gafford",
 "market": "pr",
 "line": 18.5,
-"dec": 1.8928571428571428,
+"dec": 1.8771929824561404,
 "updated": "2026-12-22T23:15Z",
 "start": "2026-12-23T03:30:00+00:00",
 "team": "DAL",
@@ -2122,10 +2161,10 @@
 "started": false
 },
 {
-"mu": 1.0245190989666877,
+"mu": 1.0245190989667115,
 "q_under": 0.38120429438307135,
-"p_under": 0.38473675691976283,
-"ev": -0.05354757797738341,
+"p_under": 0.38473675691976106,
+"ev": -0.05354757797738785,
 "bet_at": "+168",
 "alts": [
 {
@@ -2151,112 +2190,83 @@
 "started": false
 },
 {
-"mu": 2.334681440446708,
-"q_under": 0.5961820851688693,
-"p_under": 0.6006236222880025,
-"ev": -0.056162879261710374,
-"bet_at": "-140",
+"mu": 23.607966660437906,
+"q_under": 0.5080942166821805,
+"p_under": 0.5139878240678505,
+"ev": -0.05408963469866168,
+"bet_at": "+100",
 "alts": [
 {
-"line": 1.5,
-"bet_at": "+182"
+"line": 21.5,
+"bet_at": "+122"
 },
 {
-"line": 3.5,
-"bet_at": "-311"
+"line": 23.5,
+"bet_at": "-120"
 }
 ],
-"key": "401910169:tpm:4277905",
-"game_id": 401910169,
-"player_id": 4277905,
-"name": "Trae Young",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.5714285714285714,
-"updated": "2026-12-22T21:15Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "WSH",
-"opp": "TOR",
-"game": "TOR @ WSH",
-"flags": [],
-"started": false
-},
-{
-"mu": 0.46966496198802704,
-"q_under": 0.6319018404907976,
-"p_under": 0.6346104808680215,
-"ev": -0.05732617890478353,
-"bet_at": "-161",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-843"
-}
-],
-"key": "401910171:tpm:4873153",
+"key": "401910171:pr:4709138",
 "game_id": 401910171,
-"player_id": 4873153,
-"name": "Morez Johnson Jr.",
-"market": "tpm",
-"line": 0.5,
-"dec": 1.4854368932038835,
-"updated": "2026-12-22T23:15Z",
+"player_id": 4709138,
+"name": "Brandin Podziemski",
+"market": "pr",
+"line": 22.5,
+"dec": 1.8403361344537816,
+"updated": "2026-12-22T23:55Z",
 "start": "2026-12-23T03:30:00+00:00",
-"team": "DAL",
-"opp": "GS",
+"team": "GS",
+"opp": "DAL",
 "game": "DAL @ GS",
 "flags": [
-"Teammate questionable: Naji Marshall. If he sits, wait for the next update"
+"Teammate questionable: Charles Bassey. If he sits, wait for the next update"
 ],
 "started": false
 },
 {
-"mu": 13.953241781632704,
-"q_under": 0.5101214574898785,
-"p_under": 0.5133496277215341,
-"ev": -0.058859015843854,
+"mu": 2.7456346021832077,
+"q_under": 0.5071288903372984,
+"p_under": 0.5117299831459354,
+"ev": -0.05460053961174638,
 "bet_at": "+101",
 "alts": [
 {
-"line": 11.5,
-"bet_at": "+126"
+"line": 1.5,
+"bet_at": "+253"
 },
 {
-"line": 13.5,
-"bet_at": "-124"
+"line": 3.5,
+"bet_at": "-212"
 }
 ],
-"key": "401910169:pr:4431893",
+"key": "401910169:tpm:4395724",
 "game_id": 401910169,
-"player_id": 4431893,
-"name": "Jamison Battle",
-"market": "pr",
-"line": 12.5,
-"dec": 1.8333333333333335,
-"updated": "2026-12-22T14:57Z",
+"player_id": 4395724,
+"name": "Immanuel Quickley",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.847457627118644,
+"updated": "2026-12-23T01:38Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "TOR",
 "opp": "WSH",
 "game": "TOR @ WSH",
-"flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
-],
-"started": false
+"flags": [],
+"started": true
 },
 {
-"mu": 37.79235008375198,
-"q_under": 0.5162199424192044,
-"p_under": 0.5190301693775692,
-"ev": -0.05899408316099242,
-"bet_at": "-102",
+"mu": 37.79235008375211,
+"q_under": 0.5071288903372984,
+"p_under": 0.5110434054817297,
+"ev": -0.0558689627540927,
+"bet_at": "+102",
 "alts": [
 {
 "line": 35.5,
-"bet_at": "+120"
+"bet_at": "+123"
 },
 {
 "line": 37.5,
-"bet_at": "-123"
+"bet_at": "-119"
 }
 ],
 "key": "401910171:pr:5041939",
@@ -2265,7 +2275,94 @@
 "name": "Cooper Flagg",
 "market": "pr",
 "line": 36.5,
-"dec": 1.8130081300813008,
+"dec": 1.847457627118644,
+"updated": "2026-12-23T03:01Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "DAL",
+"opp": "GS",
+"game": "DAL @ GS",
+"flags": [
+"Teammate questionable: Naji Marshall. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 1.1793466379062538,
+"q_under": 0.3427971423277264,
+"p_under": 0.3443052863419517,
+"ev": -0.05660351542305231,
+"bet_at": "+199",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-199"
+}
+],
+"key": "401910169:tpm:5160992",
+"game_id": 401910169,
+"player_id": 5160992,
+"name": "Alex Sarr",
+"market": "tpm",
+"line": 0.5,
+"dec": 2.74,
+"updated": "2026-12-23T02:03Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 1.893249133595475,
+"q_under": 0.46855983772819476,
+"p_under": 0.47135594278006343,
+"ev": -0.05728811443987314,
+"bet_at": "+119",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+436"
+},
+{
+"line": 2.5,
+"bet_at": "-223"
+}
+],
+"key": "401910169:tpm:4395625",
+"game_id": 401910169,
+"player_id": 4395625,
+"name": "RJ Barrett",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.0,
+"updated": "2026-12-23T01:38Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "TOR",
+"opp": "WSH",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 0.4696649619880224,
+"q_under": 0.6322692699287298,
+"p_under": 0.6349000699653062,
+"ev": -0.05838492038961829,
+"bet_at": "-161",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-844"
+}
+],
+"key": "401910171:tpm:4873153",
+"game_id": 401910171,
+"player_id": 4873153,
+"name": "Morez Johnson Jr.",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.4830917874396135,
 "updated": "2026-12-22T23:15Z",
 "start": "2026-12-23T03:30:00+00:00",
 "team": "DAL",
@@ -2277,52 +2374,110 @@
 "started": false
 },
 {
-"mu": 2.0175857958711023,
-"q_under": 0.44331173609490815,
-"p_under": 0.44502061622006295,
-"ev": -0.06100649977566708,
-"bet_at": "+131",
+"mu": 0.690988556792047,
+"q_under": 0.5162199424192044,
+"p_under": 0.5190722695766369,
+"ev": -0.05891775515780473,
+"bet_at": "-102",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-470"
+}
+],
+"key": "401910170:tpm:4683771",
+"game_id": 401910170,
+"player_id": 4683771,
+"name": "Ronald Holland II",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.8130081300813008,
+"updated": "2026-12-22T14:32Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.4826554173192994,
+"q_under": 0.5751633986928105,
+"p_under": 0.5785049061860101,
+"ev": -0.0599295274477335,
+"bet_at": "-128",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+482"
+"bet_at": "+300"
 },
 {
 "line": 2.5,
-"bet_at": "-198"
+"bet_at": "-355"
 }
 ],
-"key": "401910169:tpm:4431893",
-"game_id": 401910169,
-"player_id": 4431893,
-"name": "Jamison Battle",
-"market": "tpm",
+"key": "401910171:blk:4278049",
+"game_id": 401910171,
+"player_id": 4278049,
+"name": "Daniel Gafford",
+"market": "blk",
 "line": 1.5,
-"dec": 2.1100000000000003,
-"updated": "2026-12-22T14:32Z",
-"start": "2026-12-23T00:00:00+00:00",
-"team": "TOR",
-"opp": "WSH",
-"game": "TOR @ WSH",
+"dec": 1.625,
+"updated": "2026-12-23T03:16Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "DAL",
+"opp": "GS",
+"game": "DAL @ GS",
 "flags": [
-"Teammate questionable: Jakob Poeltl. If he sits, wait for the next update"
+"Teammate questionable: Naji Marshall. If he sits, wait for the next update"
 ],
 "started": false
 },
 {
-"mu": 20.710157695796394,
-"q_under": 0.5182600227235838,
-"p_under": 0.5161896317688259,
-"ev": -0.06752840712728225,
-"bet_at": "-100",
+"mu": 15.557211715092697,
+"q_under": 0.48581617766250607,
+"p_under": 0.4880676150058545,
+"ev": -0.060017926655391296,
+"bet_at": "+111",
+"alts": [
+{
+"line": 12.5,
+"bet_at": "+139"
+},
+{
+"line": 14.5,
+"bet_at": "-112"
+}
+],
+"key": "401910169:pr:4431893",
+"game_id": 401910169,
+"player_id": 4431893,
+"name": "Jamison Battle",
+"market": "pr",
+"line": 13.5,
+"dec": 1.925925925925926,
+"updated": "2026-12-23T01:42Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "TOR",
+"opp": "WSH",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 20.710157695797424,
+"q_under": 0.4898785425101214,
+"p_under": 0.4912450355438781,
+"ev": -0.06216856850714181,
+"bet_at": "+110",
 "alts": [
 {
 "line": 17.5,
-"bet_at": "+122"
+"bet_at": "+134"
 },
 {
 "line": 19.5,
-"bet_at": "-122"
+"bet_at": "-111"
 }
 ],
 "key": "401910170:pr:3908845",
@@ -2331,64 +2486,60 @@
 "name": "John Collins",
 "market": "pr",
 "line": 18.5,
-"dec": 1.8064516129032258,
-"updated": "2026-12-22T23:03Z",
+"dec": 1.9090909090909092,
+"updated": "2026-12-23T01:20Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "DET",
 "opp": "OKC",
 "game": "DET @ OKC",
-"flags": [
-"He's questionable: confirm he's active"
-],
+"flags": [],
 "started": false
 },
 {
-"mu": 3.445711922433153,
-"q_under": 0.41325511925583114,
-"p_under": 0.41066160859549405,
-"ev": -0.06779814848822852,
-"bet_at": "+151",
+"mu": 2.3346814404467624,
+"q_under": 0.3830010493179433,
+"p_under": 0.38272427731767666,
+"ev": -0.06232552057169205,
+"bet_at": "+169",
 "alts": [
 {
-"line": 1.5,
-"bet_at": "+371"
+"line": 0.5,
+"bet_at": "+616"
 },
 {
-"line": 3.5,
-"bet_at": "-137"
+"line": 2.5,
+"bet_at": "-150"
 }
 ],
-"key": "401910170:tpm:3157465",
-"game_id": 401910170,
-"player_id": 3157465,
-"name": "Duncan Robinson",
+"key": "401910169:tpm:4277905",
+"game_id": 401910169,
+"player_id": 4277905,
+"name": "Trae Young",
 "market": "tpm",
-"line": 2.5,
-"dec": 2.27,
-"updated": "2026-12-22T23:03Z",
-"start": "2026-12-23T01:00:00+00:00",
-"team": "DET",
-"opp": "OKC",
-"game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
-"started": false
+"line": 1.5,
+"dec": 2.45,
+"updated": "2026-12-22T22:07Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "WSH",
+"opp": "TOR",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
 },
 {
-"mu": 2.5842682849001846,
-"q_under": 0.576271186440678,
-"p_under": 0.5734275135620118,
-"ev": -0.0681802904617308,
-"bet_at": "-126",
+"mu": 2.5842682849000846,
+"q_under": 0.5603580698130197,
+"p_under": 0.5608384250615154,
+"ev": -0.06275994738042068,
+"bet_at": "-120",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+199"
+"bet_at": "+210"
 },
 {
 "line": 3.5,
-"bet_at": "-272"
+"bet_at": "-260"
 }
 ],
 "key": "401910170:tpm:5107199",
@@ -2397,31 +2548,60 @@
 "name": "Daniss Jenkins",
 "market": "tpm",
 "line": 2.5,
-"dec": 1.625,
+"dec": 1.6711409395973154,
 "updated": "2026-12-22T14:32Z",
 "start": "2026-12-23T01:00:00+00:00",
 "team": "DET",
 "opp": "OKC",
 "game": "DET @ OKC",
-"flags": [
-"Teammate questionable: John Collins. If he sits, wait for the next update"
-],
+"flags": [],
 "started": false
 },
 {
-"mu": 1.5126022396095633,
-"q_under": 0.5862154150197627,
-"p_under": 0.5797680574055841,
-"ev": -0.0751319084244253,
-"bet_at": "-129",
+"mu": 2.2397852309293222,
+"q_under": 0.4058694973462378,
+"p_under": 0.40493676846181725,
+"ev": -0.06459606485320213,
+"bet_at": "+154",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+298"
+"bet_at": "+563"
 },
 {
 "line": 2.5,
-"bet_at": "-355"
+"bet_at": "-166"
+}
+],
+"key": "401910169:tpm:4431893",
+"game_id": 401910169,
+"player_id": 4431893,
+"name": "Jamison Battle",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.31,
+"updated": "2026-12-23T01:39Z",
+"start": "2026-12-23T00:00:00+00:00",
+"team": "TOR",
+"opp": "WSH",
+"game": "TOR @ WSH",
+"flags": [],
+"started": true
+},
+{
+"mu": 1.512602239609568,
+"q_under": 0.596679915828852,
+"p_under": 0.5851833621893433,
+"ev": -0.08232609111216604,
+"bet_at": "-132",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+291"
+},
+{
+"line": 2.5,
+"bet_at": "-362"
 }
 ],
 "key": "401910169:blk:5160992",
@@ -2430,20 +2610,80 @@
 "name": "Alex Sarr",
 "market": "blk",
 "line": 1.5,
-"dec": 1.5952380952380953,
+"dec": 1.5681818181818183,
 "updated": "2026-12-22T14:32Z",
 "start": "2026-12-23T00:00:00+00:00",
 "team": "WSH",
 "opp": "TOR",
 "game": "TOR @ WSH",
 "flags": [],
+"started": true
+},
+{
+"mu": 3.445711922433096,
+"q_under": 0.4477392836171462,
+"p_under": 0.4378271462081429,
+"ev": -0.0849412644249814,
+"bet_at": "+135",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+333"
+},
+{
+"line": 3.5,
+"bet_at": "-153"
+}
+],
+"key": "401910170:tpm:3157465",
+"game_id": 401910170,
+"player_id": 3157465,
+"name": "Duncan Robinson",
+"market": "tpm",
+"line": 2.5,
+"dec": 2.09,
+"updated": "2026-12-22T23:03Z",
+"start": "2026-12-23T01:00:00+00:00",
+"team": "DET",
+"opp": "OKC",
+"game": "DET @ OKC",
+"flags": [],
 "started": false
 },
 {
-"mu": 1.9196171250146323,
+"mu": 1.2153354604988844,
+"q_under": 0.3537295397121828,
+"p_under": 0.3413292575716096,
+"ev": -0.09547746743523466,
+"bet_at": "+202",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-194"
+}
+],
+"key": "401910171:blk:4397886",
+"game_id": 401910171,
+"player_id": 4397886,
+"name": "Charles Bassey",
+"market": "blk",
+"line": 0.5,
+"dec": 2.65,
+"updated": "2026-12-23T00:42Z",
+"start": "2026-12-23T03:30:00+00:00",
+"team": "GS",
+"opp": "DAL",
+"game": "DAL @ GS",
+"flags": [
+"He's questionable: confirm he's active"
+],
+"started": false
+},
+{
+"mu": 1.9196171250146414,
 "q_under": 0.5391345102327763,
-"p_under": 0.5001793749586564,
-"ev": -0.132041672865861,
+"p_under": 0.500179374958659,
+"ev": -0.13204167286585633,
 "bet_at": "+106",
 "alts": [
 {
@@ -2468,7 +2708,7 @@
 "opp": "TOR",
 "game": "TOR @ WSH",
 "flags": [],
-"started": false
+"started": true
 }
 ],
 "plays": [
@@ -2507,23 +2747,23 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2026-12-22T14:28-06:00",
+"ts": "2026-12-22T18:51-06:00",
 "line": 1.5,
-"dec": 2.15,
-"price": "+115",
-"ev": 0.14067324359692335,
-"mu": 1.3316273895251736,
-"p_under": 0.5305456946962435,
-"q_under": 0.43474525302861067,
-"bet_at": "-106",
+"dec": 2.1799999999999997,
+"price": "+118",
+"ev": 0.12896634025988907,
+"mu": 1.3902809116869532,
+"p_under": 0.5178744680091235,
+"q_under": 0.4288622634582653,
+"bet_at": "-101",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+370"
+"bet_at": "+386"
 },
 {
 "line": 2.5,
-"bet_at": "-309"
+"bet_at": "-291"
 }
 ],
 "updated": "2026-12-22T14:32Z"
@@ -2570,26 +2810,26 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2026-12-22T14:28-06:00",
-"line": 9.5,
-"dec": 1.7575757575757576,
-"price": "-132",
-"ev": 0.10651675240357128,
-"mu": 2.916371546495173,
-"p_under": 0.6295698763675492,
-"q_under": 0.5322580645161291,
-"bet_at": "-157",
+"ts": "2026-12-22T18:51-06:00",
+"line": 8.5,
+"dec": 1.9433962264150944,
+"price": "-106",
+"ev": 0.09026769272918633,
+"mu": 3.4834189709596792,
+"p_under": 0.5610115312101639,
+"q_under": 0.48173997727641615,
+"bet_at": "-120",
 "alts": [
 {
-"line": 8.5,
-"bet_at": "-102"
+"line": 7.5,
+"bet_at": "+124"
 },
 {
-"line": 10.5,
-"bet_at": "-237"
+"line": 9.5,
+"bet_at": "-177"
 }
 ],
-"updated": "2026-12-22T21:47Z"
+"updated": "2026-12-23T02:17Z"
 },
 "ok": true,
 "flags": [],
