@@ -161,7 +161,7 @@
 ],
 "updated": "2026-12-23T20:30Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-23T14:02-06:00",
@@ -192,6 +192,8 @@
 "start": "2026-12-24T00:00:00+00:00",
 "status": "play",
 "dup": false,
-"dup_of": "blk"
+"dup_of": "blk",
+"actual": 3.0,
+"profit": -1.0
 }
 }
