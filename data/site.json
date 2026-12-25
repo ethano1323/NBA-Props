@@ -1,6 +1,6 @@
 {
-"updated": "2026-12-24T18:27-06:00",
-"today": "2026-12-24",
+"updated": "2026-12-25T00:36-06:00",
+"today": "2026-12-25",
 "box_latest": "2026-12-23",
 "warnings": [],
 "unmatched": [],
@@ -358,10 +358,3524 @@
 0.20942935834891968
 ]
 },
-"out": [],
-"games": [],
-"props": [],
+"out": [
+"Ajay Mitchell",
+"Anthony Edwards",
+"Bones Hyland",
+"Cason Wallace",
+"Chet Holmgren",
+"De'Aaron Fox",
+"De'Anthony Melton",
+"Donte DiVincenzo",
+"Draymond Green",
+"Jalen Williams",
+"Jimmy Butler III",
+"Joel Embiid",
+"Keldon Johnson",
+"Kristaps Porzingis",
+"Landry Shamet",
+"Luka Doncic",
+"Moses Moody",
+"Terrence Shannon Jr."
+],
+"games": [
+{
+"id": 401909097,
+"start": "2026-12-25T17:00Z",
+"away": "SA",
+"home": "NY"
+},
+{
+"id": 401909098,
+"start": "2026-12-25T19:30Z",
+"away": "MIA",
+"home": "BOS"
+},
+{
+"id": 401909099,
+"start": "2026-12-25T22:00Z",
+"away": "PHI",
+"home": "LAL"
+},
+{
+"id": 401909100,
+"start": "2026-12-26T01:00Z",
+"away": "OKC",
+"home": "MIN"
+},
+{
+"id": 401909101,
+"start": "2026-12-26T03:30Z",
+"away": "DEN",
+"home": "GS"
+}
+],
+"props": [
+{
+"mu": 0.8545554948593879,
+"q_under": 0.6563786645203231,
+"p_under": 0.7260135968854718,
+"ev": 0.037607415291253776,
+"bet_at": "-239",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+179"
+},
+{
+"line": 2.5,
+"bet_at": "-761"
+}
+],
+"key": "401909098:blk:3032977",
+"game_id": 401909098,
+"player_id": 3032977,
+"name": "Giannis Antetokounmpo",
+"market": "blk",
+"line": 1.5,
+"dec": 1.4291845493562232,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 7.5876413910551745,
+"q_under": 0.5010179153094463,
+"p_under": 0.5493511649080125,
+"ev": 0.027047830045414667,
+"bet_at": "-114",
+"alts": [
+{
+"line": 10.5,
+"bet_at": "+115"
+},
+{
+"line": 12.5,
+"bet_at": "-150"
+}
+],
+"key": "401909099:pr:5105637",
+"game_id": 401909099,
+"player_id": 5105637,
+"name": "Adem Bona",
+"market": "pr",
+"line": 11.5,
+"dec": 1.8695652173913042,
+"updated": "2026-12-25T04:05Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"He's questionable: confirm he's active",
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 17.1379961303085,
+"q_under": 0.48173997727641615,
+"p_under": 0.525366222196421,
+"ev": 0.02099473370247873,
+"bet_at": "-104",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+118"
+},
+{
+"line": 22.5,
+"bet_at": "-128"
+}
+],
+"key": "401909099:pr:4397014",
+"game_id": 401909099,
+"player_id": 4397014,
+"name": "Quentin Grimes",
+"market": "pr",
+"line": 21.5,
+"dec": 1.9433962264150944,
+"updated": "2026-12-25T06:03Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 31.504970081516323,
+"q_under": 0.5162199424192044,
+"p_under": 0.5616394196474395,
+"ev": 0.01825683399495115,
+"bet_at": "-120",
+"alts": [
+{
+"line": 36.5,
+"bet_at": "+101"
+},
+{
+"line": 38.5,
+"bet_at": "-145"
+}
+],
+"key": "401909100:pr:4278073",
+"game_id": 401909100,
+"player_id": 4278073,
+"name": "Shai Gilgeous-Alexander",
+"market": "pr",
+"line": 37.5,
+"dec": 1.8130081300813008,
+"updated": "2026-12-24T11:32Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 0.5390342063245207,
+"q_under": 0.5110619469026549,
+"p_under": 0.5562605234417048,
+"ev": 0.015979964302617944,
+"bet_at": "-117",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-556"
+}
+],
+"key": "401909098:blk:4066261",
+"game_id": 401909098,
+"player_id": 4066261,
+"name": "Bam Adebayo",
+"market": "blk",
+"line": 0.5,
+"dec": 1.8264462809917354,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 17.704647520652255,
+"q_under": 0.47764591123394573,
+"p_under": 0.5179157461561954,
+"ev": 0.01591165592176802,
+"bet_at": "-101",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+121"
+},
+{
+"line": 22.5,
+"bet_at": "-124"
+}
+],
+"key": "401909100:pr:5174983",
+"game_id": 401909100,
+"player_id": 5174983,
+"name": "Aday Mara",
+"market": "pr",
+"line": 21.5,
+"dec": 1.9615384615384617,
+"updated": "2026-12-25T05:45Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 33.98216748058729,
+"q_under": 0.48784883956417835,
+"p_under": 0.5283799321423975,
+"ev": 0.01313216346569801,
+"bet_at": "-105",
+"alts": [
+{
+"line": 37.5,
+"bet_at": "+115"
+},
+{
+"line": 39.5,
+"bet_at": "-127"
+}
+],
+"key": "401909098:pr:3032977",
+"game_id": 401909098,
+"player_id": 3032977,
+"name": "Giannis Antetokounmpo",
+"market": "pr",
+"line": 38.5,
+"dec": 1.9174311926605505,
+"updated": "2026-12-25T03:15Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 24.77028297373486,
+"q_under": 0.5211864406779663,
+"p_under": 0.5592073090341226,
+"ev": 0.0030226336643786045,
+"bet_at": "-119",
+"alts": [
+{
+"line": 28.5,
+"bet_at": "+102"
+},
+{
+"line": 30.5,
+"bet_at": "-143"
+}
+],
+"key": "401909099:pr:4431678",
+"game_id": 401909099,
+"player_id": 4431678,
+"name": "Tyrese Maxey",
+"market": "pr",
+"line": 29.5,
+"dec": 1.7936507936507935,
+"updated": "2026-12-25T07:14Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 1.9978236455148362,
+"q_under": 0.5314401622718052,
+"p_under": 0.5675877840983987,
+"ev": 0.0008609017307641409,
+"bet_at": "-123",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+216"
+},
+{
+"line": 3.5,
+"bet_at": "-292"
+}
+],
+"key": "401909099:tpm:4431678",
+"game_id": 401909099,
+"player_id": 4431678,
+"name": "Tyrese Maxey",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.7633587786259541,
+"updated": "2026-12-25T04:05Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 19.818218162056205,
+"q_under": 0.47969543147208116,
+"p_under": 0.5121019515374008,
+"ev": -0.00018190414126517673,
+"bet_at": "+101",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+123"
+},
+{
+"line": 23.5,
+"bet_at": "-120"
+}
+],
+"key": "401909100:pr:4397002",
+"game_id": 401909100,
+"player_id": 4397002,
+"name": "Ayo Dosunmu",
+"market": "pr",
+"line": 22.5,
+"dec": 1.9523809523809523,
+"updated": "2026-12-25T02:15Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"Teammate questionable: Jonathan Kuminga. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 21.625489534959385,
+"q_under": 0.48581617766250607,
+"p_under": 0.5181595651740263,
+"ev": -0.0020630596648382182,
+"bet_at": "-101",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+119"
+},
+{
+"line": 25.5,
+"bet_at": "-122"
+}
+],
+"key": "401909100:pr:4431671",
+"game_id": 401909100,
+"player_id": 4431671,
+"name": "Jaden McDaniels",
+"market": "pr",
+"line": 24.5,
+"dec": 1.925925925925926,
+"updated": "2026-12-25T05:41Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"Teammate questionable: Jonathan Kuminga. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 1.1292670247599772,
+"q_under": 0.549650141432187,
+"p_under": 0.5846614160274275,
+"ev": -0.0036051924039616212,
+"bet_at": "-131",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+310"
+},
+{
+"line": 2.5,
+"bet_at": "-417"
+}
+],
+"key": "401909100:tpm:2991350",
+"game_id": 401909100,
+"player_id": 2991350,
+"name": "Alex Caruso",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.704225352112676,
+"updated": "2026-12-25T04:38Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.477253592482335,
+"q_under": 0.45887546468401486,
+"p_under": 0.48793663574238355,
+"ev": -0.004609263085537552,
+"bet_at": "+111",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+425"
+},
+{
+"line": 2.5,
+"bet_at": "-259"
+}
+],
+"key": "401909098:tpm:4278053",
+"game_id": 401909098,
+"player_id": 4278053,
+"name": "Davion Mitchell",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.04,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 10.0521763318247,
+"q_under": 0.5060689431946916,
+"p_under": 0.538769142867825,
+"ev": -0.004646837752662392,
+"bet_at": "-110",
+"alts": [
+{
+"line": 11.5,
+"bet_at": "+116"
+},
+{
+"line": 13.5,
+"bet_at": "-139"
+}
+],
+"key": "401909100:pr:2991350",
+"game_id": 401909100,
+"player_id": 2991350,
+"name": "Alex Caruso",
+"market": "pr",
+"line": 12.5,
+"dec": 1.847457627118644,
+"updated": "2026-12-25T04:39Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 25.478078951625896,
+"q_under": 0.4979776735156123,
+"p_under": 0.5289468926168946,
+"ev": -0.007064605087583664,
+"bet_at": "-106",
+"alts": [
+{
+"line": 27.5,
+"bet_at": "+114"
+},
+{
+"line": 29.5,
+"bet_at": "-127"
+}
+],
+"key": "401909099:pr:3917376",
+"game_id": 401909099,
+"player_id": 3917376,
+"name": "Jaylen Brown",
+"market": "pr",
+"line": 28.5,
+"dec": 1.8771929824561404,
+"updated": "2026-12-25T05:29Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 15.76477932578501,
+"q_under": 0.5121511604358217,
+"p_under": 0.5423543170091623,
+"ev": -0.00941897471880282,
+"bet_at": "-111",
+"alts": [
+{
+"line": 17.5,
+"bet_at": "+110"
+},
+{
+"line": 19.5,
+"bet_at": "-136"
+}
+],
+"key": "401909098:pr:4066354",
+"game_id": 401909098,
+"player_id": 4066354,
+"name": "Payton Pritchard",
+"market": "pr",
+"line": 18.5,
+"dec": 1.8264462809917354,
+"updated": "2026-12-25T03:05Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.7919730485884156,
+"q_under": 0.5946385773885257,
+"p_under": 0.6285819258984693,
+"ev": -0.01016409370011162,
+"bet_at": "-157",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+174"
+},
+{
+"line": 3.5,
+"bet_at": "-386"
+}
+],
+"key": "401909099:tpm:4397014",
+"game_id": 401909099,
+"player_id": 4397014,
+"name": "Quentin Grimes",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.5747126436781609,
+"updated": "2026-12-25T04:26Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 23.4140099157237,
+"q_under": 0.48378005758079556,
+"p_under": 0.5113772454267982,
+"ev": -0.010700095295820278,
+"bet_at": "+101",
+"alts": [
+{
+"line": 24.5,
+"bet_at": "+122"
+},
+{
+"line": 26.5,
+"bet_at": "-119"
+}
+],
+"key": "401909101:pr:5175737",
+"game_id": 401909101,
+"player_id": 5175737,
+"name": "Yaxel Lendeborg",
+"market": "pr",
+"line": 25.5,
+"dec": 1.9345794392523366,
+"updated": "2026-12-25T07:15Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "GS",
+"opp": "DEN",
+"game": "DEN @ GS",
+"flags": [
+"Teammate questionable: Stephen Curry. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 18.915809533214663,
+"q_under": 0.5112107623318386,
+"p_under": 0.5394062337213563,
+"ev": -0.011088571510846634,
+"bet_at": "-110",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+111"
+},
+{
+"line": 22.5,
+"bet_at": "-134"
+}
+],
+"key": "401909100:pr:4222252",
+"game_id": 401909100,
+"player_id": 4222252,
+"name": "Isaiah Hartenstein",
+"market": "pr",
+"line": 21.5,
+"dec": 1.8333333333333335,
+"updated": "2026-12-25T02:00Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 25.398207981971904,
+"q_under": 0.4887892376681614,
+"p_under": 0.515586326868329,
+"ev": -0.011398694353387584,
+"bet_at": "-100",
+"alts": [
+{
+"line": 26.5,
+"bet_at": "+120"
+},
+{
+"line": 28.5,
+"bet_at": "-121"
+}
+],
+"key": "401909100:pr:4432816",
+"game_id": 401909100,
+"player_id": 4432816,
+"name": "LaMelo Ball",
+"market": "pr",
+"line": 27.5,
+"dec": 1.9174311926605505,
+"updated": "2026-12-25T05:49Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"Teammate questionable: Jonathan Kuminga. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 40.60237144748054,
+"q_under": 0.4846963761018609,
+"p_under": 0.510675242831482,
+"ev": -0.01205817508302065,
+"bet_at": "+102",
+"alts": [
+{
+"line": 41.5,
+"bet_at": "+124"
+},
+{
+"line": 43.5,
+"bet_at": "-120"
+}
+],
+"key": "401909097:pr:5104157",
+"game_id": 401909097,
+"player_id": 5104157,
+"name": "Victor Wembanyama",
+"market": "pr",
+"line": 42.5,
+"dec": 1.9345794392523366,
+"updated": "2026-12-25T06:12Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 14.102802984231046,
+"q_under": 0.5244090964566128,
+"p_under": 0.551660752073625,
+"ev": -0.013960702986512863,
+"bet_at": "-115",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+107"
+},
+{
+"line": 17.5,
+"bet_at": "-142"
+}
+],
+"key": "401909099:pr:4277811",
+"game_id": 401909099,
+"player_id": 4277811,
+"name": "Collin Sexton",
+"market": "pr",
+"line": 16.5,
+"dec": 1.7874015748031495,
+"updated": "2026-12-25T04:32Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 32.60663588525465,
+"q_under": 0.5182600227235838,
+"p_under": 0.545456204631744,
+"ev": -0.014659759374914039,
+"bet_at": "-113",
+"alts": [
+{
+"line": 34.5,
+"bet_at": "+107"
+},
+{
+"line": 36.5,
+"bet_at": "-135"
+}
+],
+"key": "401909101:pr:3112335",
+"game_id": 401909101,
+"player_id": 3112335,
+"name": "Nikola Jokic",
+"market": "pr",
+"line": 35.5,
+"dec": 1.8064516129032258,
+"updated": "2026-12-25T07:29Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 12.612018438264988,
+"q_under": 0.515303623898139,
+"p_under": 0.5410685960504307,
+"ev": -0.015432554727904835,
+"bet_at": "-111",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+113"
+},
+{
+"line": 15.5,
+"bet_at": "-138"
+}
+],
+"key": "401909100:pr:3133626",
+"game_id": 401909100,
+"player_id": 3133626,
+"name": "Kenrich Williams",
+"market": "pr",
+"line": 14.5,
+"dec": 1.819672131147541,
+"updated": "2026-12-25T03:20Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.295298745928569,
+"q_under": 0.5334995576288908,
+"p_under": 0.559337509603986,
+"ev": -0.01692195281723674,
+"bet_at": "-119",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+330"
+},
+{
+"line": 2.5,
+"bet_at": "-356"
+}
+],
+"key": "401909100:tpm:3133626",
+"game_id": 401909100,
+"player_id": 3133626,
+"name": "Kenrich Williams",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.7575757575757576,
+"updated": "2026-12-25T01:00Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.2173550376154898,
+"q_under": 0.5578547902047831,
+"p_under": 0.5841264975728551,
+"ev": -0.018508538091869475,
+"bet_at": "-131",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+304"
+},
+{
+"line": 2.5,
+"bet_at": "-401"
+}
+],
+"key": "401909099:tpm:3907498",
+"game_id": 401909099,
+"player_id": 3907498,
+"name": "Matisse Thybulle",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.6802721088435373,
+"updated": "2026-12-25T04:30Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.8964489789953145,
+"q_under": 0.39239526914999445,
+"p_under": 0.4105953944051315,
+"ev": -0.018677007371735832,
+"bet_at": "+151",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+557"
+},
+{
+"line": 2.5,
+"bet_at": "-177"
+}
+],
+"key": "401909100:tpm:4397002",
+"game_id": 401909100,
+"player_id": 4397002,
+"name": "Ayo Dosunmu",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.3899999999999997,
+"updated": "2026-12-25T04:37Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"Teammate questionable: Jonathan Kuminga. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 17.28954893982451,
+"q_under": 0.48581617766250607,
+"p_under": 0.5091282708107212,
+"ev": -0.019456663623796167,
+"bet_at": "+102",
+"alts": [
+{
+"line": 17.5,
+"bet_at": "+125"
+},
+{
+"line": 19.5,
+"bet_at": "-119"
+}
+],
+"key": "401909099:pr:5124612",
+"game_id": 401909099,
+"player_id": 5124612,
+"name": "VJ Edgecombe",
+"market": "pr",
+"line": 18.5,
+"dec": 1.925925925925926,
+"updated": "2026-12-25T05:29Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 25.285861108023706,
+"q_under": 0.5162199424192044,
+"p_under": 0.5402814648794732,
+"ev": -0.020465311641280404,
+"bet_at": "-110",
+"alts": [
+{
+"line": 26.5,
+"bet_at": "+109"
+},
+{
+"line": 28.5,
+"bet_at": "-133"
+}
+],
+"key": "401909098:pr:4066261",
+"game_id": 401909098,
+"player_id": 4066261,
+"name": "Bam Adebayo",
+"market": "pr",
+"line": 27.5,
+"dec": 1.8130081300813008,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 17.75751582458217,
+"q_under": 0.47268091306459437,
+"p_under": 0.4945471322662005,
+"ev": -0.020602738061053838,
+"bet_at": "+108",
+"alts": [
+{
+"line": 17.5,
+"bet_at": "+132"
+},
+{
+"line": 19.5,
+"bet_at": "-113"
+}
+],
+"key": "401909100:pr:4683778",
+"game_id": 401909100,
+"player_id": 4683778,
+"name": "Jared McCain",
+"market": "pr",
+"line": 18.5,
+"dec": 1.9803921568627452,
+"updated": "2026-12-25T07:29Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 20.952478877940862,
+"q_under": 0.5030539946249695,
+"p_under": 0.5255527878575245,
+"ev": -0.021384463989437275,
+"bet_at": "-104",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+116"
+},
+{
+"line": 23.5,
+"bet_at": "-126"
+}
+],
+"key": "401909100:pr:3032976",
+"game_id": 401909100,
+"player_id": 3032976,
+"name": "Rudy Gobert",
+"market": "pr",
+"line": 22.5,
+"dec": 1.8620689655172413,
+"updated": "2026-12-25T02:17Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"Teammate questionable: Jonathan Kuminga. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 13.062238526621812,
+"q_under": 0.47268091306459437,
+"p_under": 0.49352905405806513,
+"ev": -0.022618932159518046,
+"bet_at": "+109",
+"alts": [
+{
+"line": 12.5,
+"bet_at": "+136"
+},
+{
+"line": 14.5,
+"bet_at": "-115"
+}
+],
+"key": "401909098:pr:4601025",
+"game_id": 401909098,
+"player_id": 4601025,
+"name": "Pelle Larsson",
+"market": "pr",
+"line": 13.5,
+"dec": 1.9803921568627452,
+"updated": "2026-12-25T03:16Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 14.04290191448382,
+"q_under": 0.5101214574898785,
+"p_under": 0.533000063780873,
+"ev": -0.02283321640173286,
+"bet_at": "-107",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+116"
+},
+{
+"line": 16.5,
+"bet_at": "-133"
+}
+],
+"key": "401909098:pr:4278053",
+"game_id": 401909098,
+"player_id": 4278053,
+"name": "Davion Mitchell",
+"market": "pr",
+"line": 15.5,
+"dec": 1.8333333333333335,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 14.667813663381727,
+"q_under": 0.48581617766250607,
+"p_under": 0.5073472046401664,
+"ev": -0.022886865137457302,
+"bet_at": "+103",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+127"
+},
+{
+"line": 16.5,
+"bet_at": "-120"
+}
+],
+"key": "401909098:pr:6475",
+"game_id": 401909098,
+"player_id": 6475,
+"name": "Klay Thompson",
+"market": "pr",
+"line": 15.5,
+"dec": 1.925925925925926,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 11.86166786265354,
+"q_under": 0.5252688606776098,
+"p_under": 0.5484373293610814,
+"ev": -0.0230960070755738,
+"bet_at": "-114",
+"alts": [
+{
+"line": 12.5,
+"bet_at": "+110"
+},
+{
+"line": 14.5,
+"bet_at": "-142"
+}
+],
+"key": "401909098:pr:4351852",
+"game_id": 401909098,
+"player_id": 4351852,
+"name": "Mitchell Robinson",
+"market": "pr",
+"line": 13.5,
+"dec": 1.78125,
+"updated": "2026-12-25T03:11Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 24.76507498854206,
+"q_under": 0.5121511604358217,
+"p_under": 0.5340318750984213,
+"ev": -0.024619467795445438,
+"bet_at": "-108",
+"alts": [
+{
+"line": 25.5,
+"bet_at": "+112"
+},
+{
+"line": 27.5,
+"bet_at": "-130"
+}
+],
+"key": "401909099:pr:1966",
+"game_id": 401909099,
+"player_id": 1966,
+"name": "LeBron James",
+"market": "pr",
+"line": 26.5,
+"dec": 1.8264462809917354,
+"updated": "2026-12-25T07:19Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"He's questionable: confirm he's active",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 1.6216814569617586,
+"q_under": 0.46366014107949594,
+"p_under": 0.48271528983580103,
+"ev": -0.024915114531681937,
+"bet_at": "+113",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+426"
+},
+{
+"line": 2.5,
+"bet_at": "-245"
+}
+],
+"key": "401909100:tpm:5241364",
+"game_id": 401909100,
+"player_id": 5241364,
+"name": "Bennett Stirtz",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.02,
+"updated": "2026-12-25T04:06Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 31.67146888948574,
+"q_under": 0.5162199424192044,
+"p_under": 0.5375894107399838,
+"ev": -0.025346027682793593,
+"bet_at": "-109",
+"alts": [
+{
+"line": 32.5,
+"bet_at": "+110"
+},
+{
+"line": 34.5,
+"bet_at": "-131"
+}
+],
+"key": "401909099:pr:4066457",
+"game_id": 401909099,
+"player_id": 4066457,
+"name": "Austin Reaves",
+"market": "pr",
+"line": 33.5,
+"dec": 1.8130081300813008,
+"updated": "2026-12-25T04:29Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 20.520614321076334,
+"q_under": 0.49694600537503053,
+"p_under": 0.5168761395578814,
+"ev": -0.02571134755903781,
+"bet_at": "-101",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+120"
+},
+{
+"line": 22.5,
+"bet_at": "-122"
+}
+],
+"key": "401909100:pr:4433247",
+"game_id": 401909100,
+"player_id": 4433247,
+"name": "Jonathan Kuminga",
+"market": "pr",
+"line": 21.5,
+"dec": 1.8849557522123894,
+"updated": "2026-12-25T03:23Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"He's questionable: confirm he's active"
+],
+"started": false
+},
+{
+"mu": 1.3151186947740403,
+"q_under": 0.549650141432187,
+"p_under": 0.5705568157774308,
+"ev": -0.027642609731420853,
+"bet_at": "-124",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+314"
+},
+{
+"line": 2.5,
+"bet_at": "-368"
+}
+],
+"key": "401909099:tpm:4277811",
+"game_id": 401909099,
+"player_id": 4277811,
+"name": "Collin Sexton",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.704225352112676,
+"updated": "2026-12-25T04:31Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 22.240547064605053,
+"q_under": 0.5060689431946916,
+"p_under": 0.52628258606165,
+"ev": -0.02771522236068047,
+"bet_at": "-104",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+116"
+},
+{
+"line": 24.5,
+"bet_at": "-126"
+}
+],
+"key": "401909097:pr:5037871",
+"game_id": 401909097,
+"player_id": 5037871,
+"name": "Dylan Harper",
+"market": "pr",
+"line": 23.5,
+"dec": 1.847457627118644,
+"updated": "2026-12-25T07:39Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 35.92898464911698,
+"q_under": 0.5182600227235838,
+"p_under": 0.5378585490885373,
+"ev": -0.02838455648522309,
+"bet_at": "-109",
+"alts": [
+{
+"line": 36.5,
+"bet_at": "+110"
+},
+{
+"line": 38.5,
+"bet_at": "-132"
+}
+],
+"key": "401909098:pr:4065648",
+"game_id": 401909098,
+"player_id": 4065648,
+"name": "Jayson Tatum",
+"market": "pr",
+"line": 37.5,
+"dec": 1.8064516129032258,
+"updated": "2026-12-25T03:05Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 3.2516018291072823,
+"q_under": 0.5273190869354054,
+"p_under": 0.5472850717440839,
+"ev": -0.028462934655851035,
+"bet_at": "-113",
+"alts": [
+{
+"line": 2.5,
+"bet_at": "+185"
+},
+{
+"line": 4.5,
+"bet_at": "-221"
+}
+],
+"key": "401909098:tpm:6475",
+"game_id": 401909098,
+"player_id": 6475,
+"name": "Klay Thompson",
+"market": "tpm",
+"line": 3.5,
+"dec": 1.7751937984496124,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.3702189166560643,
+"q_under": 0.5182600227235838,
+"p_under": 0.5376333237985362,
+"ev": -0.028791415073612048,
+"bet_at": "-109",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+234"
+},
+{
+"line": 3.5,
+"bet_at": "-245"
+}
+],
+"key": "401909100:tpm:4683778",
+"game_id": 401909100,
+"player_id": 4683778,
+"name": "Jared McCain",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.8064516129032258,
+"updated": "2026-12-25T01:00Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.1585687123838178,
+"q_under": 0.6012291860215822,
+"p_under": 0.6222986543246368,
+"ev": -0.03004846616439283,
+"bet_at": "-153",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+263"
+},
+{
+"line": 2.5,
+"bet_at": "-472"
+}
+],
+"key": "401909098:tpm:4066261",
+"game_id": 401909098,
+"player_id": 4066261,
+"name": "Bam Adebayo",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.558659217877095,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.6142563513109063,
+"q_under": 0.4747311393223903,
+"p_under": 0.4919421551721813,
+"ev": -0.030444101942205704,
+"bet_at": "+109",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+411"
+},
+{
+"line": 2.5,
+"bet_at": "-254"
+}
+],
+"key": "401909100:tpm:4433247",
+"game_id": 401909100,
+"player_id": 4433247,
+"name": "Jonathan Kuminga",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.970873786407767,
+"updated": "2026-12-25T01:58Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"He's questionable: confirm he's active"
+],
+"started": false
+},
+{
+"mu": 23.360628834865693,
+"q_under": 0.5121511604358217,
+"p_under": 0.5307589753312447,
+"ev": -0.030597243403263863,
+"bet_at": "-106",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+113"
+},
+{
+"line": 25.5,
+"bet_at": "-128"
+}
+],
+"key": "401909098:pr:4251",
+"game_id": 401909098,
+"player_id": 4251,
+"name": "Paul George",
+"market": "pr",
+"line": 24.5,
+"dec": 1.8264462809917354,
+"updated": "2026-12-25T03:06Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 8.730281757528271,
+"q_under": 0.5293760129659644,
+"p_under": 0.5472960175249211,
+"ev": -0.03170704591744733,
+"bet_at": "-113",
+"alts": [
+{
+"line": 8.5,
+"bet_at": "+114"
+},
+{
+"line": 10.5,
+"bet_at": "-146"
+}
+],
+"key": "401909099:pr:3907498",
+"game_id": 401909099,
+"player_id": 3907498,
+"name": "Matisse Thybulle",
+"market": "pr",
+"line": 9.5,
+"dec": 1.7692307692307692,
+"updated": "2026-12-25T04:32Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.648596564044711,
+"q_under": 0.46979581974145224,
+"p_under": 0.48641080953488813,
+"ev": -0.031994329539480004,
+"bet_at": "+112",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+281"
+},
+{
+"line": 3.5,
+"bet_at": "-195"
+}
+],
+"key": "401909099:tpm:4066457",
+"game_id": 401909099,
+"player_id": 4066457,
+"name": "Austin Reaves",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.99009900990099,
+"updated": "2026-12-25T04:23Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.6662917763026446,
+"q_under": 0.467741935483871,
+"p_under": 0.48330779039385696,
+"ev": -0.033384419212286076,
+"bet_at": "+113",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+423"
+},
+{
+"line": 2.5,
+"bet_at": "-243"
+}
+],
+"key": "401909100:tpm:4278073",
+"game_id": 401909100,
+"player_id": 4278073,
+"name": "Shai Gilgeous-Alexander",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.0,
+"updated": "2026-12-24T07:22Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.5099033857621118,
+"q_under": 0.5080942166821805,
+"p_under": 0.5247917936004762,
+"ev": -0.034206699172232735,
+"bet_at": "-104",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+365"
+},
+{
+"line": 2.5,
+"bet_at": "-294"
+}
+],
+"key": "401909100:tpm:4431671",
+"game_id": 401909100,
+"player_id": 4431671,
+"name": "Jaden McDaniels",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.8403361344537816,
+"updated": "2026-12-25T01:58Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"Teammate questionable: Jonathan Kuminga. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 19.035750409118595,
+"q_under": 0.5091687041564792,
+"p_under": 0.5247003348460572,
+"ev": -0.0343750140228023,
+"bet_at": "-104",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+117"
+},
+{
+"line": 20.5,
+"bet_at": "-126"
+}
+],
+"key": "401909101:pr:4066648",
+"game_id": 401909101,
+"player_id": 4066648,
+"name": "Rui Hachimura",
+"market": "pr",
+"line": 19.5,
+"dec": 1.8403361344537816,
+"updated": "2026-12-25T03:47Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 14.425091250714505,
+"q_under": 0.49694600537503053,
+"p_under": 0.5121567728561771,
+"ev": -0.034607144970214776,
+"bet_at": "+101",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+126"
+},
+{
+"line": 15.5,
+"bet_at": "-122"
+}
+],
+"key": "401909101:pr:4431767",
+"game_id": 401909101,
+"player_id": 4431767,
+"name": "Christian Braun",
+"market": "pr",
+"line": 14.5,
+"dec": 1.8849557522123894,
+"updated": "2026-12-25T03:45Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 15.355214493527354,
+"q_under": 0.4989820846905537,
+"p_under": 0.5142687034076665,
+"ev": -0.03461839886631024,
+"bet_at": "+100",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+124"
+},
+{
+"line": 16.5,
+"bet_at": "-123"
+}
+],
+"key": "401909097:pr:4592479",
+"game_id": 401909097,
+"player_id": 4592479,
+"name": "Julian Champagnie",
+"market": "pr",
+"line": 15.5,
+"dec": 1.8771929824561404,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 17.61772362498715,
+"q_under": 0.48378005758079556,
+"p_under": 0.49895625691596057,
+"ev": -0.034729484284076184,
+"bet_at": "+106",
+"alts": [
+{
+"line": 16.5,
+"bet_at": "+130"
+},
+{
+"line": 18.5,
+"bet_at": "-115"
+}
+],
+"key": "401909098:pr:4397424",
+"game_id": 401909098,
+"player_id": 4397424,
+"name": "Neemias Queta",
+"market": "pr",
+"line": 17.5,
+"dec": 1.9345794392523366,
+"updated": "2026-12-25T03:04Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.9556166831454118,
+"q_under": 0.40952525405733353,
+"p_under": 0.42129642841086423,
+"ev": -0.035231178939120866,
+"bet_at": "+144",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+532"
+},
+{
+"line": 2.5,
+"bet_at": "-183"
+}
+],
+"key": "401909097:tpm:4395630",
+"game_id": 401909097,
+"player_id": 4395630,
+"name": "Devin Vassell",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.29,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.7932483535675987,
+"q_under": 0.4465592972181551,
+"p_under": 0.45929354187852,
+"ev": -0.03548356205510794,
+"bet_at": "+124",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+461"
+},
+{
+"line": 2.5,
+"bet_at": "-217"
+}
+],
+"key": "401909099:tpm:1966",
+"game_id": 401909099,
+"player_id": 1966,
+"name": "LeBron James",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.1,
+"updated": "2026-12-25T04:05Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"He's questionable: confirm he's active",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 1.495824209578891,
+"q_under": 0.5182600227235838,
+"p_under": 0.5337072665132652,
+"ev": -0.03588364758894036,
+"bet_at": "-108",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+353"
+},
+{
+"line": 2.5,
+"bet_at": "-305"
+}
+],
+"key": "401909099:tpm:5124612",
+"game_id": 401909099,
+"player_id": 5124612,
+"name": "VJ Edgecombe",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.8064516129032258,
+"updated": "2026-12-25T04:05Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 13.869681349050715,
+"q_under": 0.5273190869354054,
+"p_under": 0.5426040203748238,
+"ev": -0.03677270801678567,
+"bet_at": "-111",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+112"
+},
+{
+"line": 15.5,
+"bet_at": "-138"
+}
+],
+"key": "401909097:pr:6440",
+"game_id": 401909097,
+"player_id": 6440,
+"name": "Tobias Harris",
+"market": "pr",
+"line": 14.5,
+"dec": 1.7751937984496124,
+"updated": "2026-12-25T08:02Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 13.170198678082018,
+"q_under": 0.5162199424192044,
+"p_under": 0.5310153116002547,
+"ev": -0.03726492287108296,
+"bet_at": "-106",
+"alts": [
+{
+"line": 12.5,
+"bet_at": "+117"
+},
+{
+"line": 14.5,
+"bet_at": "-132"
+}
+],
+"key": "401909101:pr:4997536",
+"game_id": 401909101,
+"player_id": 4997536,
+"name": "Gui Santos",
+"market": "pr",
+"line": 13.5,
+"dec": 1.8130081300813008,
+"updated": "2026-12-25T07:13Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "GS",
+"opp": "DEN",
+"game": "DEN @ GS",
+"flags": [
+"Teammate questionable: Stephen Curry. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 15.135114530696978,
+"q_under": 0.47268091306459437,
+"p_under": 0.486019730413599,
+"ev": -0.03749033780836264,
+"bet_at": "+112",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+139"
+},
+{
+"line": 15.5,
+"bet_at": "-110"
+}
+],
+"key": "401909097:pr:4395630",
+"game_id": 401909097,
+"player_id": 4395630,
+"name": "Devin Vassell",
+"market": "pr",
+"line": 14.5,
+"dec": 1.9803921568627452,
+"updated": "2026-12-25T08:15Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.0494103890508273,
+"q_under": 0.6610713354591581,
+"p_under": 0.6770622415525752,
+"ev": -0.038457825021972925,
+"bet_at": "-192",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+215"
+},
+{
+"line": 2.5,
+"bet_at": "-608"
+}
+],
+"key": "401909099:tpm:4592691",
+"game_id": 401909099,
+"player_id": 4592691,
+"name": "Jake LaRavia",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.4201680672268908,
+"updated": "2026-12-25T07:17Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.332299033540409,
+"q_under": 0.549650141432187,
+"p_under": 0.5641626492046148,
+"ev": -0.038539710510445246,
+"bet_at": "-121",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+211"
+},
+{
+"line": 3.5,
+"bet_at": "-272"
+}
+],
+"key": "401909098:tpm:4066354",
+"game_id": 401909098,
+"player_id": 4066354,
+"name": "Payton Pritchard",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.704225352112676,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 20.893143506013804,
+"q_under": 0.5211864406779663,
+"p_under": 0.5358508070081347,
+"ev": -0.03887077473144107,
+"bet_at": "-108",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+112"
+},
+{
+"line": 22.5,
+"bet_at": "-131"
+}
+],
+"key": "401909097:pr:4845367",
+"game_id": 401909097,
+"player_id": 4845367,
+"name": "Stephon Castle",
+"market": "pr",
+"line": 21.5,
+"dec": 1.7936507936507935,
+"updated": "2026-12-25T07:50Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 15.027185228365319,
+"q_under": 0.5252688606776098,
+"p_under": 0.5395155513423926,
+"ev": -0.03898792417136321,
+"bet_at": "-110",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+112"
+},
+{
+"line": 16.5,
+"bet_at": "-135"
+}
+],
+"key": "401909101:pr:3138196",
+"game_id": 401909101,
+"player_id": 3138196,
+"name": "Cameron Johnson",
+"market": "pr",
+"line": 15.5,
+"dec": 1.78125,
+"updated": "2026-12-25T03:37Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.4922205507298567,
+"q_under": 0.5273190869354054,
+"p_under": 0.5410751412492034,
+"ev": -0.039486764759166015,
+"bet_at": "-111",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+343"
+},
+{
+"line": 2.5,
+"bet_at": "-313"
+}
+],
+"key": "401909097:tpm:3136195",
+"game_id": 401909097,
+"player_id": 3136195,
+"name": "Karl-Anthony Towns",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.7751937984496124,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.0801013650827818,
+"q_under": 0.34420723147156385,
+"p_under": 0.35158895765385223,
+"ev": -0.040162145604983435,
+"bet_at": "+193",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-210"
+}
+],
+"key": "401909101:tpm:3936099",
+"game_id": 401909101,
+"player_id": 3936099,
+"name": "Derrick Jones Jr.",
+"market": "tpm",
+"line": 0.5,
+"dec": 2.73,
+"updated": "2026-12-25T03:30Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.6925704244140831,
+"q_under": 0.47969543147208116,
+"p_under": 0.49124674542996183,
+"ev": -0.0408992113034079,
+"bet_at": "+110",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+409"
+},
+{
+"line": 2.5,
+"bet_at": "-249"
+}
+],
+"key": "401909101:tpm:5175737",
+"game_id": 401909101,
+"player_id": 5175737,
+"name": "Yaxel Lendeborg",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.9523809523809523,
+"updated": "2026-12-25T03:30Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "GS",
+"opp": "DEN",
+"game": "DEN @ GS",
+"flags": [
+"Teammate questionable: Stephen Curry. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 19.123579878703953,
+"q_under": 0.4887892376681614,
+"p_under": 0.500103481467933,
+"ev": -0.04108598507524763,
+"bet_at": "+106",
+"alts": [
+{
+"line": 17.5,
+"bet_at": "+130"
+},
+{
+"line": 19.5,
+"bet_at": "-115"
+}
+],
+"key": "401909098:pr:3078576",
+"game_id": 401909098,
+"player_id": 3078576,
+"name": "Derrick White",
+"market": "pr",
+"line": 18.5,
+"dec": 1.9174311926605505,
+"updated": "2026-12-25T03:06Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 16.422325591863018,
+"q_under": 0.5162199424192044,
+"p_under": 0.528815505625254,
+"ev": -0.04125318898836061,
+"bet_at": "-106",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+117"
+},
+{
+"line": 17.5,
+"bet_at": "-129"
+}
+],
+"key": "401909097:pr:3062679",
+"game_id": 401909097,
+"player_id": 3062679,
+"name": "Josh Hart",
+"market": "pr",
+"line": 16.5,
+"dec": 1.8130081300813008,
+"updated": "2026-12-25T04:29Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 24.45811585075691,
+"q_under": 0.5060689431946916,
+"p_under": 0.5189247340429942,
+"ev": -0.0413085421917565,
+"bet_at": "-102",
+"alts": [
+{
+"line": 23.5,
+"bet_at": "+119"
+},
+{
+"line": 25.5,
+"bet_at": "-122"
+}
+],
+"key": "401909099:pr:4433136",
+"game_id": 401909099,
+"player_id": 4433136,
+"name": "Walker Kessler",
+"market": "pr",
+"line": 24.5,
+"dec": 1.847457627118644,
+"updated": "2026-12-25T04:29Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.2765494318528343,
+"q_under": 0.5946385773885257,
+"p_under": 0.6084625198333908,
+"ev": -0.04184637681408576,
+"bet_at": "-144",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+271"
+},
+{
+"line": 2.5,
+"bet_at": "-429"
+}
+],
+"key": "401909097:tpm:5037871",
+"game_id": 401909097,
+"player_id": 5037871,
+"name": "Dylan Harper",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.5747126436781609,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 20.84068205313039,
+"q_under": 0.5010179153094463,
+"p_under": 0.5124831447210815,
+"ev": -0.0418793381301521,
+"bet_at": "+101",
+"alts": [
+{
+"line": 19.5,
+"bet_at": "+123"
+},
+{
+"line": 21.5,
+"bet_at": "-120"
+}
+],
+"key": "401909097:pr:3934719",
+"game_id": 401909097,
+"player_id": 3934719,
+"name": "OG Anunoby",
+"market": "pr",
+"line": 20.5,
+"dec": 1.8695652173913042,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 4.090544679492502,
+"q_under": 0.4312167075336095,
+"p_under": 0.4412667365381807,
+"ev": -0.0424511817121479,
+"bet_at": "+133",
+"alts": [
+{
+"line": 2.5,
+"bet_at": "+273"
+},
+{
+"line": 4.5,
+"bet_at": "-139"
+}
+],
+"key": "401909100:tpm:4432816",
+"game_id": 401909100,
+"player_id": 4432816,
+"name": "LaMelo Ball",
+"market": "tpm",
+"line": 3.5,
+"dec": 2.17,
+"updated": "2026-12-25T03:23Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "MIN",
+"opp": "OKC",
+"game": "OKC @ MIN",
+"flags": [
+"Teammate questionable: Jonathan Kuminga. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 28.76563221173801,
+"q_under": 0.4959548561951378,
+"p_under": 0.5079768948904841,
+"ev": -0.042486029985193574,
+"bet_at": "+103",
+"alts": [
+{
+"line": 27.5,
+"bet_at": "+124"
+},
+{
+"line": 29.5,
+"bet_at": "-117"
+}
+],
+"key": "401909097:pr:3934672",
+"game_id": 401909097,
+"player_id": 3934672,
+"name": "Jalen Brunson",
+"market": "pr",
+"line": 28.5,
+"dec": 1.8849557522123894,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 10.489246449889714,
+"q_under": 0.5252688606776098,
+"p_under": 0.5372471886780508,
+"ev": -0.04302844516722204,
+"bet_at": "-109",
+"alts": [
+{
+"line": 9.5,
+"bet_at": "+117"
+},
+{
+"line": 11.5,
+"bet_at": "-138"
+}
+],
+"key": "401909100:pr:5241364",
+"game_id": 401909100,
+"player_id": 5241364,
+"name": "Bennett Stirtz",
+"market": "pr",
+"line": 10.5,
+"dec": 1.78125,
+"updated": "2026-12-25T04:27Z",
+"start": "2026-12-26T01:00:00+00:00",
+"team": "OKC",
+"opp": "MIN",
+"game": "OKC @ MIN",
+"flags": [],
+"started": false
+},
+{
+"mu": 13.42411655223557,
+"q_under": 0.5232248162210196,
+"p_under": 0.5353731034622289,
+"ev": -0.0430732717643626,
+"bet_at": "-108",
+"alts": [
+{
+"line": 12.5,
+"bet_at": "+115"
+},
+{
+"line": 14.5,
+"bet_at": "-134"
+}
+],
+"key": "401909099:pr:4592691",
+"game_id": 401909099,
+"player_id": 4592691,
+"name": "Jake LaRavia",
+"market": "pr",
+"line": 13.5,
+"dec": 1.7874015748031495,
+"updated": "2026-12-25T06:11Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.20799830764811,
+"q_under": 0.6263236955469206,
+"p_under": 0.6381164571989157,
+"ev": -0.044412668572768044,
+"bet_at": "-163",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+243"
+},
+{
+"line": 2.5,
+"bet_at": "-490"
+}
+],
+"key": "401909101:tpm:4431767",
+"game_id": 401909101,
+"player_id": 4431767,
+"name": "Christian Braun",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.4975124378109452,
+"updated": "2026-12-25T03:45Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 8.648921156008933,
+"q_under": 0.467741935483871,
+"p_under": 0.47762650628727576,
+"ev": -0.04474698742544847,
+"bet_at": "+116",
+"alts": [
+{
+"line": 6.5,
+"bet_at": "+153"
+},
+{
+"line": 8.5,
+"bet_at": "-113"
+}
+],
+"key": "401909099:pr:3912848",
+"game_id": 401909099,
+"player_id": 3912848,
+"name": "Dean Wade",
+"market": "pr",
+"line": 7.5,
+"dec": 2.0,
+"updated": "2026-12-25T07:17Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 2.5535666754536015,
+"q_under": 0.5244090964566128,
+"p_under": 0.5338463130641165,
+"ev": -0.045802259326343076,
+"bet_at": "-108",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+234"
+},
+{
+"line": 3.5,
+"bet_at": "-235"
+}
+],
+"key": "401909098:tpm:3078576",
+"game_id": 401909098,
+"player_id": 3078576,
+"name": "Derrick White",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.7874015748031495,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.249424534948509,
+"q_under": 0.5840500390930414,
+"p_under": 0.595244913893737,
+"ev": -0.04617381267630094,
+"bet_at": "-137",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+187"
+},
+{
+"line": 3.5,
+"bet_at": "-309"
+}
+],
+"key": "401909097:tpm:3934672",
+"game_id": 401909097,
+"player_id": 3934672,
+"name": "Jalen Brunson",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.6024096385542168,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 3.1847229263020655,
+"q_under": 0.4111138280963442,
+"p_under": 0.4182123536512188,
+"ev": -0.04647583367522112,
+"bet_at": "+146",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+362"
+},
+{
+"line": 3.5,
+"bet_at": "-143"
+}
+],
+"key": "401909098:tpm:4251",
+"game_id": 401909098,
+"player_id": 4251,
+"name": "Paul George",
+"market": "tpm",
+"line": 2.5,
+"dec": 2.2800000000000002,
+"updated": "2026-12-25T03:05Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 21.850730616940602,
+"q_under": 0.48378005758079556,
+"p_under": 0.4911930669894866,
+"ev": -0.0497479918988436,
+"bet_at": "+110",
+"alts": [
+{
+"line": 19.5,
+"bet_at": "+134"
+},
+{
+"line": 21.5,
+"bet_at": "-111"
+}
+],
+"key": "401909101:pr:4709138",
+"game_id": 401909101,
+"player_id": 4709138,
+"name": "Brandin Podziemski",
+"market": "pr",
+"line": 20.5,
+"dec": 1.9345794392523366,
+"updated": "2026-12-25T03:45Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "GS",
+"opp": "DEN",
+"game": "DEN @ GS",
+"flags": [
+"Teammate questionable: Stephen Curry. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 0.5479283753194008,
+"q_under": 0.5681594069842566,
+"p_under": 0.575116548160395,
+"ev": -0.051431147839348434,
+"bet_at": "-126",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-639"
+}
+],
+"key": "401909098:tpm:3032977",
+"game_id": 401909098,
+"player_id": 3032977,
+"name": "Giannis Antetokounmpo",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.6493506493506493,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.201130677422537,
+"q_under": 0.39094650205761317,
+"p_under": 0.39485767486419265,
+"ev": -0.05234158032593772,
+"bet_at": "+161",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+587"
+},
+{
+"line": 2.5,
+"bet_at": "-160"
+}
+],
+"key": "401909097:tpm:5104157",
+"game_id": 401909097,
+"player_id": 5104157,
+"name": "Victor Wembanyama",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.4,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.5611263634804542,
+"q_under": 0.5391345102327763,
+"p_under": 0.5460571241292095,
+"ev": -0.05243028459931298,
+"bet_at": "-113",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+334"
+},
+{
+"line": 2.5,
+"bet_at": "-314"
+}
+],
+"key": "401909099:tpm:3917376",
+"game_id": 401909099,
+"player_id": 3917376,
+"name": "Jaylen Brown",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.7352941176470589,
+"updated": "2026-12-25T04:05Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 2.206068915413294,
+"q_under": 0.6201635228223781,
+"p_under": 0.6257349966492292,
+"ev": -0.05337526147937133,
+"bet_at": "-155",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+166"
+},
+{
+"line": 3.5,
+"bet_at": "-350"
+}
+],
+"key": "401909101:tpm:4066648",
+"game_id": 401909101,
+"player_id": 4066648,
+"name": "Rui Hachimura",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.5128205128205128,
+"updated": "2026-12-25T07:29Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.9610500981581105,
+"q_under": 0.44146966676160637,
+"p_under": 0.44640134721610425,
+"ev": -0.05362914390185891,
+"bet_at": "+131",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+480"
+},
+{
+"line": 2.5,
+"bet_at": "-201"
+}
+],
+"key": "401909101:tpm:3138196",
+"game_id": 401909101,
+"player_id": 3138196,
+"name": "Cameron Johnson",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.12,
+"updated": "2026-12-25T03:30Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.4871923046664615,
+"q_under": 0.5646164478230822,
+"p_under": 0.5707668246787418,
+"ev": -0.05372868540103326,
+"bet_at": "-124",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+305"
+},
+{
+"line": 2.5,
+"bet_at": "-350"
+}
+],
+"key": "401909099:tpm:4433137",
+"game_id": 401909099,
+"player_id": 4433137,
+"name": "Ziaire Williams",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.6578947368421053,
+"updated": "2026-12-25T04:31Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 31.74786861628527,
+"q_under": 0.5071288903372984,
+"p_under": 0.5119146634208385,
+"ev": -0.05425935062929843,
+"bet_at": "+101",
+"alts": [
+{
+"line": 29.5,
+"bet_at": "+122"
+},
+{
+"line": 31.5,
+"bet_at": "-119"
+}
+],
+"key": "401909101:pr:3975",
+"game_id": 401909101,
+"player_id": 3975,
+"name": "Stephen Curry",
+"market": "pr",
+"line": 30.5,
+"dec": 1.847457627118644,
+"updated": "2026-12-25T03:34Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "GS",
+"opp": "DEN",
+"game": "DEN @ GS",
+"flags": [
+"He's questionable: confirm he's active"
+],
+"started": false
+},
+{
+"mu": 2.223723940014524,
+"q_under": 0.3890628600864885,
+"p_under": 0.3923529066667628,
+"ev": -0.05442949493310156,
+"bet_at": "+163",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+593"
+},
+{
+"line": 2.5,
+"bet_at": "-158"
+}
+],
+"key": "401909097:tpm:4845367",
+"game_id": 401909097,
+"player_id": 4845367,
+"name": "Stephon Castle",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.41,
+"updated": "2026-12-25T06:12Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.2718550799504125,
+"q_under": 0.38120429438307135,
+"p_under": 0.38400456847653075,
+"ev": -0.05534876154773438,
+"bet_at": "+168",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+614"
+},
+{
+"line": 2.5,
+"bet_at": "-152"
+}
+],
+"key": "401909097:tpm:3934719",
+"game_id": 401909097,
+"player_id": 3934719,
+"name": "OG Anunoby",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.46,
+"updated": "2026-12-25T07:39Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.7191981025873346,
+"q_under": 0.5101214574898785,
+"p_under": 0.5152299684544648,
+"ev": -0.05541172450014786,
+"bet_at": "-100",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+250"
+},
+{
+"line": 3.5,
+"bet_at": "-216"
+}
+],
+"key": "401909097:tpm:4592479",
+"game_id": 401909097,
+"player_id": 4592479,
+"name": "Julian Champagnie",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.8333333333333335,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "SA",
+"opp": "NY",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 11.647269358200276,
+"q_under": 0.5182600227235838,
+"p_under": 0.522452565098162,
+"ev": -0.056214721112997745,
+"bet_at": "-103",
+"alts": [
+{
+"line": 9.5,
+"bet_at": "+124"
+},
+{
+"line": 11.5,
+"bet_at": "-130"
+}
+],
+"key": "401909098:pr:4593841",
+"game_id": 401909098,
+"player_id": 4593841,
+"name": "Baylor Scheierman",
+"market": "pr",
+"line": 10.5,
+"dec": 1.8064516129032258,
+"updated": "2026-12-25T03:17Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 12.837571250417488,
+"q_under": 0.5121511604358217,
+"p_under": 0.515825935005801,
+"ev": -0.05787163936957018,
+"bet_at": "-100",
+"alts": [
+{
+"line": 10.5,
+"bet_at": "+126"
+},
+{
+"line": 12.5,
+"bet_at": "-126"
+}
+],
+"key": "401909099:pr:4433137",
+"game_id": 401909099,
+"player_id": 4433137,
+"name": "Ziaire Williams",
+"market": "pr",
+"line": 11.5,
+"dec": 1.8264462809917354,
+"updated": "2026-12-25T04:32Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "LAL",
+"opp": "PHI",
+"game": "PHI @ LAL",
+"flags": [],
+"started": false
+},
+{
+"mu": 29.414145983392135,
+"q_under": 0.4898785425101214,
+"p_under": 0.49302043217103486,
+"ev": -0.0587791749462061,
+"bet_at": "+109",
+"alts": [
+{
+"line": 26.5,
+"bet_at": "+132"
+},
+{
+"line": 28.5,
+"bet_at": "-111"
+}
+],
+"key": "401909101:pr:3936299",
+"game_id": 401909101,
+"player_id": 3936299,
+"name": "Jamal Murray",
+"market": "pr",
+"line": 27.5,
+"dec": 1.9090909090909092,
+"updated": "2026-12-25T07:13Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.3704107211361436,
+"q_under": 0.6187957056169286,
+"p_under": 0.6210159775595644,
+"ev": -0.058872693801484965,
+"bet_at": "-152",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+253"
+},
+{
+"line": 2.5,
+"bet_at": "-435"
+}
+],
+"key": "401909101:tpm:3112335",
+"game_id": 401909101,
+"player_id": 3112335,
+"name": "Nikola Jokic",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.5154639175257731,
+"updated": "2026-12-25T03:30Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 2.701692688632132,
+"q_under": 0.5322580645161291,
+"p_under": 0.5334771360378496,
+"ev": -0.06237351847893091,
+"bet_at": "-107",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+232"
+},
+{
+"line": 3.5,
+"bet_at": "-231"
+}
+],
+"key": "401909101:tpm:4709138",
+"game_id": 401909101,
+"player_id": 4709138,
+"name": "Brandin Podziemski",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.7575757575757576,
+"updated": "2026-12-25T03:30Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "GS",
+"opp": "DEN",
+"game": "DEN @ GS",
+"flags": [
+"Teammate questionable: Stephen Curry. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 14.026837429590937,
+"q_under": 0.5232248162210196,
+"p_under": 0.5243592487717013,
+"ev": -0.06275945298286467,
+"bet_at": "-104",
+"alts": [
+{
+"line": 11.5,
+"bet_at": "+121"
+},
+{
+"line": 13.5,
+"bet_at": "-129"
+}
+],
+"key": "401909101:pr:3936099",
+"game_id": 401909101,
+"player_id": 3936099,
+"name": "Derrick Jones Jr.",
+"market": "pr",
+"line": 12.5,
+"dec": 1.7874015748031495,
+"updated": "2026-12-25T03:39Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 33.72686066095919,
+"q_under": 0.4898785425101214,
+"p_under": 0.4908169989619844,
+"ev": -0.06298572925439339,
+"bet_at": "+110",
+"alts": [
+{
+"line": 30.5,
+"bet_at": "+133"
+},
+{
+"line": 32.5,
+"bet_at": "-110"
+}
+],
+"key": "401909097:pr:3136195",
+"game_id": 401909097,
+"player_id": 3136195,
+"name": "Karl-Anthony Towns",
+"market": "pr",
+"line": 31.5,
+"dec": 1.9090909090909092,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 19.118258026962177,
+"q_under": 0.47677518377898054,
+"p_under": 0.47698298814823836,
+"ev": -0.06437952324768625,
+"bet_at": "+116",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+143"
+},
+{
+"line": 17.5,
+"bet_at": "-106"
+}
+],
+"key": "401909097:pr:3147657",
+"game_id": 401909097,
+"player_id": 3147657,
+"name": "Mikal Bridges",
+"market": "pr",
+"line": 16.5,
+"dec": 1.9615384615384617,
+"updated": "2026-12-25T00:45Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.6392943505116682,
+"q_under": 0.5541401273885351,
+"p_under": 0.5532030530092468,
+"ev": -0.06527760008782435,
+"bet_at": "-116",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+321"
+},
+{
+"line": 2.5,
+"bet_at": "-316"
+}
+],
+"key": "401909097:tpm:3062679",
+"game_id": 401909097,
+"player_id": 3062679,
+"name": "Josh Hart",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.6896551724137931,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+},
+{
+"mu": 1.1996836623425566,
+"q_under": 0.35405062593062375,
+"p_under": 0.35197870271843446,
+"ev": -0.06725643779614876,
+"bet_at": "+193",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-204"
+}
+],
+"key": "401909101:tpm:4997536",
+"game_id": 401909101,
+"player_id": 4997536,
+"name": "Gui Santos",
+"market": "tpm",
+"line": 0.5,
+"dec": 2.65,
+"updated": "2026-12-25T03:30Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "GS",
+"opp": "DEN",
+"game": "DEN @ GS",
+"flags": [
+"Teammate questionable: Stephen Curry. If he sits, wait for the next update"
+],
+"started": false
+},
+{
+"mu": 2.9854015291812934,
+"q_under": 0.4898785425101214,
+"p_under": 0.4882099338182905,
+"ev": -0.06796285361962728,
+"bet_at": "+111",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+275"
+},
+{
+"line": 3.5,
+"bet_at": "-190"
+}
+],
+"key": "401909101:tpm:3936299",
+"game_id": 401909101,
+"player_id": 3936299,
+"name": "Jamal Murray",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.9090909090909092,
+"updated": "2026-12-25T03:45Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "DEN",
+"opp": "GS",
+"game": "DEN @ GS",
+"flags": [],
+"started": false
+},
+{
+"mu": 3.532840916906966,
+"q_under": 0.5856739393563204,
+"p_under": 0.5826018493103955,
+"ev": -0.06853476786900847,
+"bet_at": "-130",
+"alts": [
+{
+"line": 2.5,
+"bet_at": "+159"
+},
+{
+"line": 4.5,
+"bet_at": "-246"
+}
+],
+"key": "401909098:tpm:4065648",
+"game_id": 401909098,
+"player_id": 4065648,
+"name": "Jayson Tatum",
+"market": "tpm",
+"line": 3.5,
+"dec": 1.5988023952095807,
+"updated": "2026-12-24T20:57Z",
+"start": "2026-12-25T19:30:00+00:00",
+"team": "BOS",
+"opp": "MIA",
+"game": "MIA @ BOS",
+"flags": [],
+"started": false
+},
+{
+"mu": 4.688729806979624,
+"q_under": 0.5739762219286658,
+"p_under": 0.5683695239077424,
+"ev": -0.07190292931520537,
+"bet_at": "-123",
+"alts": [
+{
+"line": 3.5,
+"bet_at": "+148"
+},
+{
+"line": 5.5,
+"bet_at": "-211"
+}
+],
+"key": "401909101:tpm:3975",
+"game_id": 401909101,
+"player_id": 3975,
+"name": "Stephen Curry",
+"market": "tpm",
+"line": 4.5,
+"dec": 1.6329113924050633,
+"updated": "2026-12-25T03:30Z",
+"start": "2026-12-26T03:30:00+00:00",
+"team": "GS",
+"opp": "DEN",
+"game": "DEN @ GS",
+"flags": [
+"He's questionable: confirm he's active"
+],
+"started": false
+},
+{
+"mu": 1.7272581850182327,
+"q_under": 0.5705274459804053,
+"p_under": 0.5611380926035188,
+"ev": -0.0791580018814051,
+"bet_at": "-120",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+309"
+},
+{
+"line": 2.5,
+"bet_at": "-320"
+}
+],
+"key": "401909099:tpm:4351851",
+"game_id": 401909099,
+"player_id": 4351851,
+"name": "Anfernee Simons",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.641025641025641,
+"updated": "2026-12-25T04:05Z",
+"start": "2026-12-25T22:00:00+00:00",
+"team": "PHI",
+"opp": "LAL",
+"game": "PHI @ LAL",
+"flags": [
+"Teammate questionable: LeBron James. If he sits, wait for the next update",
+"DraftKings has no props for Kentavious Caldwell-Pope: check he's playing"
+],
+"started": false
+},
+{
+"mu": 2.4994128391195227,
+"q_under": 0.4260237780713343,
+"p_under": 0.4095913347480221,
+"ev": -0.0988990635543513,
+"bet_at": "+151",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+550"
+},
+{
+"line": 2.5,
+"bet_at": "-165"
+}
+],
+"key": "401909097:tpm:3147657",
+"game_id": 401909097,
+"player_id": 3147657,
+"name": "Mikal Bridges",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.2,
+"updated": "2026-12-25T00:33Z",
+"start": "2026-12-25T17:00:00+00:00",
+"team": "NY",
+"opp": "SA",
+"game": "SA @ NY",
+"flags": [],
+"started": false
+}
+],
 "plays": [
+{
+"key": "401909098:blk:3032977",
+"game_id": 401909098,
+"player_id": 3032977,
+"name": "Giannis Antetokounmpo",
+"market": "blk",
+"team": "MIA",
+"opp": "BOS",
+"game": "MIA @ BOS",
+"date": "2026-12-25",
+"first": {
+"ts": "2026-12-25T00:36-06:00",
+"line": 1.5,
+"dec": 1.4291845493562232,
+"price": "-233",
+"ev": 0.037607415291253776,
+"mu": 0.8545554948593879,
+"p_under": 0.7260135968854718,
+"q_under": 0.6563786645203231,
+"bet_at": "-239",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+179"
+},
+{
+"line": 2.5,
+"bet_at": "-761"
+}
+],
+"updated": "2026-12-24T20:57Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-25T00:36-06:00",
+"line": 1.5,
+"dec": 1.4291845493562232,
+"price": "-233",
+"ev": 0.037607415291253776,
+"mu": 0.8545554948593879,
+"p_under": 0.7260135968854718,
+"q_under": 0.6563786645203231,
+"bet_at": "-239",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+179"
+},
+{
+"line": 2.5,
+"bet_at": "-761"
+}
+],
+"updated": "2026-12-24T20:57Z"
+},
+"ok": true,
+"flags": [],
+"start": "2026-12-25T19:30:00+00:00",
+"status": "play",
+"dup": false,
+"dup_of": "blk"
+},
 {
 "key": "401910174:blk:5160992",
 "game_id": 401910174,
