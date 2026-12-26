@@ -292,7 +292,7 @@
 "updated": "2026-12-26T02:52Z"
 },
 "result": null,
-"counted": null,
+"counted": true,
 "last": {
 "ts": "2026-12-25T18:20-06:00",
 "line": 1.5,
