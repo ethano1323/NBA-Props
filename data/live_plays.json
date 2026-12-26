@@ -228,7 +228,7 @@
 ],
 "updated": "2026-12-24T20:57Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-25T00:36-06:00",
@@ -257,7 +257,9 @@
 "start": "2026-12-25T19:30:00+00:00",
 "status": "play",
 "dup": false,
-"dup_of": "blk"
+"dup_of": "blk",
+"actual": 1.0,
+"profit": 0.4291845493562232
 },
 "401909100:blk:5174983": {
 "key": "401909100:blk:5174983",
@@ -291,7 +293,7 @@
 ],
 "updated": "2026-12-26T02:52Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-25T18:20-06:00",
@@ -320,6 +322,8 @@
 "start": "2026-12-26T01:00:00+00:00",
 "status": "play",
 "dup": false,
-"dup_of": "blk"
+"dup_of": "blk",
+"actual": 1.0,
+"profit": 1.1399999999999997
 }
 }
