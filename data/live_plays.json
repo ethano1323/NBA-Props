@@ -603,7 +603,7 @@
 "updated": "2026-12-27T14:56Z"
 },
 "result": null,
-"counted": null,
+"counted": true,
 "last": {
 "ts": "2026-12-27T17:02-06:00",
 "line": 32.5,
@@ -668,7 +668,7 @@
 "updated": "2026-12-27T18:19Z"
 },
 "result": null,
-"counted": null,
+"counted": true,
 "last": {
 "ts": "2026-12-27T17:02-06:00",
 "line": 22.5,
@@ -733,7 +733,7 @@
 "updated": "2026-12-27T23:48Z"
 },
 "result": null,
-"counted": null,
+"counted": true,
 "last": {
 "ts": "2026-12-27T17:02-06:00",
 "line": 13.5,
