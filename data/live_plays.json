@@ -811,7 +811,7 @@
 ],
 "updated": "2026-12-29T01:29Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-28T17:53-06:00",
@@ -842,6 +842,259 @@
 "start": "2026-12-29T03:30:00+00:00",
 "status": "play",
 "dup": false,
-"dup_of": "pr"
+"dup_of": "pr",
+"actual": 39.0,
+"profit": -1.0
+},
+"401910215:blk:4600663": {
+"key": "401910215:blk:4600663",
+"game_id": 401910215,
+"player_id": 4600663,
+"name": "Zach Edey",
+"market": "blk",
+"team": "MEM",
+"opp": "SA",
+"game": "SA @ MEM",
+"date": "2026-12-29",
+"first": {
+"ts": "2026-12-29T15:25-06:00",
+"line": 1.5,
+"dec": 1.5154639175257731,
+"price": "-194",
+"ev": 0.047410797970453666,
+"mu": 0.9421401831247074,
+"p_under": 0.6911486217900273,
+"q_under": 0.6178343949044587,
+"bet_at": "-204",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+205"
+},
+{
+"line": 2.5,
+"bet_at": "-639"
+}
+],
+"updated": "2026-12-29T16:03Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:25-06:00",
+"line": 1.5,
+"dec": 1.5154639175257731,
+"price": "-194",
+"ev": 0.047410797970453666,
+"mu": 0.9421401831247074,
+"p_under": 0.6911486217900273,
+"q_under": 0.6178343949044587,
+"bet_at": "-204",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+205"
+},
+{
+"line": 2.5,
+"bet_at": "-639"
+}
+],
+"updated": "2026-12-29T16:03Z"
+},
+"ok": true,
+"flags": [
+"Teammate questionable: Kris Murray. If he sits, wait for the next update"
+],
+"start": "2026-12-30T01:00:00+00:00",
+"status": "play",
+"dup": false,
+"dup_of": "blk"
+},
+"401910216:blk:5174983": {
+"key": "401910216:blk:5174983",
+"game_id": 401910216,
+"player_id": 5174983,
+"name": "Aday Mara",
+"market": "blk",
+"team": "OKC",
+"opp": "MIL",
+"game": "MIL @ OKC",
+"date": "2026-12-29",
+"first": {
+"ts": "2026-12-29T15:25-06:00",
+"line": 1.5,
+"dec": 1.9174311926605505,
+"price": "-109",
+"ev": 0.03407715951679413,
+"mu": 1.4445005537351128,
+"p_under": 0.5393033989824428,
+"q_under": 0.48692047649710235,
+"bet_at": "-110",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+352"
+},
+{
+"line": 2.5,
+"bet_at": "-310"
+}
+],
+"updated": "2026-12-29T23:10Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:25-06:00",
+"line": 1.5,
+"dec": 1.9174311926605505,
+"price": "-109",
+"ev": 0.03407715951679413,
+"mu": 1.4445005537351128,
+"p_under": 0.5393033989824428,
+"q_under": 0.48692047649710235,
+"bet_at": "-110",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+352"
+},
+{
+"line": 2.5,
+"bet_at": "-310"
+}
+],
+"updated": "2026-12-29T23:10Z"
+},
+"ok": true,
+"flags": [],
+"start": "2026-12-30T01:00:00+00:00",
+"status": "play",
+"dup": false,
+"dup_of": "blk"
+},
+"401910217:blk:5105565": {
+"key": "401910217:blk:5105565",
+"game_id": 401910217,
+"player_id": 5105565,
+"name": "Donovan Clingan",
+"market": "blk",
+"team": "POR",
+"opp": "BKN",
+"game": "BKN @ POR",
+"date": "2026-12-29",
+"first": {
+"ts": "2026-12-29T15:25-06:00",
+"line": 1.5,
+"dec": 1.9615384615384617,
+"price": "-104",
+"ev": 0.030365769319869562,
+"mu": 1.5021492258875089,
+"p_under": 0.5252845098493453,
+"q_under": 0.47677518377898054,
+"bet_at": "-104",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+371"
+},
+{
+"line": 2.5,
+"bet_at": "-291"
+}
+],
+"updated": "2026-12-29T20:28Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:25-06:00",
+"line": 1.5,
+"dec": 1.9615384615384617,
+"price": "-104",
+"ev": 0.030365769319869562,
+"mu": 1.5021492258875089,
+"p_under": 0.5252845098493453,
+"q_under": 0.47677518377898054,
+"bet_at": "-104",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+371"
+},
+{
+"line": 2.5,
+"bet_at": "-291"
+}
+],
+"updated": "2026-12-29T20:28Z"
+},
+"ok": true,
+"flags": [
+"He's questionable: confirm he's active",
+"DraftKings has no props for Scoot Henderson: check he's playing"
+],
+"start": "2026-12-30T03:00:00+00:00",
+"status": "play",
+"dup": false,
+"dup_of": "blk"
+},
+"401910218:blk:5124612": {
+"key": "401910218:blk:5124612",
+"game_id": 401910218,
+"player_id": 5124612,
+"name": "VJ Edgecombe",
+"market": "blk",
+"team": "PHI",
+"opp": "SAC",
+"game": "PHI @ SAC",
+"date": "2026-12-29",
+"first": {
+"ts": "2026-12-29T15:25-06:00",
+"line": 0.5,
+"dec": 1.7936507936507935,
+"price": "-126",
+"ev": 0.05329033862491883,
+"mu": 0.45155257026633844,
+"p_under": 0.5872326666669903,
+"q_under": 0.5211864406779663,
+"bet_at": "-133",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-662"
+}
+],
+"updated": "2026-12-29T23:51Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-29T15:25-06:00",
+"line": 0.5,
+"dec": 1.7936507936507935,
+"price": "-126",
+"ev": 0.05329033862491883,
+"mu": 0.45155257026633844,
+"p_under": 0.5872326666669903,
+"q_under": 0.5211864406779663,
+"bet_at": "-133",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-662"
+}
+],
+"updated": "2026-12-29T23:51Z"
+},
+"ok": true,
+"flags": [
+"Teammate questionable: LeBron James, Joel Embiid. If he sits, wait for the next update"
+],
+"start": "2026-12-30T03:00:00+00:00",
+"status": "play",
+"dup": false,
+"dup_of": "blk"
 }
 }
