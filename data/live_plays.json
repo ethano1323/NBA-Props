@@ -1007,7 +1007,7 @@
 "updated": "2026-12-29T20:28Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2026-12-29T20:03-06:00",
 "line": 1.5,
@@ -1068,7 +1068,7 @@
 "updated": "2026-12-29T23:51Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2026-12-29T20:03-06:00",
 "line": 0.5,
