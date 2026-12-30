@@ -878,7 +878,7 @@
 ],
 "updated": "2026-12-29T16:03Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-29T15:25-06:00",
@@ -909,7 +909,9 @@
 "start": "2026-12-30T01:00:00+00:00",
 "status": "play",
 "dup": false,
-"dup_of": "blk"
+"dup_of": "blk",
+"actual": 1.0,
+"profit": 0.5154639175257731
 },
 "401910216:blk:5174983": {
 "key": "401910216:blk:5174983",
@@ -943,7 +945,7 @@
 ],
 "updated": "2026-12-29T23:10Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-29T15:25-06:00",
@@ -972,7 +974,9 @@
 "start": "2026-12-30T01:00:00+00:00",
 "status": "play",
 "dup": false,
-"dup_of": "blk"
+"dup_of": "blk",
+"actual": 2.0,
+"profit": -1.0
 },
 "401910217:blk:5105565": {
 "key": "401910217:blk:5105565",
@@ -1006,7 +1010,7 @@
 ],
 "updated": "2026-12-29T20:28Z"
 },
-"result": null,
+"result": "L",
 "counted": false,
 "last": {
 "ts": "2026-12-29T20:03-06:00",
@@ -1037,7 +1041,9 @@
 "start": "2026-12-30T03:00:00+00:00",
 "status": "faded",
 "dup": false,
-"dup_of": "blk"
+"dup_of": "blk",
+"actual": 2.0,
+"profit": -1.0
 },
 "401910218:blk:5124612": {
 "key": "401910218:blk:5124612",
@@ -1067,7 +1073,7 @@
 ],
 "updated": "2026-12-29T23:51Z"
 },
-"result": null,
+"result": "L",
 "counted": false,
 "last": {
 "ts": "2026-12-29T20:03-06:00",
@@ -1094,6 +1100,74 @@
 "start": "2026-12-30T03:00:00+00:00",
 "status": "faded",
 "dup": false,
-"dup_of": "blk"
+"dup_of": "blk",
+"actual": 2.0,
+"profit": -1.0
+},
+"401910225:tpm:2990992": {
+"key": "401910225:tpm:2990992",
+"game_id": 401910225,
+"player_id": 2990992,
+"name": "Marcus Smart",
+"market": "tpm",
+"team": "HOU",
+"opp": "GS",
+"game": "HOU @ GS",
+"date": "2026-12-30",
+"first": {
+"ts": "2026-12-30T14:50-06:00",
+"line": 1.5,
+"dec": 2.15,
+"price": "+115",
+"ev": 0.03683249383663667,
+"mu": 1.2953304310574372,
+"p_under": 0.48224767155192405,
+"q_under": 0.436028836966907,
+"bet_at": "+114",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+449"
+},
+{
+"line": 2.5,
+"bet_at": "-269"
+}
+],
+"updated": "2026-12-30T23:30Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-30T14:50-06:00",
+"line": 1.5,
+"dec": 2.15,
+"price": "+115",
+"ev": 0.03683249383663667,
+"mu": 1.2953304310574372,
+"p_under": 0.48224767155192405,
+"q_under": 0.436028836966907,
+"bet_at": "+114",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+449"
+},
+{
+"line": 2.5,
+"bet_at": "-269"
+}
+],
+"updated": "2026-12-30T23:30Z"
+},
+"ok": true,
+"flags": [
+"Teammate questionable: Tari Eason. If he sits, wait for the next update",
+"DraftKings has no props for Fred VanVleet: check he's playing"
+],
+"start": "2026-12-31T03:00:00+00:00",
+"status": "play",
+"dup": false,
+"dup_of": "tpm"
 }
 }
