@@ -879,7 +879,7 @@
 "updated": "2026-12-29T16:03Z"
 },
 "result": null,
-"counted": null,
+"counted": true,
 "last": {
 "ts": "2026-12-29T15:25-06:00",
 "line": 1.5,
@@ -944,7 +944,7 @@
 "updated": "2026-12-29T23:10Z"
 },
 "result": null,
-"counted": null,
+"counted": true,
 "last": {
 "ts": "2026-12-29T15:25-06:00",
 "line": 1.5,
@@ -1009,34 +1009,33 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2026-12-29T15:25-06:00",
+"ts": "2026-12-29T20:03-06:00",
 "line": 1.5,
-"dec": 1.9615384615384617,
-"price": "-104",
-"ev": 0.030365769319869562,
-"mu": 1.5021492258875089,
-"p_under": 0.5252845098493453,
-"q_under": 0.47677518377898054,
-"bet_at": "-104",
+"dec": 1.9345794392523366,
+"price": "-107",
+"ev": 0.022264706882997753,
+"mu": 1.5021492258875122,
+"p_under": 0.5284170223984578,
+"q_under": 0.4828753324200177,
+"bet_at": "-105",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+371"
+"bet_at": "+366"
 },
 {
 "line": 2.5,
-"bet_at": "-291"
+"bet_at": "-295"
 }
 ],
 "updated": "2026-12-29T20:28Z"
 },
-"ok": true,
+"ok": false,
 "flags": [
-"He's questionable: confirm he's active",
 "DraftKings has no props for Scoot Henderson: check he's playing"
 ],
 "start": "2026-12-30T03:00:00+00:00",
-"status": "play",
+"status": "faded",
 "dup": false,
 "dup_of": "blk"
 },
@@ -1071,29 +1070,29 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2026-12-29T15:25-06:00",
+"ts": "2026-12-29T20:03-06:00",
 "line": 0.5,
-"dec": 1.7936507936507935,
-"price": "-126",
-"ev": 0.05329033862491883,
-"mu": 0.45155257026633844,
-"p_under": 0.5872326666669903,
-"q_under": 0.5211864406779663,
-"bet_at": "-133",
+"dec": 1.6493506493506493,
+"price": "-154",
+"ev": 0.006224633990474571,
+"mu": 0.45155257026634016,
+"p_under": 0.6100732032855634,
+"q_under": 0.5670257738988136,
+"bet_at": "-145",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "-662"
+"bet_at": "-714"
 }
 ],
 "updated": "2026-12-29T23:51Z"
 },
-"ok": true,
+"ok": false,
 "flags": [
 "Teammate questionable: LeBron James, Joel Embiid. If he sits, wait for the next update"
 ],
 "start": "2026-12-30T03:00:00+00:00",
-"status": "play",
+"status": "faded",
 "dup": false,
 "dup_of": "blk"
 }
