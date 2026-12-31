@@ -1139,34 +1139,33 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2026-12-30T14:50-06:00",
+"ts": "2026-12-30T19:25-06:00",
 "line": 1.5,
-"dec": 2.15,
-"price": "+115",
-"ev": 0.03683249383663667,
-"mu": 1.2953304310574372,
-"p_under": 0.48224767155192405,
-"q_under": 0.436028836966907,
+"dec": 2.0300000000000002,
+"price": "+103",
+"ev": -0.021958264539953976,
+"mu": 1.6001727695449914,
+"p_under": 0.4817939583547024,
+"q_under": 0.46086548976722386,
 "bet_at": "+114",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+449"
+"bet_at": "+429"
 },
 {
 "line": 2.5,
-"bet_at": "-269"
+"bet_at": "-245"
 }
 ],
-"updated": "2026-12-30T23:30Z"
+"updated": "2026-12-31T00:15Z"
 },
-"ok": true,
+"ok": false,
 "flags": [
-"Teammate questionable: Tari Eason. If he sits, wait for the next update",
-"DraftKings has no props for Fred VanVleet: check he's playing"
+"Teammate questionable: Tari Eason, Alperen Sengun. If he sits, wait for the next update"
 ],
 "start": "2026-12-31T03:00:00+00:00",
-"status": "play",
+"status": "faded",
 "dup": false,
 "dup_of": "tpm"
 }
