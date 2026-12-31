@@ -14,18 +14,25 @@ Leave `collect.yml` alone; you don't need to run it again.
 
 ## Your night
 
-1. Check **Plays** or Discord about an hour before tip-off.
-2. If a play has a ⚠, confirm that player is active. If a questionable teammate sits, wait for the next update.
-3. **Save bet** with the line and price you'd have taken. Grading is automatic the next morning.
+Nothing to do for the tracker: every confirmed play is logged and graded by itself, whether or not you bet it.
 
-## Rules (frozen Dec 21, 2026)
+| Discord says | Meaning |
+|---|---|
+| 📄 **Logged** | In the tracker at that line and price, for good |
+| ⏳ **Pending** | A major teammate is unclear. Not logged yet |
+| 📄 **Teammate news is in: logged** | He was ruled in or out and the edge is still there. Logged at the new price |
+| ⛔ **Edge is gone** | Don't bet it now. A logged play stays in the tracker; a pending one is dropped |
+
+If the player himself is questionable, the play is still logged. It's void if he sits.
+
+## Rules (plays frozen Dec 21, 2026; logging changed Dec 31)
 
 | | |
 |---|---|
 | Play | Under, EV ≥ 3% at DraftKings' price (from ESPN), 1u |
-| Counting | Each market keeps its own record. The combined record counts one bet per player, his biggest edge |
-| Faded | The edge disappeared before tip-off. Not counted |
-| Graded at | The last DraftKings price seen before tip-off. Player sits = void |
+| Counting | Each market keeps its own record. The combined record counts one bet per player, the first one logged |
+| Logged | The moment it's confirmed and sent to Discord, at that line and price. It stays even if the edge fades. Player sits = void |
+| Pending | A teammate averaging 20+ minutes is questionable, or has no DraftKings props while his teammates do. Logged or dropped once that clears up. Still unclear at tip-off: it counts only if he played |
 | Injury report down | Plays are held. Without injury news the model invents edges |
 | Judged after | Blocks 100 plays, points + rebounds 50, threes 50 |
 | DROP | Tracker lost money |
@@ -43,11 +50,13 @@ Leave `collect.yml` alone; you don't need to run it again.
 
 *Only absences of 18+ minute players, or players already out for more than 5 team games, are known before tip-off.
 
+**Not quite the same test:** the backtest used the last price before tip-off; since Dec 31 the tracker uses the price at the alert. The Tracker tab splits plays whose edge held from those that faded.
+
 **Expect less.** At DraftKings from November on, all three together returned +1.1% ± 8 (157 bets). Volume is front-loaded: 133 of this fall's 199 plays came in October. Since Nov 1: blocks 0.8 a day, points + rebounds 0.3, threes 0.2.
 
 ## How it works
 
-`live.yml` runs every 30 minutes from about 8:30 AM to 11 PM CT. On the 1st of each month it also adds new prices, refits the anchors and refreshes `reports/props_report.md`. The rules don't change.
+GitHub skips most scheduled starts (it ran 3-4 times a day in late December), so once `live.yml` starts it keeps checking until the last tip-off: about every 30 minutes, plus just before games. A long green or yellow run in **Actions** is normal. On the 1st of each month it also adds new prices, refits the anchors and refreshes `reports/props_report.md`. The rules don't change.
 
 ## Troubleshooting
 
@@ -58,7 +67,5 @@ Leave `collect.yml` alone; you don't need to run it again.
 | **STOPPED: ESPN didn't answer** | The next run tries again |
 | ⚠ *injury report didn't load* on every run | Send Claude the message |
 | Fails at **Save** (403) | **Settings → Actions → General → Workflow permissions → Read and write** |
-
-Tests: `python tests/replay.py` replays real nights through the live job and compares them with the backtest (run `fetch_box.py` and `project.py` first).
 
 Data: box scores via [sportsdataverse-data](https://github.com/sportsdataverse/sportsdataverse-data), ESPN prop prices and injuries. For entertainment and research, not financial advice.

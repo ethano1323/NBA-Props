@@ -133,12 +133,13 @@ function banner() {
   return (D.warnings || []).map(w => `<div class="banner"><b class="paper">⚠ ${esc(w)}</b></div>`).join("") + `<div class="banner"><b class="paper">Paper only.</b> <span class="mute">None of these is proven. Save bets here to track them, not to stake them.</span><div class="bars">${MKS().map(one).join("")}</div></div>`;
 }
 function playCard(p) {
-  const key = p.key, saved = S.bets[key], skipped = S.skips[key], l = p.last, f = p.first, faded = p.status === "faded", other = p.dup ? D.plays.find(x => x.game_id === p.game_id && x.player_id === p.player_id && !x.dup && x.status === "play") : null;
-  const moved = f.price !== l.price || f.line !== l.line ? ` <span class="mute">(first U${f.line} ${esc(f.price)})</span>` : "";
+  const key = p.key, saved = S.bets[key], skipped = S.skips[key], l = p.last, f = p.first, faded = p.status === "faded", pend = p.status === "pending", b = p.bet, gone = b && !p.ok, other = p.dup ? D.plays.find(x => x.game_id === p.game_id && x.player_id === p.player_id && !x.dup && x.status === "play") : null;
+  const moved = !b && (f.price !== l.price || f.line !== l.line) ? ` <span class="mute">(first U${f.line} ${esc(f.price)})</span>` : "";
+  const logged = b ? `<div class="flag" style="color:var(--green)">✓ In the tracker at U${b.line} ${esc(b.price)}${gone ? ". Edge has faded since: don't bet it now." : ""}</div>` : pend ? `<div class="flag">⏳ Pending: logged or dropped once his teammate is ruled in or out.</div>` : "";
   return `<div class="card ${faded ? "faded" : ""}">
-    <div class="row"><div class="big">${what(p, l.line)} ${esc(l.price)}${moved}</div><div><span class="tag paper">PAPER</span> <span class="mute">1u</span></div></div>
+    <div class="row"><div class="big">${what(p, l.line)} ${esc(l.price)}${moved}</div><div><span class="tag ${b ? "live" : "paper"}">${b ? "LOGGED" : pend ? "PENDING" : "PAPER"}</span> <span class="mute">1u</span></div></div>
     <div class="mute">${esc(p.game)} · ${ct(p.start)} CT · DraftKings</div>
-    ${faded ? `<div style="margin-top:6px"><b>Edge is gone.</b> Don't bet it.</div>` : `<div style="margin-top:6px">EV <b>${spct(l.ev)}</b> · projection <b>${l.mu.toFixed(1)}</b> · under hits ${pct(l.p_under)} vs. ${pct(l.q_under)} in the line</div>
+    ${faded ? `<div style="margin-top:6px"><b>Edge is gone.</b> Never logged.</div>` : logged + `<div style="margin-top:6px">EV <b>${spct(l.ev)}</b> · projection <b>${l.mu.toFixed(1)}</b> · under hits ${pct(l.p_under)} vs. ${pct(l.q_under)} in the line</div>
     <div style="margin-top:6px"><b>Bet U${l.line} at ${esc(l.bet_at)} or better</b></div>
     <div>${l.alts.map(a => `<span class="chip">Different line? U${a.line} at ${esc(a.bet_at)} or better</span>`).join("")}</div>${(p.flags || []).map(f => `<div class="flag">⚠ ${esc(f)}.</div>`).join("")}${p.dup ? `<div class="flag">Same player as his ${other ? esc(D.short[other.market]) : "other"} play. Take only one.</div>` : ""}`}
     ${!faded || saved ? `<div class="btns">${saved ? `<span class="chip">✅ Saved U${saved.line} at ${am(saved.price)}${saved.book ? " · " + esc(saved.book) : ""}</span><button class="btn" onclick="unsave('${key}')">Undo</button>`
@@ -147,9 +148,9 @@ function playCard(p) {
 }
 function renderPlays() {
   const t = D.plays.filter(p => p.date === D.today), up = t.filter(p => !started(p)), by = s => up.filter(p => p.status === s).sort((a, b) => b.last.ev - a.last.ev);
-  const on = t.filter(p => started(p) && p.status === "play"), pl = by("play"), fd = by("faded");
-  $("#t-plays").innerHTML = banner() + (D.out && D.out.length ? `<p class="mute">Counted as out tonight: ${esc(D.out.join(", "))}.</p>` : "") + (pl.length ? `<p class="mute">${pl.length} play${pl.length === 1 ? "" : "s"}, biggest edge first.</p>` + pl.map(playCard).join("") : `<div class="empty">No plays right now. Prices are checked every 30 minutes from about 8 AM to 10:55 PM CT. After October, most nights have 0–3 plays.</div>`)
-    + (on.length ? `<h2>Game started</h2>` + on.map(p => `<div class="card"><b>${what(p, p.last.line)} ${esc(p.last.price)}</b> <span class="mute">${esc(p.game)}${S.bets[p.key] ? " · ✅ saved" : ""}</span></div>`).join("") : "")
+  const on = t.filter(p => started(p) && p.status === "play"), pl = by("play"), wt = by("pending"), fd = by("faded");
+  $("#t-plays").innerHTML = banner() + (D.out && D.out.length ? `<p class="mute">Counted as out tonight: ${esc(D.out.join(", "))}.</p>` : "") + (pl.length ? `<p class="mute">${pl.length} logged play${pl.length === 1 ? "" : "s"}, biggest edge first.</p>` + pl.map(playCard).join("") : `<div class="empty">No plays right now. Prices are checked every 30 minutes from about 8 AM to 10:55 PM CT. After October, most nights have 0–3 plays.</div>`)
+    + (wt.length ? `<h2>Pending: waiting on a teammate</h2>` + wt.map(playCard).join("") : "") + (on.length ? `<h2>Game started</h2>` + on.map(p => `<div class="card"><b>${what(p, (p.bet || p.last).line)} ${esc((p.bet || p.last).price)}</b> <span class="mute">${esc(p.game)}${S.bets[p.key] ? " · ✅ saved" : ""}</span></div>`).join("") : "")
     + (fd.length ? `<h2>Faded (don't bet)</h2>` + fd.map(playCard).join("") : "");
 }
 
@@ -169,18 +170,18 @@ function renderTracker() {
   const done = D.plays.filter(p => p.counted && p.result), T = D.status.total, t = T.tracker, ks = MKS(), row = (n, f) => `<tr><td>${n}</td>${ks.map(k => `<td>${f(D.status[k], k)}</td>`).join("")}<td>${f(T, null)}</td></tr>`;
   let h = `<div class="grid2">${statBox("Record", `${t.w}-${t.l}`)}${statBox("Units", units(t.units))}${statBox("ROI", t.bets ? spct(t.roi) : "—")}</div>
   <h2>Keep or drop?</h2><div class="scroll"><table><tr><th></th>${ks.map(k => `<th>${esc(D.label[k])}</th>`).join("")}<th>All (one per player)</th></tr>
-  ${row("Verdict", s => s.verdict ? vtag(s.verdict) : "")}${row("<b>Live tracker</b>", s => `<b>${rec(s.tracker)}</b>`)}${row("Plays until judged", s => s.track_min ? Math.max(0, s.track_min - s.tracker.bets) : "")}
+  ${row("Verdict", s => s.verdict ? vtag(s.verdict) : "")}${row("<b>Live tracker</b>", s => `<b>${rec(s.tracker)}</b>`)}${row("Edge held to the last check", s => rec(s.held))}${row("Edge faded after the alert", s => rec(s.faded))}${row("Plays until judged", s => s.track_min ? Math.max(0, s.track_min - s.tracker.bets) : "")}
   ${row("Backtest, DraftKings", s => rec(s.base.dk))}${row("Backtest, ESPN BET", s => rec(s.base.espnbet))}${row("DraftKings backtest + tracker", s => s.pooled ? `${rec(s.pooled)} · z ${s.pooled.z.toFixed(2)}` : "")}</table></div>
-  <p class="mute">Judged at ${ks.map(k => `${D.rules[k].track} graded plays (${D.short[k]})`).join(", ")}. <b>DROP</b>: the tracker lost money. <b>PASSED</b>: it made money and the last row reaches z ≥ ${D.z_min.toFixed(1)}. <b>UNPROVEN</b>: it made money, but z is still short. ± is one standard error: a true edge of zero often lands that far away.</p>
+  <p class="mute">Judged at ${ks.map(k => `${D.rules[k].track} graded plays (${D.short[k]})`).join(", ")}. Every play counts at the line and price first logged, even if the edge fades later. <b>DROP</b>: the tracker lost money. <b>PASSED</b>: it made money and the last row reaches z ≥ ${D.z_min.toFixed(1)}. <b>UNPROVEN</b>: it made money, but z is still short. ± is one standard error: a true edge of zero often lands that far away.</p>
   <h2>Do bigger edges pay more?</h2><div class="scroll"><table><tr><th></th>${ks.map(k => `<th>${esc(D.label[k])}</th>`).join("")}</tr>
   ${[["Tracker, EV 3–5%", s => s.small], ["Tracker, EV 5%+", s => s.big], ["Backtest, EV 3–5%", s => s.base.small.all], ["Backtest, EV 5%+", s => s.base.big.all]].map(([n, f]) => `<tr><td>${n}</td>${ks.map(k => `<td>${rec(f(D.status[k]))}</td>`).join("")}</tr>`).join("")}</table></div>
   <p class="mute">In the backtest, nearly all of the blocks profit came from the smaller edges. That's odd for a real edge, so watch it here.</p>`;
   const m = Object.entries(D.monthly || {});
   if (m.length) h += `<h2>By month</h2><table><tr><th>Month</th><th>Record</th><th>Units</th><th>ROI</th></tr>` + m.map(([k, s]) => `<tr><td>${k}</td><td>${s.w}-${s.l}</td><td class="${s.units >= 0 ? "pos" : "neg"}">${units(s.units)}</td><td>${spct(s.roi)}</td></tr>`).join("") + `</table>`;
-  h += `<h2>Graded plays</h2>` + (done.length ? `<div class="scroll"><table><tr><th>Date</th><th>Play</th><th>Price</th><th>Actual</th><th>Result</th></tr>` + done.map(p => `<tr><td>${ctDate(p.start)}</td><td>${what(p, p.last.line)}<br><span class="mute">${esc(p.game)}</span></td><td>${esc(p.last.price)}</td>
+  h += `<h2>Graded plays</h2>` + (done.length ? `<div class="scroll"><table><tr><th>Date</th><th>Play</th><th>Price</th><th>Actual</th><th>Result</th></tr>` + done.map(p => `<tr><td>${ctDate(p.start)}</td><td>${what(p, p.bet.line)}<br><span class="mute">${esc(p.game)}</span></td><td>${esc(p.bet.price)}</td>
     <td>${p.actual ?? esc(p.note || "—")}${p.dup ? "<br><span class='mute'>2nd play on him</span>" : ""}</td><td class="${p.result}">${p.result === "V" ? "Void" : p.result + " " + units(p.profit)}</td></tr>`).join("") + `</table></div>` : `<div class="empty">Nothing graded yet. Results appear the next morning.</div>`);
   const z = D.plays.filter(p => p.counted === false && ["W", "L"].includes(p.result));
-  if (z.length) h += `<p class="mute">Faded, not counted: ${z.length} plays, ${units(z.reduce((x, p) => x + p.profit, 0))}.</p>`;
+  if (z.length) h += `<p class="mute">Pending plays dropped after teammate news: ${z.length}, ${units(z.reduce((x, p) => x + p.profit, 0))}.</p>`;
   $("#t-tracker").innerHTML = h;
 }
 
@@ -302,9 +303,9 @@ function renderHow() {
   $("#t-how").innerHTML = `<div class="card"><p>Three unders on trial: <b>blocks, points + rebounds and threes</b>. Blocks passed the backtest but look fragile. The other two came close. This site finds out which ones hold up.</p>
   <ul><li><b>Projection:</b> expected minutes, per-minute rate, opponent, pace, rest and teammates out, from games before today.</li>
   <li><b>Anchor:</b> DraftKings' no-vig line, moved part of the way toward the projection (blocks ${w("blk")}, points + rebounds ${w("pr")}, threes ${w("tpm")}). Refitted on the 1st of each month.</li>
-  <li><b>Play:</b> EV ≥ 3% at DraftKings' price, 1u. Every play counts in its own market. The combined record counts one per player.</li>
+  <li><b>Play:</b> EV ≥ 3% at DraftKings' price, 1u. Every play counts in its own market. The combined record counts the first one logged per player.</li>
   <li><b>Injuries:</b> players listed Out or Doubtful are removed and their teammates' projections change. Questionable ones are flagged for you to confirm. If ESPN's injury report fails, plays are held.</li></ul>
-  <p class="mute">Graded at the last DraftKings price seen before tip-off. If a player doesn't play, it's void. For entertainment and research, not financial advice.</p></div>`;
+  <p class="mute">Logged and graded at the line and price sent to Discord, whether or not you bet it. If a major teammate (20+ minutes a game) is questionable, or has no DraftKings props posted, the play stays pending until he is ruled in or out. If that is still unclear at tip-off, it counts only if he played. If a player doesn't play, it's void. For entertainment and research, not financial advice.</p></div>`;
 }
 
 refreshView();
