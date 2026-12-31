@@ -1,7 +1,10 @@
 """Live job, every 30 minutes: DraftKings prices + injuries from ESPN -> projections -> plays, grading, Discord, data/site.json
 
 PAPER ONLY. Three frozen rules: blocks, points + rebounds and threes UNDER, anchored EV >= 3% at DraftKings' price, 1u each.
-Each market keeps its own record. The combined record counts one bet per player (his biggest edge).
+LOGGING: a play is locked into the tracker, at the alerted line and price, the moment it is confirmed and sent to Discord. It stays
+there even if the edge later fades. Only exception: while a major teammate's status is unclear the play is PENDING, and it is logged
+or dropped once he is ruled in or out. Still unclear at tip-off: it counts only if those teammates played, as the projection assumed.
+Each market keeps its own record. The combined record counts one bet per player (the first one logged).
 """
 import json, os, re, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -11,7 +14,7 @@ import pandas as pd
 import fetch_props as F, project as M
 from common import *
 CT, ET = ZoneInfo("America/Chicago"), ZoneInfo("America/New_York")
-STALE_DAYS, POOLED_Z, RECENT = 3, 2.0, 5
+STALE_DAYS, POOLED_Z, RECENT, MAJOR = 3, 2.0, 5, 20      # MAJOR = average minutes that make a teammate matter
 LOG, ALERTS, SITE = DATA / "live_plays.json", DATA / "live_alerts.json", DATA / "site.json"
 INJ = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/injuries"
 AB = {1: "ATL", 2: "BOS", 3: "NO", 4: "CHI", 5: "CLE", 6: "DAL", 7: "DEN", 8: "DET", 9: "GS", 10: "HOU", 11: "IND", 12: "LAC", 13: "LAL", 14: "MIA", 15: "MIL", 16: "MIN",
@@ -97,22 +100,39 @@ def status(log, model):
         v = [p for p in done if p["market"] == mk]; t = summarize(v); d = model["base"][mk]["dk"]; n = d["n"] + t["bets"]
         roi = (d["n"] * d["roi"] + t["units"]) / n; se = np.sqrt((d["n"] * d["se"]) ** 2 + (t["bets"] * (t["se"] or 0)) ** 2) / n; z = roi / se
         verdict = "TESTING" if t["bets"] < r["track"] else "DROP" if t["roi"] <= 0 else "PASSED" if z >= POOLED_Z else "UNPROVEN"
-        out[mk] = dict(verdict=verdict, tracker=t, small=summarize([p for p in v if p["last"]["ev"] < .05]), big=summarize([p for p in v if p["last"]["ev"] >= .05]),
-                       track_min=r["track"], pooled=dict(bets=n, roi=roi, se=se, z=z), base=model["base"][mk])
-    out["total"] = dict(tracker=summarize([p for p in done if not p.get("dup")]), base=model["base"]["total"]); return out
+        out[mk] = dict(verdict=verdict, tracker=t, small=summarize([p for p in v if p["bet"]["ev"] < .05]), big=summarize([p for p in v if p["bet"]["ev"] >= .05]),
+                       held=summarize([p for p in v if p.get("ok")]), faded=summarize([p for p in v if not p.get("ok")]), track_min=r["track"], pooled=dict(bets=n, roi=roi, se=se, z=z), base=model["base"][mk])
+    one = [p for p in done if not p.get("dup")]; out["total"] = dict(tracker=summarize(one), held=summarize([p for p in one if p.get("ok")]), faded=summarize([p for p in one if not p.get("ok")]), base=model["base"]["total"]); return out
+
+def enter(log, x, bet, ts):
+    """Lock a play into the tracker at this line and price."""
+    x.update(bet=bet, logged=ts, counted=True, dup=any(o is not x and o.get("counted") and o["game_id"] == x["game_id"] and o["player_id"] == x["player_id"] for o in log.values()))
+
+def upgrade(log, t):
+    """One time: plays from before Dec 31, 2026 keep the record they already have (last price before tip, dropped if the edge faded)."""
+    for x in log.values():
+        if "wait" in x: continue
+        x["wait"] = []
+        if when(x) > t: continue                               # not started: the new rule applies
+        if x["counted"] is None: x["counted"] = x.get("status") == "play"
+        if x["counted"]: x["bet"] = x["last"]
 
 def grade_log(log, p, today):
-    games = set(p.game_id); act = {}
-    ids = {x["game_id"] for x in log.values() if not x.get("result")}
-    for r in p[p.game_id.isin(ids)].itertuples():
+    games = set(p.game_id); ids = {x["game_id"] for x in log.values() if not x.get("result")}; act = {}; z = p[p.game_id.isin(ids)]
+    for r in z.itertuples():
         for mk in RULES: act[(mk, r.game_id, r.pid)] = getattr(r, mk)
+    on = set(zip(z.game_id, z.pid))
     for x in log.values():
         if x.get("result"): continue
         if x["game_id"] in games:
-            a = act.get((x["market"], x["game_id"], x["player_id"])); ln = x["last"]["line"]
+            if x["counted"] is None and x.get("tip"):          # unclear at tip-off: did the teammates play, as the projection assumed?
+                sat = [n for i, n in x["wait"] if (x["game_id"], i) not in on]
+                if sat: x.update(counted=False, why=f"{', '.join(sat)} sat")
+                else: enter(log, x, x["last"], x["last"]["ts"])
+            b = x.get("bet") or x["last"]; a = act.get((x["market"], x["game_id"], x["player_id"])); ln = b["line"]
             if a is None: x.update(result="V", profit=0.0, note="didn't play")
-            else: res = "W" if a < ln else "V" if a == ln else "L"; x.update(result=res, actual=float(a), profit={"W": x["last"]["dec"] - 1, "V": 0.0, "L": -1.0}[res])
-        elif (today - pd.Timestamp(x["date"]).date()).days > 6: x.update(result="V", profit=0.0, note="postponed / no box score")
+            else: res = "W" if a < ln else "V" if a == ln else "L"; x.update(result=res, actual=float(a), profit={"W": b["dec"] - 1, "V": 0.0, "L": -1.0}[res])
+        elif (today - pd.Timestamp(x["date"]).date()).days > 6: x.update(result="V", profit=0.0, note="postponed / no box score", counted=bool(x["counted"]))
 
 def discord(text):
     url = os.environ.get("DISCORD_WEBHOOK_URL")
@@ -127,13 +147,13 @@ def discord(text):
 
 def say(p):
     l = p["last"]; alt = " · ".join(f"U{a['line']:g} at {a['bet_at']}" for a in l["alts"])
-    return (f"📄 **{p['name']} U{l['line']:g} {SHORT[p['market']]}** {l['price']} DK · {p['game']} {when(p).astimezone(CT):%-I:%M %p} CT\n"
+    return (f"{'⏳' if p.get('status') == 'pending' else '📄'} **{p['name']} U{l['line']:g} {SHORT[p['market']]}** {l['price']} DK · {p['game']} {when(p).astimezone(CT):%-I:%M %p} CT\n"
             f"   EV {l['ev']:+.1%} · proj {l['mu']:.1f} · **{l['bet_at']} or better** · other lines: {alt}" + "".join(f"\n   ⚠ {f}" for f in p.get("flags", [])))
 
 def main():
     t = now_utc(); today = t.astimezone(ET).date(); stamp = t.astimezone(CT).isoformat(timespec="minutes"); model = rd(DATA / "live_model.json", None)
     if not model: stop("data/live_model.json is missing. Upload the data folder from the zip.")
-    p = M.load(); log, al = rd(LOG, {}), rd(ALERTS, dict(sent=[], final=[], recaps=[])); grade_log(log, p, today); p = p[p.game_date < pd.Timestamp(today)]
+    p = M.load(); log, al = rd(LOG, {}), rd(ALERTS, dict(sent=[], final=[], recaps=[])); upgrade(log, t); grade_log(log, p, today); p = p[p.game_date < pd.Timestamp(today)]
     if not len(p[p.season >= CUR - 1]): stop("no recent box scores. Run the workflow again.")
     latest = p.game_date.max().date(); names = p.drop_duplicates("pid", keep="last").set_index("pid"); games = fetch_games(today); warn = []
     inj = fetch_injuries() if games else {}
@@ -145,12 +165,12 @@ def main():
         P = P[P.game_date == pd.Timestamp(today)].set_index(["market", "game_id", "pid"]); avg = p[p.season == CUR].groupby("pid").mp.apply(lambda x: x.tail(10).mean())
         quiet, shaky = {}, {}                                            # questionable regulars: if they sit, their teammates' projections change
         for r in T.itertuples():
-            if injd.get(r.pid, ("",))[0] == "q" and avg.get(r.pid, 0) >= 20: shaky.setdefault((r.game_id, r.tm), []).append((r.pid, r.player))
+            if injd.get(r.pid, ("",))[0] == "q" and avg.get(r.pid, 0) >= MAJOR: shaky.setdefault((r.game_id, r.tm), []).append((r.pid, r.player))
         for g in games:                                       # a regular with no props at all while his teammates have them may be a late scratch
             have = {z[3] for z in F.rows(0, 100, g["items"])}
             for tm in (g["home"], g["away"]):
                 z = T[(T.game_id == g["id"]) & (T.tm == tm)]
-                if z.pid.isin(have).sum() >= 5: quiet[(g["id"], tm)] = [n for i, n in zip(z.pid, z.player) if i not in have and i not in injd and avg.get(i, 0) >= 24]
+                if z.pid.isin(have).sum() >= 5: quiet[(g["id"], tm)] = [(i, n) for i, n in zip(z.pid, z.player) if i not in have and i not in injd and avg.get(i, 0) >= 24]
         for g in games:
             for a, mk, ln, do, du, upd in props[g["id"]]:
                 k = (mk, g["id"], a); nm = names.player.get(a)
@@ -158,34 +178,41 @@ def main():
                 if k not in P.index: miss.add(nm or f"player {a}"); continue      # new to his team, or under 8 career games
                 x = P.loc[k]; r = price(mk, ln, do, du, float(x.mu), float(x["var"]), float(x.w), model["anchors"][mk])
                 if not r: continue
-                fl = ["He's questionable: confirm he's active"] if injd.get(a, ("",))[0] == "q" else []; mates = [n for i, n in shaky.get((g["id"], x.tm), []) if i != a]
-                if mates: fl.append(f"Teammate questionable: {', '.join(mates)}. If he sits, wait for the next update")
-                if quiet.get((g["id"], x.tm)): fl.append(f"DraftKings has no props for {', '.join(quiet[(g['id'], x.tm)])}: check he's playing")
+                fl = ["He's questionable: confirm he's active"] if injd.get(a, ("",))[0] == "q" else []; mates = [z for z in shaky.get((g["id"], x.tm), []) if z[0] != a]; mute = quiet.get((g["id"], x.tm), [])
+                if mates: fl.append(f"Waiting on teammate{'s' * (len(mates) > 1)}: {', '.join(n for _, n in mates)} (questionable)")
+                if mute: fl.append(f"Waiting on teammate{'s' * (len(mute) > 1)}: {', '.join(n for _, n in mute)} (no DraftKings props posted, may be sitting)")
                 rows.append(dict(r, key=f"{g['id']}:{mk}:{a}", game_id=g["id"], player_id=int(a), name=nm, market=mk, line=ln, dec=du, updated=upd, start=datetime.fromisoformat(g["start"].replace("Z", "+00:00")).isoformat(),
-                                 team=AB[int(x.tm)], opp=AB[int(x.opp)], game=f"{AB[g['away']]} @ {AB[g['home']]}", flags=fl))
+                                 team=AB[int(x.tm)], opp=AB[int(x.opp)], game=f"{AB[g['away']]} @ {AB[g['home']]}", flags=fl, wait=[[int(i), n] for i, n in mates + mute]))
     for r in rows:
         ok = RULES[r["market"]]["ev"] <= r["ev"] <= MAX_EV; r["started"] = when(r) <= t; key = r["key"]
         if r["started"] or (not ok and key not in log): continue
         snap = dict(ts=stamp, line=r["line"], dec=r["dec"], price=dec_to_american(r["dec"]), **{k: r[k] for k in ("ev", "mu", "p_under", "q_under", "bet_at", "alts", "updated")})
         x = log.setdefault(key, dict({k: r[k] for k in ("key", "game_id", "player_id", "name", "market", "team", "opp", "game")}, date=str(today), first=snap, result=None, counted=None))
-        x["last"], x["ok"], x["flags"], x["start"] = snap, bool(ok), r["flags"], r["start"]
-    live, tonight = {r["key"] for r in rows}, [x for x in log.values() if x["date"] == str(today)]
-    for x in log.values():                                     # lock at tip-off
-        if x["counted"] is None and (x["date"] < str(today) or when(x) <= t): x["counted"] = x.get("status") == "play"
-        elif x["counted"] is None and x["key"] not in live and not held: x["ok"] = False     # prop pulled, or he was ruled out
-    opn = sorted([x for x in tonight if x["counted"] is None], key=lambda x: -x["last"]["ev"]); seen = {}
+        x["last"], x["ok"], x["flags"], x["start"], x["wait"] = snap, bool(ok), r["flags"], r["start"], r["wait"]
+    live = {r["key"] for r in rows}
+    for x in log.values():
+        if x.get("result") or x.get("tip"): continue
+        if when(x) <= t:                                       # tip-off: logged plays are in; pending ones wait for the box score
+            if x["counted"] is None: x.update(dict(tip=True) if x.get("ok") else dict(counted=False))
+        elif x["key"] not in live and not held: x["ok"] = False     # prop pulled, or he was ruled out
+    opn = sorted([x for x in log.values() if x["date"] == str(today) and when(x) > t], key=lambda x: -x["last"]["ev"]); new, pend, conf = [], [], []
     for x in opn:
-        x["status"] = "play" if x["ok"] else "faded"
-        if x["ok"]: x["dup"] = (x["game_id"], x["player_id"]) in seen; x["dup_of"] = seen.setdefault((x["game_id"], x["player_id"]), x["market"])
+        if not x["counted"] and x["ok"] and x["key"] in live and not x["wait"]:
+            enter(log, x, x["last"], stamp); (conf if x["key"] in al["sent"] else new).append(x)
+        x["status"] = "play" if x["counted"] else "pending" if x["ok"] else "faded"
+        if x["status"] == "pending" and x["key"] not in al["sent"]: pend.append(x)
     st = status(log, model); plays = [x for x in opn if x["status"] == "play"]
-    new = [x for x in plays if x["key"] not in al["sent"]]
-    if new: discord("**New NBA props** (paper, unders)\n" + "\n".join(map(say, new))); al["sent"] += [x["key"] for x in new]
-    soon = [] if held else [x for x in opn if x["key"] in al["sent"] and x["key"] not in al["final"] and when(x) - t <= timedelta(minutes=75)]
-    if soon: discord("**Final prices before tip-off** (paper)\n" + "\n".join(f"⛔ {x['name']} U{x['first']['line']:g} {SHORT[x['market']]}: edge is gone" if x["status"] == "faded" else say(x) for x in soon)); al["final"] += [x["key"] for x in soon]
+    if new: discord("**New NBA props: logged** (paper, unders)\n" + "\n".join(map(say, new)))
+    if conf: discord("**Teammate news is in: logged** (paper)\n" + "\n".join(map(say, conf)))
+    if pend: discord("**Pending NBA props: not logged yet** (paper)\n" + "\n".join(map(say, pend)))
+    al["sent"] += [x["key"] for x in new + pend]
+    soon = [] if held else [x for x in opn if x["key"] in al["sent"] and x["key"] not in al["final"] and when(x) - t <= timedelta(minutes=75) and x not in new + conf + pend]
+    gone = lambda x: f"⛔ {x['name']} U{(x.get('bet') or x['first'])['line']:g} {SHORT[x['market']]}: edge is gone, don't bet it now ({'stays in the tracker' if x['counted'] else 'not logged'})"
+    if soon: discord("**Final prices before tip-off** (paper)\n" + "\n".join(say(x) if x["ok"] else gone(x) for x in soon)); al["final"] += [x["key"] for x in soon]
     y = str(today - timedelta(days=1)); yd = [x for x in log.values() if x["date"] == y and x["counted"]]
     if yd and y not in al["recaps"] and all(x.get("result") for x in yd):
         z = summarize([x for x in yd if not x.get("dup")]); a = st["total"]["tracker"]
-        discord(f"**NBA props recap {y}** (paper): {z['w']}-{z['l']}, {z['units']:+.2f}u\n" + "\n".join(f"{dict(W='✅', L='❌', V='➖')[x['result']]} {x['name']} U{x['last']['line']:g} {SHORT[x['market']]} {x['last']['price']}: {x.get('note') or format(x['actual'], 'g')}" for x in yd)
+        discord(f"**NBA props recap {y}** (paper): {z['w']}-{z['l']}, {z['units']:+.2f}u\n" + "\n".join(f"{dict(W='✅', L='❌', V='➖')[x['result']]} {x['name']} U{x['bet']['line']:g} {SHORT[x['market']]} {x['bet']['price']}: {x.get('note') or format(x['actual'], 'g')}" for x in yd)
                 + f"\nTracker: {a['w']}-{a['l']}, {a['units']:+.2f}u"); al["recaps"].append(y)
     if (today - latest).days > STALE_DAYS and games: warn.append(f"Box scores stop at {latest}. Projections may be stale.")
     if games and not rows and not held and any(datetime.fromisoformat(g["start"].replace("Z", "+00:00")) > t for g in games): warn.append("DraftKings hasn't posted these props yet.")
@@ -196,5 +223,8 @@ def main():
     wr(LOG, log); wr(ALERTS, {k: v[-2000:] for k, v in al.items()})
     wr(SITE, dict(updated=stamp, today=str(today), box_latest=str(latest), warnings=warn, unmatched=sorted(miss), rules=RULES, label=LABEL, short=SHORT, z_min=POOLED_Z, status=st, model_month=model["month"], anchors=model["anchors"], out=outs,
         games=[dict(id=g["id"], start=g["start"], away=AB[g["away"]], home=AB[g["home"]]) for g in games], props=sorted(rows, key=lambda r: -r["ev"]), plays=sorted(log.values(), key=lambda x: (x["date"], x["start"]), reverse=True)[:800], monthly={m: summarize(v) for m, v in sorted(mon.items())}))
+    left = [m for m in ((datetime.fromisoformat(g["start"].replace("Z", "+00:00")) - t).total_seconds() / 60 for g in games) if m > 0]
+    aim = [m - k for m in left for k in (70, 40, 15, 3) if m - k >= 5]      # minutes until the next useful check; 0 = nothing within 12 hours
+    (DATA / "next_check.txt").write_text(str(0 if not left or min(left) > 720 else int(min([60 if min(left) > 360 else 30] + aim))))
     print(f"{len(games)} games | {len(rows)} props priced | {len(plays)} plays | new {len(new)} | out {len(outs)} | unmatched {sorted(miss)[:8]} | box to {latest}")
 if __name__ == "__main__": main()
