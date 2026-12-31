@@ -1137,7 +1137,7 @@
 "updated": "2026-12-30T23:30Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2026-12-30T19:25-06:00",
 "line": 1.5,
@@ -1166,6 +1166,63 @@
 ],
 "start": "2026-12-31T03:00:00+00:00",
 "status": "faded",
+"dup": false,
+"dup_of": "tpm"
+},
+"401910230:tpm:4895758": {
+"key": "401910230:tpm:4895758",
+"game_id": 401910230,
+"player_id": 4895758,
+"name": "Cody Williams",
+"market": "tpm",
+"team": "MIN",
+"opp": "DEN",
+"game": "DEN @ MIN",
+"date": "2026-12-31",
+"first": {
+"ts": "2026-12-31T00:57-06:00",
+"line": 0.5,
+"dec": 2.4,
+"price": "+140",
+"ev": 0.07700130328185995,
+"mu": 0.4307951733951403,
+"p_under": 0.44875054303410833,
+"q_under": 0.39049699617695244,
+"bet_at": "+130",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-482"
+}
+],
+"updated": "2026-12-31T09:42Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2026-12-31T00:57-06:00",
+"line": 0.5,
+"dec": 2.4,
+"price": "+140",
+"ev": 0.07700130328185995,
+"mu": 0.4307951733951403,
+"p_under": 0.44875054303410833,
+"q_under": 0.39049699617695244,
+"bet_at": "+130",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-482"
+}
+],
+"updated": "2026-12-31T09:42Z"
+},
+"ok": true,
+"flags": [
+"DraftKings has no props for Rudy Gobert: check he's playing"
+],
+"start": "2026-12-31T21:00:00+00:00",
+"status": "play",
 "dup": false,
 "dup_of": "tpm"
 }
