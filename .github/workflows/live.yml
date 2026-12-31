@@ -10,15 +10,21 @@ on:
         description: "Also run the monthly refit (normally leave off)"
         type: boolean
         default: false
+      chain:
+        description: "Used by the job itself (leave off)"
+        type: boolean
+        default: false
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: nba-props
-  cancel-in-progress: false
+  # a manual run or the site's Refresh takes over from the one that is waiting between checks
+  cancel-in-progress: ${{ github.event_name == 'workflow_dispatch' && inputs.chain != true }}
 jobs:
   live:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 355
     env:
       MONTHLY: ${{ github.event.schedule == '47 12 1 * *' || inputs.monthly == true }}
     steps:
@@ -39,15 +45,28 @@ jobs:
       - name: Monthly prices + refit
         if: env.MONTHLY == 'true'
         run: python scripts/fetch_props.py && python scripts/project.py && python scripts/backtest.py
-      - name: Plays
+      - name: Plays (keeps checking until the last tip-off)
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: python scripts/live.py
-      - name: Save
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "props-bot"; git config user.email "props-bot@users.noreply.github.com"
-          git add data/site.json data/live_plays.json data/live_alerts.json
-          [ "$MONTHLY" = "true" ] && git add data/raw_*.parquet data/done.json data/live_model.json reports COLLECTED.md
-          git commit -q -m "live $(date -u +%FT%H:%M)" || { echo "nothing new"; exit 0; }
-          for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && exit 0; sleep 5; done
-          echo "::error::could not save"; exit 1
+          save() {
+            git add data/site.json data/live_plays.json data/live_alerts.json
+            [ "$MONTHLY" = "true" ] && git add data/raw_*.parquet data/done.json data/live_model.json reports COLLECTED.md
+            git commit -q -m "live $(date -u +%FT%H:%M)" || { echo "nothing new"; return 0; }
+            for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && return 0; sleep 5; done
+            echo "::error::could not save"; return 1
+          }
+          fails=0
+          while :; do
+            rm -f data/next_check.txt
+            if python scripts/live.py; then fails=0; save; else fails=$((fails+1)); [ $fails -ge 3 ] && exit 1; echo 10 > data/next_check.txt; fi
+            m=$(cat data/next_check.txt 2>/dev/null || echo 0)
+            [ "$m" -gt 0 ] || { echo "no games within 12 hours: done"; exit 0; }
+            if [ $((SECONDS + m*60)) -gt 18900 ]; then      # GitHub stops jobs at 6 hours: hand over to a fresh one
+              gh workflow run live.yml --ref "$GITHUB_REF_NAME" -f chain=true || echo "::warning::could not hand over; the next scheduled run continues"
+              exit 0
+            fi
+            echo "next check in $m minutes"; sleep $((m*60))
+          done
