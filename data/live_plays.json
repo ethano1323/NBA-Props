@@ -1940,5 +1940,236 @@
 "logged": "2026-12-31T19:57-06:00",
 "dup": false,
 "status": "play"
+},
+"401910239:tpm:4432582": {
+"key": "401910239:tpm:4432582",
+"game_id": 401910239,
+"player_id": 4432582,
+"name": "Max Christie",
+"market": "tpm",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"date": "2027-01-01",
+"first": {
+"ts": "2027-01-01T01:21-06:00",
+"line": 2.5,
+"dec": 1.8,
+"price": "-125",
+"ev": 0.044626189309424635,
+"mu": 1.657274004702805,
+"p_under": 0.5803478829496803,
+"q_under": 0.5203045685279188,
+"bet_at": "-129",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+218"
+},
+{
+"line": 3.5,
+"bet_at": "-335"
+}
+],
+"updated": "2027-01-01T07:42Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-01T01:21-06:00",
+"line": 2.5,
+"dec": 1.8,
+"price": "-125",
+"ev": 0.044626189309424635,
+"mu": 1.657274004702805,
+"p_under": 0.5803478829496803,
+"q_under": 0.5203045685279188,
+"bet_at": "-129",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+218"
+},
+{
+"line": 3.5,
+"bet_at": "-335"
+}
+],
+"updated": "2027-01-01T07:42Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"start": "2027-01-02T01:30:00+00:00",
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"status": "pending"
+},
+"401910239:pr:4278594": {
+"key": "401910239:pr:4278594",
+"game_id": 401910239,
+"player_id": 4278594,
+"name": "Naji Marshall",
+"market": "pr",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"date": "2027-01-01",
+"first": {
+"ts": "2027-01-01T01:21-06:00",
+"line": 19.5,
+"dec": 1.900900900900901,
+"price": "-111",
+"ev": 0.05402770553467717,
+"mu": 12.732374793259627,
+"p_under": 0.5544885085988112,
+"q_under": 0.4919057833178194,
+"bet_at": "-117",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+108"
+},
+{
+"line": 20.5,
+"bet_at": "-147"
+}
+],
+"updated": "2027-01-01T08:33Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-01T01:21-06:00",
+"line": 19.5,
+"dec": 1.900900900900901,
+"price": "-111",
+"ev": 0.05402770553467717,
+"mu": 12.732374793259627,
+"p_under": 0.5544885085988112,
+"q_under": 0.4919057833178194,
+"bet_at": "-117",
+"alts": [
+{
+"line": 18.5,
+"bet_at": "+108"
+},
+{
+"line": 20.5,
+"bet_at": "-147"
+}
+],
+"updated": "2027-01-01T08:33Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"start": "2027-01-02T01:30:00+00:00",
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"status": "pending"
+},
+"401910239:pr:4432582": {
+"key": "401910239:pr:4432582",
+"game_id": 401910239,
+"player_id": 4432582,
+"name": "Max Christie",
+"market": "pr",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"date": "2027-01-01",
+"first": {
+"ts": "2027-01-01T01:21-06:00",
+"line": 15.5,
+"dec": 1.8928571428571428,
+"price": "-112",
+"ev": 0.04064582998503474,
+"mu": 10.157609264734772,
+"p_under": 0.549775155463792,
+"q_under": 0.49393105680530835,
+"bet_at": "-114",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+112"
+},
+{
+"line": 16.5,
+"bet_at": "-147"
+}
+],
+"updated": "2027-01-01T07:42Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-01T01:21-06:00",
+"line": 15.5,
+"dec": 1.8928571428571428,
+"price": "-112",
+"ev": 0.04064582998503474,
+"mu": 10.157609264734772,
+"p_under": 0.549775155463792,
+"q_under": 0.49393105680530835,
+"bet_at": "-114",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+112"
+},
+{
+"line": 16.5,
+"bet_at": "-147"
+}
+],
+"updated": "2027-01-01T07:42Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"start": "2027-01-02T01:30:00+00:00",
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"status": "pending"
 }
 }
