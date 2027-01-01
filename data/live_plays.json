@@ -1543,7 +1543,7 @@
 ],
 "updated": "2026-12-31T09:42Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-31T14:57-06:00",
@@ -1588,7 +1588,9 @@
 ],
 "updated": "2026-12-31T09:42Z"
 },
-"logged": "2026-12-31T07:53-06:00"
+"logged": "2026-12-31T07:53-06:00",
+"actual": 3.0,
+"profit": -1.0
 },
 "401910233:blk:5174983": {
 "key": "401910233:blk:5174983",
@@ -1622,7 +1624,7 @@
 ],
 "updated": "2026-12-31T14:50Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-31T18:56-06:00",
@@ -1674,7 +1676,9 @@
 },
 "logged": "2026-12-31T07:53-06:00",
 "dup": false,
-"status": "play"
+"status": "play",
+"actual": 0.0,
+"profit": 0.8620689655172413
 },
 "401910233:blk:3032977": {
 "key": "401910233:blk:3032977",
@@ -1708,7 +1712,7 @@
 ],
 "updated": "2026-12-31T14:50Z"
 },
-"result": null,
+"result": "W",
 "counted": true,
 "last": {
 "ts": "2026-12-31T18:56-06:00",
@@ -1767,7 +1771,9 @@
 },
 "logged": "2026-12-31T13:19-06:00",
 "dup": false,
-"status": "play"
+"status": "play",
+"actual": 1.0,
+"profit": 0.5434782608695652
 },
 "401910234:tpm:5211983": {
 "key": "401910234:tpm:5211983",
@@ -1801,7 +1807,7 @@
 ],
 "updated": "2027-01-01T04:46Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-31T19:57-06:00",
@@ -1853,7 +1859,9 @@
 },
 "logged": "2026-12-31T19:57-06:00",
 "dup": true,
-"status": "play"
+"status": "play",
+"actual": 2.0,
+"profit": -1.0
 },
 "401910234:pr:5211983": {
 "key": "401910234:pr:5211983",
@@ -1887,7 +1895,7 @@
 ],
 "updated": "2027-01-01T04:46Z"
 },
-"result": null,
+"result": "L",
 "counted": true,
 "last": {
 "ts": "2026-12-31T19:57-06:00",
@@ -1939,7 +1947,9 @@
 },
 "logged": "2026-12-31T19:57-06:00",
 "dup": false,
-"status": "play"
+"status": "play",
+"actual": 13.0,
+"profit": -1.0
 },
 "401910239:tpm:4432582": {
 "key": "401910239:tpm:4432582",
@@ -1976,28 +1986,28 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T01:21-06:00",
+"ts": "2027-01-01T14:34-06:00",
 "line": 2.5,
-"dec": 1.8,
-"price": "-125",
-"ev": 0.044626189309424635,
-"mu": 1.657274004702805,
-"p_under": 0.5803478829496803,
-"q_under": 0.5203045685279188,
-"bet_at": "-129",
+"dec": 1.6849315068493151,
+"price": "-146",
+"ev": 0.025674324214659983,
+"mu": 1.657080785588512,
+"p_under": 0.6087335420135787,
+"q_under": 0.5548317046688382,
+"bet_at": "-145",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+218"
+"bet_at": "+195"
 },
 {
 "line": 3.5,
-"bet_at": "-335"
+"bet_at": "-372"
 }
 ],
 "updated": "2027-01-01T07:42Z"
 },
-"ok": true,
+"ok": false,
 "flags": [
 "Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
 ],
@@ -2016,7 +2026,7 @@
 "Cooper Flagg"
 ]
 ],
-"status": "pending"
+"status": "faded"
 },
 "401910239:pr:4278594": {
 "key": "401910239:pr:4278594",
@@ -2053,26 +2063,26 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T01:21-06:00",
-"line": 19.5,
-"dec": 1.900900900900901,
-"price": "-111",
-"ev": 0.05402770553467717,
-"mu": 12.732374793259627,
-"p_under": 0.5544885085988112,
-"q_under": 0.4919057833178194,
-"bet_at": "-117",
+"ts": "2027-01-01T14:34-06:00",
+"line": 18.5,
+"dec": 1.9433962264150944,
+"price": "-106",
+"ev": 0.04548246947665935,
+"mu": 12.731458982706954,
+"p_under": 0.5379667075947858,
+"q_under": 0.48173997727641615,
+"bet_at": "-109",
 "alts": [
 {
-"line": 18.5,
-"bet_at": "+108"
+"line": 17.5,
+"bet_at": "+115"
 },
 {
-"line": 20.5,
-"bet_at": "-147"
+"line": 19.5,
+"bet_at": "-137"
 }
 ],
-"updated": "2027-01-01T08:33Z"
+"updated": "2027-01-01T21:19Z"
 },
 "ok": true,
 "flags": [
@@ -2130,26 +2140,386 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T01:21-06:00",
-"line": 15.5,
-"dec": 1.8928571428571428,
-"price": "-112",
-"ev": 0.04064582998503474,
-"mu": 10.157609264734772,
-"p_under": 0.549775155463792,
-"q_under": 0.49393105680530835,
-"bet_at": "-114",
+"ts": "2027-01-01T14:34-06:00",
+"line": 14.5,
+"dec": 1.8,
+"price": "-125",
+"ev": 0.01628823524213585,
+"mu": 10.156878658247496,
+"p_under": 0.5646045751345199,
+"q_under": 0.5203045685279188,
+"bet_at": "-121",
 "alts": [
 {
-"line": 14.5,
-"bet_at": "+112"
+"line": 13.5,
+"bet_at": "+105"
 },
 {
-"line": 16.5,
-"bet_at": "-147"
+"line": 15.5,
+"bet_at": "-155"
 }
 ],
-"updated": "2027-01-01T07:42Z"
+"updated": "2027-01-01T20:57Z"
+},
+"ok": false,
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"start": "2027-01-02T01:30:00+00:00",
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"status": "faded"
+},
+"401910235:blk:5160992": {
+"key": "401910235:blk:5160992",
+"game_id": 401910235,
+"player_id": 5160992,
+"name": "Alex Sarr",
+"market": "blk",
+"team": "WSH",
+"opp": "SA",
+"game": "SA @ WSH",
+"date": "2027-01-01",
+"first": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 1.5,
+"dec": 1.8695652173913042,
+"price": "-115",
+"ev": 0.0587530679517263,
+"mu": 1.3168118347385014,
+"p_under": 0.5663097805323187,
+"q_under": 0.4989955805544396,
+"bet_at": "-122",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+321"
+},
+{
+"line": 2.5,
+"bet_at": "-354"
+}
+],
+"updated": "2027-01-01T20:15Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 1.5,
+"dec": 1.8695652173913042,
+"price": "-115",
+"ev": 0.0587530679517263,
+"mu": 1.3168118347385014,
+"p_under": 0.5663097805323187,
+"q_under": 0.4989955805544396,
+"bet_at": "-122",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+321"
+},
+{
+"line": 2.5,
+"bet_at": "-354"
+}
+],
+"updated": "2027-01-01T20:15Z"
+},
+"ok": true,
+"flags": [
+"He's questionable: confirm he's active",
+"Waiting on teammate: Will Riley (questionable)",
+"Waiting on teammate: Anthony Davis (no DraftKings props posted, may be sitting)"
+],
+"start": "2027-01-01T22:00:00+00:00",
+"wait": [
+[
+5144126,
+"Will Riley"
+],
+[
+6583,
+"Anthony Davis"
+]
+],
+"status": "pending"
+},
+"401910237:blk:5093267": {
+"key": "401910237:blk:5093267",
+"game_id": 401910237,
+"player_id": 5093267,
+"name": "Collin Murray-Boyles",
+"market": "blk",
+"team": "TOR",
+"opp": "LAC",
+"game": "LAC @ TOR",
+"date": "2027-01-01",
+"first": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 1.5,
+"dec": 1.7194244604316546,
+"price": "-139",
+"ev": 0.039200631001901076,
+"mu": 1.223583161044829,
+"p_under": 0.6043886515031978,
+"q_under": 0.5438496039698444,
+"bet_at": "-142",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+279"
+},
+{
+"line": 2.5,
+"bet_at": "-417"
+}
+],
+"updated": "2027-01-01T16:22Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 1.5,
+"dec": 1.7194244604316546,
+"price": "-139",
+"ev": 0.039200631001901076,
+"mu": 1.223583161044829,
+"p_under": 0.6043886515031978,
+"q_under": 0.5438496039698444,
+"bet_at": "-142",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+279"
+},
+{
+"line": 2.5,
+"bet_at": "-417"
+}
+],
+"updated": "2027-01-01T16:22Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammates: Immanuel Quickley, Jakob Poeltl (questionable)",
+"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
+],
+"start": "2027-01-02T00:30:00+00:00",
+"wait": [
+[
+4395724,
+"Immanuel Quickley"
+],
+[
+3134908,
+"Jakob Poeltl"
+],
+[
+4432241,
+"Jamal Shead"
+],
+[
+5149115,
+"Allen Graves"
+]
+],
+"status": "pending"
+},
+"401910239:blk:4432639": {
+"key": "401910239:blk:4432639",
+"game_id": 401910239,
+"player_id": 4432639,
+"name": "Jabari Smith Jr.",
+"market": "blk",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"date": "2027-01-01",
+"first": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 0.5,
+"dec": 2.66,
+"price": "+166",
+"ev": 0.11393772086915699,
+"mu": 0.7629023719713754,
+"p_under": 0.4187735792741192,
+"q_under": 0.35223517133414517,
+"bet_at": "+146",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-301"
+}
+],
+"updated": "2027-01-01T22:54Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 0.5,
+"dec": 2.66,
+"price": "+166",
+"ev": 0.11393772086915699,
+"mu": 0.7629023719713754,
+"p_under": 0.4187735792741192,
+"q_under": 0.35223517133414517,
+"bet_at": "+146",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-301"
+}
+],
+"updated": "2027-01-01T22:54Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
+],
+"start": "2027-01-02T01:30:00+00:00",
+"wait": [
+[
+4433192,
+"Tari Eason"
+],
+[
+2990992,
+"Marcus Smart"
+]
+],
+"status": "pending"
+},
+"401910239:blk:4873153": {
+"key": "401910239:blk:4873153",
+"game_id": 401910239,
+"player_id": 4873153,
+"name": "Morez Johnson Jr.",
+"market": "blk",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"date": "2027-01-01",
+"first": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 0.5,
+"dec": 1.8547008547008548,
+"price": "-117",
+"ev": 0.06097106625349902,
+"mu": 0.47410578245075025,
+"p_under": 0.5720443076113335,
+"q_under": 0.5040451438048623,
+"bet_at": "-125",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-617"
+}
+],
+"updated": "2027-01-01T22:50Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 0.5,
+"dec": 1.8547008547008548,
+"price": "-117",
+"ev": 0.06097106625349902,
+"mu": 0.47410578245075025,
+"p_under": 0.5720443076113335,
+"q_under": 0.5040451438048623,
+"bet_at": "-125",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-617"
+}
+],
+"updated": "2027-01-01T22:50Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"start": "2027-01-02T01:30:00+00:00",
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"status": "pending"
+},
+"401910239:blk:5211175": {
+"key": "401910239:blk:5211175",
+"game_id": 401910239,
+"player_id": 5211175,
+"name": "Zaccharie Risacher",
+"market": "blk",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"date": "2027-01-01",
+"first": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 0.5,
+"dec": 2.12,
+"price": "+112",
+"ev": 0.059164687960479245,
+"mu": 0.6173073787994193,
+"p_under": 0.49960598488701846,
+"q_under": 0.44080158617759524,
+"bet_at": "+106",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-434"
+}
+],
+"updated": "2027-01-01T22:50Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-01T14:34-06:00",
+"line": 0.5,
+"dec": 2.12,
+"price": "+112",
+"ev": 0.059164687960479245,
+"mu": 0.6173073787994193,
+"p_under": 0.49960598488701846,
+"q_under": 0.44080158617759524,
+"bet_at": "+106",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-434"
+}
+],
+"updated": "2027-01-01T22:50Z"
 },
 "ok": true,
 "flags": [
