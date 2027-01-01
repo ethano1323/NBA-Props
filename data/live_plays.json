@@ -1986,7 +1986,7 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T14:49-06:00",
+"ts": "2027-01-01T15:19-06:00",
 "line": 2.5,
 "dec": 1.6849315068493151,
 "price": "-146",
@@ -2063,7 +2063,7 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T14:49-06:00",
+"ts": "2027-01-01T15:19-06:00",
 "line": 18.5,
 "dec": 1.9433962264150944,
 "price": "-106",
@@ -2140,7 +2140,7 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T14:49-06:00",
+"ts": "2027-01-01T15:19-06:00",
 "line": 14.5,
 "dec": 1.8,
 "price": "-125",
@@ -2217,39 +2217,33 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T14:49-06:00",
+"ts": "2027-01-01T15:19-06:00",
 "line": 1.5,
-"dec": 1.8695652173913042,
-"price": "-115",
-"ev": 0.0587530679517263,
-"mu": 1.3168118347385014,
-"p_under": 0.5663097805323187,
-"q_under": 0.4989955805544396,
-"bet_at": "-122",
+"dec": 1.8264462809917354,
+"price": "-121",
+"ev": 0.036824088538398136,
+"mu": 1.3478878386695314,
+"p_under": 0.5676729172540551,
+"q_under": 0.5121511604358217,
+"bet_at": "-123",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+321"
+"bet_at": "+318"
 },
 {
 "line": 2.5,
-"bet_at": "-354"
+"bet_at": "-353"
 }
 ],
-"updated": "2027-01-01T20:15Z"
+"updated": "2027-01-02T00:00Z"
 },
 "ok": true,
 "flags": [
-"He's questionable: confirm he's active",
-"Waiting on teammate: Will Riley (questionable)",
 "Waiting on teammate: Anthony Davis (no DraftKings props posted, may be sitting)"
 ],
 "start": "2027-01-01T22:00:00+00:00",
 "wait": [
-[
-5144126,
-"Will Riley"
-],
 [
 6583,
 "Anthony Davis"
@@ -2292,7 +2286,7 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T14:49-06:00",
+"ts": "2027-01-01T15:19-06:00",
 "line": 1.5,
 "dec": 1.7194244604316546,
 "price": "-139",
@@ -2370,7 +2364,7 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T14:49-06:00",
+"ts": "2027-01-01T15:19-06:00",
 "line": 0.5,
 "dec": 2.66,
 "price": "+166",
@@ -2435,7 +2429,7 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T14:49-06:00",
+"ts": "2027-01-01T15:19-06:00",
 "line": 0.5,
 "dec": 1.8547008547008548,
 "price": "-117",
@@ -2504,7 +2498,7 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T14:49-06:00",
+"ts": "2027-01-01T15:19-06:00",
 "line": 0.5,
 "dec": 2.12,
 "price": "+112",
