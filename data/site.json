@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:19-06:00",
+"updated": "2026-12-31T19:44-06:00",
 "today": "2026-12-31",
 "box_latest": "2026-12-30",
 "warnings": [],
@@ -2230,9 +2230,7 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"He's questionable: confirm he's active"
-],
+"flags": [],
 "wait": [],
 "started": true
 },
@@ -2406,15 +2404,8 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
+"flags": [],
+"wait": [],
 "started": true
 },
 {
@@ -3345,6 +3336,38 @@
 "started": true
 },
 {
+"mu": 2.8685122001537606,
+"q_under": 0.4312167075336095,
+"p_under": 0.4464212449228907,
+"ev": -0.031265898517327195,
+"bet_at": "+131",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+326"
+},
+{
+"line": 3.5,
+"bet_at": "-164"
+}
+],
+"key": "401910234:tpm:4278585",
+"game_id": 401910234,
+"player_id": 4278585,
+"name": "Collin Gillespie",
+"market": "tpm",
+"line": 2.5,
+"dec": 2.17,
+"updated": "2027-01-01T04:06Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "PHX",
+"opp": "NY",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 2.8857303040983955,
 "q_under": 0.4294725540195947,
 "p_under": 0.4443333465480779,
@@ -3503,6 +3526,38 @@
 "flags": [],
 "wait": [],
 "started": true
+},
+{
+"mu": 15.654436509879535,
+"q_under": 0.5182600227235838,
+"p_under": 0.5356565846857427,
+"ev": -0.03236229863220674,
+"bet_at": "-108",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+114"
+},
+{
+"line": 17.5,
+"bet_at": "-133"
+}
+],
+"key": "401910234:pr:4278585",
+"game_id": 401910234,
+"player_id": 4278585,
+"name": "Collin Gillespie",
+"market": "pr",
+"line": 16.5,
+"dec": 1.8064516129032258,
+"updated": "2027-01-01T04:12Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "PHX",
+"opp": "NY",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
 },
 {
 "mu": 13.529947856251544,
@@ -3736,38 +3791,6 @@
 "started": true
 },
 {
-"mu": 15.654436509879535,
-"q_under": 0.47677518377898054,
-"p_under": 0.49275051462981945,
-"ev": -0.03345091361073871,
-"bet_at": "+109",
-"alts": [
-{
-"line": 14.5,
-"bet_at": "+135"
-},
-{
-"line": 16.5,
-"bet_at": "-113"
-}
-],
-"key": "401910234:pr:4278585",
-"game_id": 401910234,
-"player_id": 4278585,
-"name": "Collin Gillespie",
-"market": "pr",
-"line": 15.5,
-"dec": 1.9615384615384617,
-"updated": "2027-01-01T04:05Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "PHX",
-"opp": "NY",
-"game": "NY @ PHX",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 7.922569150791193,
 "q_under": 0.46979581974145224,
 "p_under": 0.48552552414711336,
@@ -3923,15 +3946,8 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
+"flags": [],
+"wait": [],
 "started": true
 },
 {
@@ -3994,48 +4010,9 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
-"started": true
-},
-{
-"mu": 2.8685122001537606,
-"q_under": 0.442145209795217,
-"p_under": 0.45511683311167395,
-"ev": -0.035152313803251234,
-"bet_at": "+126",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+315"
-},
-{
-"line": 3.5,
-"bet_at": "-169"
-}
-],
-"key": "401910234:tpm:4278585",
-"game_id": 401910234,
-"player_id": 4278585,
-"name": "Collin Gillespie",
-"market": "tpm",
-"line": 2.5,
-"dec": 2.12,
-"updated": "2027-01-01T04:06Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "PHX",
-"opp": "NY",
-"game": "NY @ PHX",
 "flags": [],
 "wait": [],
-"started": false
+"started": true
 },
 {
 "mu": 1.102638219859823,
@@ -4232,15 +4209,8 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
+"flags": [],
+"wait": [],
 "started": true
 },
 {
@@ -4790,15 +4760,8 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
+"flags": [],
+"wait": [],
 "started": true
 },
 {
@@ -5052,16 +5015,41 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
+"flags": [],
+"wait": [],
 "started": true
+},
+{
+"mu": 9.508389178153509,
+"q_under": 0.5334995576288908,
+"p_under": 0.5445317083284567,
+"ev": -0.04294427021059133,
+"bet_at": "-112",
+"alts": [
+{
+"line": 8.5,
+"bet_at": "+115"
+},
+{
+"line": 10.5,
+"bet_at": "-143"
+}
+],
+"key": "401910234:pr:4601023",
+"game_id": 401910234,
+"player_id": 4601023,
+"name": "Oso Ighodaro",
+"market": "pr",
+"line": 9.5,
+"dec": 1.7575757575757576,
+"updated": "2027-01-01T04:27Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "PHX",
+"opp": "NY",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
 },
 {
 "mu": 18.31164614713823,
@@ -5220,6 +5208,38 @@
 "started": true
 },
 {
+"mu": 1.4424847948957895,
+"q_under": 0.5522607163828537,
+"p_under": 0.5639252645024082,
+"ev": -0.0444599684820306,
+"bet_at": "-121",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+316"
+},
+{
+"line": 2.5,
+"bet_at": "-345"
+}
+],
+"key": "401910234:tpm:3913174",
+"game_id": 401910234,
+"player_id": 3913174,
+"name": "Luke Kennard",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.6944444444444444,
+"updated": "2027-01-01T04:26Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "PHX",
+"opp": "NY",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 26.18205595316647,
 "q_under": 0.4898785425101214,
 "p_under": 0.50037590978994,
@@ -5311,15 +5331,8 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
+"flags": [],
+"wait": [],
 "started": true
 },
 {
@@ -5904,6 +5917,38 @@
 "started": true
 },
 {
+"mu": 32.99651349871622,
+"q_under": 0.5162199424192044,
+"p_under": 0.5241709405497652,
+"ev": -0.049673823230913516,
+"bet_at": "-104",
+"alts": [
+{
+"line": 31.5,
+"bet_at": "+116"
+},
+{
+"line": 33.5,
+"bet_at": "-125"
+}
+],
+"key": "401910234:pr:3136193",
+"game_id": 401910234,
+"player_id": 3136193,
+"name": "Devin Booker",
+"market": "pr",
+"line": 32.5,
+"dec": 1.8130081300813008,
+"updated": "2027-01-01T04:27Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "PHX",
+"opp": "NY",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 15.944024248259568,
 "q_under": 0.5273190869354054,
 "p_under": 0.535238472539815,
@@ -6101,9 +6146,7 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"He's questionable: confirm he's active"
-],
+"flags": [],
 "wait": [],
 "started": true
 },
@@ -6172,38 +6215,6 @@
 "started": true
 },
 {
-"mu": 2.3280572022217867,
-"q_under": 0.5818550430816016,
-"p_under": 0.5896676656720683,
-"ev": -0.05077887964984118,
-"bet_at": "-134",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+190"
-},
-{
-"line": 3.5,
-"bet_at": "-299"
-}
-],
-"key": "401910234:tpm:3934672",
-"game_id": 401910234,
-"player_id": 3934672,
-"name": "Jalen Brunson",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.6097560975609757,
-"updated": "2027-01-01T02:50Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "NY",
-"opp": "PHX",
-"game": "NY @ PHX",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 0.2061386949476328,
 "q_under": 0.8411214953271028,
 "p_under": 0.8374707515518748,
@@ -6227,15 +6238,8 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
+"flags": [],
+"wait": [],
 "started": true
 },
 {
@@ -6532,6 +6536,38 @@
 "started": true
 },
 {
+"mu": 2.3280572022217867,
+"q_under": 0.5894160583941606,
+"p_under": 0.5956144661665552,
+"ev": -0.054024083147235724,
+"bet_at": "-137",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+186"
+},
+{
+"line": 3.5,
+"bet_at": "-306"
+}
+],
+"key": "401910234:tpm:3934672",
+"game_id": 401910234,
+"player_id": 3934672,
+"name": "Jalen Brunson",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.5882352941176472,
+"updated": "2027-01-01T02:50Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "NY",
+"opp": "PHX",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 15.884431781343313,
 "q_under": 0.5030539946249695,
 "p_under": 0.5077694196704462,
@@ -6669,15 +6705,8 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
+"flags": [],
+"wait": [],
 "started": true
 },
 {
@@ -6969,6 +6998,38 @@
 "started": true
 },
 {
+"mu": 2.9066547690799616,
+"q_under": 0.48378005758079556,
+"p_under": 0.4865543276981107,
+"ev": -0.05872200155599139,
+"bet_at": "+112",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+277"
+},
+{
+"line": 3.5,
+"bet_at": "-190"
+}
+],
+"key": "401910234:tpm:3136193",
+"game_id": 401910234,
+"player_id": 3136193,
+"name": "Devin Booker",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.9345794392523366,
+"updated": "2027-01-01T02:50Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "PHX",
+"opp": "NY",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 0.9409110196162745,
 "q_under": 0.41814495691839837,
 "p_under": 0.420055209556233,
@@ -6995,38 +7056,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 32.99651349871622,
-"q_under": 0.5141838223374939,
-"p_under": 0.5165583034899945,
-"ev": -0.060033251026403334,
-"bet_at": "-101",
-"alts": [
-{
-"line": 30.5,
-"bet_at": "+120"
-},
-{
-"line": 32.5,
-"bet_at": "-121"
-}
-],
-"key": "401910234:pr:3136193",
-"game_id": 401910234,
-"player_id": 3136193,
-"name": "Devin Booker",
-"market": "pr",
-"line": 31.5,
-"dec": 1.819672131147541,
-"updated": "2027-01-01T03:19Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "PHX",
-"opp": "NY",
-"game": "NY @ PHX",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 27.17861122328388,
@@ -7210,6 +7239,38 @@
 "started": true
 },
 {
+"mu": 25.998007013500366,
+"q_under": 0.49694600537503053,
+"p_under": 0.4958861598387805,
+"ev": -0.06527653056937832,
+"bet_at": "+108",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+131"
+},
+{
+"line": 24.5,
+"bet_at": "-112"
+}
+],
+"key": "401910234:pr:4066383",
+"game_id": 401910234,
+"player_id": 4066383,
+"name": "Miles Bridges",
+"market": "pr",
+"line": 23.5,
+"dec": 1.8849557522123894,
+"updated": "2027-01-01T04:06Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "PHX",
+"opp": "NY",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 3.5335399315710116,
 "q_under": 0.5745729303547964,
 "p_under": 0.5737893260149709,
@@ -7243,18 +7304,18 @@
 },
 {
 "mu": 36.85159559049887,
-"q_under": 0.5030539946249695,
-"p_under": 0.5012000853580225,
-"ev": -0.06673087554023394,
-"bet_at": "+106",
+"q_under": 0.4959548561951378,
+"p_under": 0.49496113621368176,
+"ev": -0.06702015917244053,
+"bet_at": "+108",
 "alts": [
 {
 "line": 33.5,
-"bet_at": "+128"
+"bet_at": "+132"
 },
 {
 "line": 35.5,
-"bet_at": "-115"
+"bet_at": "-112"
 }
 ],
 "key": "401910234:pr:3136195",
@@ -7263,7 +7324,7 @@
 "name": "Karl-Anthony Towns",
 "market": "pr",
 "line": 34.5,
-"dec": 1.8620689655172413,
+"dec": 1.8849557522123894,
 "updated": "2027-01-01T01:10Z",
 "start": "2027-01-01T02:00:00+00:00",
 "team": "NY",
@@ -7338,6 +7399,38 @@
 "started": true
 },
 {
+"mu": 32.29616853996224,
+"q_under": 0.5010179153094463,
+"p_under": 0.4973776375697406,
+"ev": -0.07012006889135458,
+"bet_at": "+107",
+"alts": [
+{
+"line": 28.5,
+"bet_at": "+130"
+},
+{
+"line": 30.5,
+"bet_at": "-113"
+}
+],
+"key": "401910234:pr:3934672",
+"game_id": 401910234,
+"player_id": 3934672,
+"name": "Jalen Brunson",
+"market": "pr",
+"line": 29.5,
+"dec": 1.8695652173913042,
+"updated": "2026-12-31T15:45Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "NY",
+"opp": "PHX",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 1.3762336877822192,
 "q_under": 0.6607917543206272,
 "p_under": 0.6539459346909446,
@@ -7397,48 +7490,9 @@
 "team": "SAC",
 "opp": "BKN",
 "game": "BKN @ SAC",
-"flags": [
-"Waiting on teammate: Domantas Sabonis (questionable)"
-],
-"wait": [
-[
-3155942,
-"Domantas Sabonis"
-]
-],
-"started": true
-},
-{
-"mu": 32.29616853996224,
-"q_under": 0.5091687041564792,
-"p_under": 0.5045416349237886,
-"ev": -0.07147379791336383,
-"bet_at": "+104",
-"alts": [
-{
-"line": 28.5,
-"bet_at": "+126"
-},
-{
-"line": 30.5,
-"bet_at": "-116"
-}
-],
-"key": "401910234:pr:3934672",
-"game_id": 401910234,
-"player_id": 3934672,
-"name": "Jalen Brunson",
-"market": "pr",
-"line": 29.5,
-"dec": 1.8403361344537816,
-"updated": "2026-12-31T15:45Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "NY",
-"opp": "PHX",
-"game": "NY @ PHX",
 "flags": [],
 "wait": [],
-"started": false
+"started": true
 },
 {
 "mu": 1.924667987682553,
@@ -7512,38 +7566,6 @@
 "started": true
 },
 {
-"mu": 25.998007013500366,
-"q_under": 0.5232248162210196,
-"p_under": 0.5189865508711136,
-"ev": -0.07236262167131668,
-"bet_at": "-102",
-"alts": [
-{
-"line": 22.5,
-"bet_at": "+120"
-},
-{
-"line": 24.5,
-"bet_at": "-123"
-}
-],
-"key": "401910234:pr:4066383",
-"game_id": 401910234,
-"player_id": 4066383,
-"name": "Miles Bridges",
-"market": "pr",
-"line": 23.5,
-"dec": 1.7874015748031495,
-"updated": "2027-01-01T04:06Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "PHX",
-"opp": "NY",
-"game": "NY @ PHX",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 13.321593122186306,
 "q_under": 0.49490917976704407,
 "p_under": 0.49001843669896916,
@@ -7574,38 +7596,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 2.9066547690799616,
-"q_under": 0.5191532258064516,
-"p_under": 0.5145239003205189,
-"ev": -0.07385697942306602,
-"bet_at": "+100",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+248"
-},
-{
-"line": 3.5,
-"bet_at": "-211"
-}
-],
-"key": "401910234:tpm:3136193",
-"game_id": 401910234,
-"player_id": 3136193,
-"name": "Devin Booker",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.8,
-"updated": "2027-01-01T02:50Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "PHX",
-"opp": "NY",
-"game": "NY @ PHX",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 1.5962043029156177,
@@ -7767,6 +7757,38 @@
 "started": true
 },
 {
+"mu": 2.2123539294691477,
+"q_under": 0.4569015166058744,
+"p_under": 0.44640997719644393,
+"ev": -0.08485954674729002,
+"bet_at": "+131",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+476"
+},
+{
+"line": 2.5,
+"bet_at": "-195"
+}
+],
+"key": "401910234:tpm:4066383",
+"game_id": 401910234,
+"player_id": 4066383,
+"name": "Miles Bridges",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.05,
+"updated": "2027-01-01T02:50Z",
+"start": "2027-01-01T02:00:00+00:00",
+"team": "PHX",
+"opp": "NY",
+"game": "NY @ PHX",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 1.8099420896518348,
 "q_under": 0.571648484037213,
 "p_under": 0.5574761132389345,
@@ -7857,38 +7879,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 2.2123539294691477,
-"q_under": 0.47677518377898054,
-"p_under": 0.462059495993693,
-"ev": -0.09365252708929439,
-"bet_at": "+123",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+447"
-},
-{
-"line": 2.5,
-"bet_at": "-207"
-}
-],
-"key": "401910234:tpm:4066383",
-"game_id": 401910234,
-"player_id": 4066383,
-"name": "Miles Bridges",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.9615384615384617,
-"updated": "2027-01-01T02:50Z",
-"start": "2027-01-01T02:00:00+00:00",
-"team": "PHX",
-"opp": "NY",
-"game": "NY @ PHX",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 2.0513359989655062,
