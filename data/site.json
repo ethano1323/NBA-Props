@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T16:26-06:00",
+"updated": "2027-01-01T16:56-06:00",
 "today": "2027-01-01",
 "box_latest": "2026-12-31",
 "warnings": [],
@@ -434,6 +434,7 @@
 "Franz Wagner",
 "Goga Bitadze",
 "Jaime Jaquez Jr.",
+"Jakob Poeltl",
 "Jamir Watkins",
 "Jaxson Hayes",
 "Jayson Tatum",
@@ -496,105 +497,19 @@
 ],
 "props": [
 {
-"mu": 0.47410578245075025,
-"q_under": 0.5040451438048623,
-"p_under": 0.5720443076113335,
-"ev": 0.06097106625349902,
-"bet_at": "-125",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-617"
-}
-],
-"key": "401910239:blk:4873153",
-"game_id": 401910239,
-"player_id": 4873153,
-"name": "Morez Johnson Jr.",
-"market": "blk",
-"line": 0.5,
-"dec": 1.8547008547008548,
-"updated": "2027-01-01T22:50Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "DAL",
-"opp": "HOU",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
-"started": false
-},
-{
-"mu": 0.6173073787994193,
-"q_under": 0.44080158617759524,
-"p_under": 0.49960598488701846,
-"ev": 0.059164687960479245,
-"bet_at": "+106",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-434"
-}
-],
-"key": "401910239:blk:5211175",
-"game_id": 401910239,
-"player_id": 5211175,
-"name": "Zaccharie Risacher",
-"market": "blk",
-"line": 0.5,
-"dec": 2.12,
-"updated": "2027-01-01T22:50Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "DAL",
-"opp": "HOU",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
-"started": false
-},
-{
 "mu": 12.731458982706954,
-"q_under": 0.4908312958435208,
-"p_under": 0.5459078110627816,
-"ev": 0.04218763930167402,
-"bet_at": "-113",
+"q_under": 0.49490917976704407,
+"p_under": 0.5494604105262746,
+"ev": 0.04005006278187695,
+"bet_at": "-114",
 "alts": [
 {
 "line": 17.5,
-"bet_at": "+111"
+"bet_at": "+110"
 },
 {
 "line": 19.5,
-"bet_at": "-142"
+"bet_at": "-144"
 }
 ],
 "key": "401910239:pr:4278594",
@@ -603,7 +518,7 @@
 "name": "Naji Marshall",
 "market": "pr",
 "line": 18.5,
-"dec": 1.9090909090909092,
+"dec": 1.8928571428571428,
 "updated": "2027-01-01T21:19Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "DAL",
@@ -629,19 +544,19 @@
 "started": false
 },
 {
-"mu": 1.223583161044829,
+"mu": 1.2732071639961537,
 "q_under": 0.5438496039698444,
-"p_under": 0.6043886515031978,
-"ev": 0.039200631001901076,
-"bet_at": "-142",
+"p_under": 0.5958445629522345,
+"ev": 0.02450971615528097,
+"bet_at": "-137",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+279"
+"bet_at": "+287"
 },
 {
 "line": 2.5,
-"bet_at": "-417"
+"bet_at": "-399"
 }
 ],
 "key": "401910237:blk:5093267",
@@ -657,53 +572,83 @@
 "opp": "LAC",
 "game": "LAC @ TOR",
 "flags": [
-"Waiting on teammates: Immanuel Quickley, Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
+"Waiting on teammate: Immanuel Quickley (questionable)"
 ],
 "wait": [
 [
 4395724,
 "Immanuel Quickley"
-],
-[
-3134908,
-"Jakob Poeltl"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
 ]
 ],
 "started": false
 },
 {
-"mu": 1.657080785588512,
-"q_under": 0.5548317046688382,
-"p_under": 0.6087335420135787,
-"ev": 0.025674324214659983,
-"bet_at": "-145",
+"mu": 0.47410578245075025,
+"q_under": 0.5391345102327763,
+"p_under": 0.5893818040341727,
+"ev": 0.02275077758871147,
+"bet_at": "-134",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+195"
-},
-{
-"line": 3.5,
-"bet_at": "-372"
+"bet_at": "-654"
 }
 ],
-"key": "401910239:tpm:4432582",
+"key": "401910239:blk:4873153",
+"game_id": 401910239,
+"player_id": 4873153,
+"name": "Morez Johnson Jr.",
+"market": "blk",
+"line": 0.5,
+"dec": 1.7352941176470589,
+"updated": "2027-01-01T22:50Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"started": false
+},
+{
+"mu": 10.156878658247491,
+"q_under": 0.47677518377898054,
+"p_under": 0.51914742483235,
+"ev": 0.018327641017301888,
+"bet_at": "-102",
+"alts": [
+{
+"line": 12.5,
+"bet_at": "+125"
+},
+{
+"line": 14.5,
+"bet_at": "-129"
+}
+],
+"key": "401910239:pr:4432582",
 "game_id": 401910239,
 "player_id": 4432582,
 "name": "Max Christie",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.6849315068493151,
-"updated": "2027-01-01T07:42Z",
+"market": "pr",
+"line": 13.5,
+"dec": 1.9615384615384617,
+"updated": "2027-01-02T01:20Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "DAL",
 "opp": "HOU",
@@ -767,170 +712,25 @@
 "started": true
 },
 {
-"mu": 1.3064175237533528,
-"q_under": 0.467741935483871,
-"p_under": 0.5077326176969147,
-"ev": 0.01546523539382938,
-"bet_at": "+103",
+"mu": 0.2606580809327511,
+"q_under": 0.6773584736090016,
+"p_under": 0.731277070322695,
+"ev": 0.013623429520646768,
+"bet_at": "-245",
 "alts": [
 {
-"line": 0.5,
-"bet_at": "+405"
-},
-{
-"line": 2.5,
-"bet_at": "-294"
-}
-],
-"key": "401910239:tpm:4593125",
-"game_id": 401910239,
-"player_id": 4593125,
-"name": "Santi Aldama",
-"market": "tpm",
 "line": 1.5,
-"dec": 2.0,
-"updated": "2027-01-01T07:42Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "DAL",
-"opp": "HOU",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
-"started": false
-},
-{
-"mu": 16.181732067146463,
-"q_under": 0.4989820846905537,
-"p_under": 0.5402230041734212,
-"ev": 0.01410283239572041,
-"bet_at": "-110",
-"alts": [
-{
-"line": 19.5,
-"bet_at": "+111"
-},
-{
-"line": 21.5,
-"bet_at": "-136"
+"bet_at": "-1304"
 }
 ],
-"key": "401910239:pr:4593125",
-"game_id": 401910239,
-"player_id": 4593125,
-"name": "Santi Aldama",
-"market": "pr",
-"line": 20.5,
-"dec": 1.8771929824561404,
-"updated": "2027-01-01T21:18Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "DAL",
-"opp": "HOU",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
-"started": false
-},
-{
-"mu": 0.8531984022636051,
-"q_under": 0.6027241770715097,
-"p_under": 0.6518602239108247,
-"ev": 0.014004792750171635,
-"bet_at": "-172",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+261"
-},
-{
-"line": 2.5,
-"bet_at": "-620"
-}
-],
-"key": "401910239:tpm:4278594",
-"game_id": 401910239,
-"player_id": 4278594,
-"name": "Naji Marshall",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.5555555555555556,
-"updated": "2027-01-01T07:42Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "DAL",
-"opp": "HOU",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
-"started": false
-},
-{
-"mu": 10.156878658247496,
-"q_under": 0.5273190869354054,
-"p_under": 0.5706713085853267,
-"ev": 0.013052167953796934,
-"bet_at": "-124",
-"alts": [
-{
-"line": 13.5,
-"bet_at": "+102"
-},
-{
-"line": 15.5,
-"bet_at": "-158"
-}
-],
-"key": "401910239:pr:4432582",
+"key": "401910239:blk:4432582",
 "game_id": 401910239,
 "player_id": 4432582,
 "name": "Max Christie",
-"market": "pr",
-"line": 14.5,
-"dec": 1.7751937984496124,
-"updated": "2027-01-01T20:57Z",
+"market": "blk",
+"line": 0.5,
+"dec": 1.3861003861003862,
+"updated": "2027-01-02T01:41Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "DAL",
 "opp": "HOU",
@@ -955,7 +755,7 @@
 "started": false
 },
 {
-"mu": 0.7629023719713754,
+"mu": 0.7629023719713753,
 "q_under": 0.421465800141561,
 "p_under": 0.45518140896792836,
 "ev": 0.010502727908800802,
@@ -994,53 +794,189 @@
 "started": false
 },
 {
-"mu": 13.279131206251135,
-"q_under": 0.49490917976704407,
-"p_under": 0.5313807086994182,
-"ev": 0.0058277700381843545,
-"bet_at": "-107",
+"mu": 0.8531984022636051,
+"q_under": 0.6095030038230475,
+"p_under": 0.6568458184384025,
+"ev": 0.009988731577328602,
+"bet_at": "-176",
 "alts": [
 {
-"line": 15.5,
-"bet_at": "+117"
+"line": 0.5,
+"bet_at": "+255"
 },
 {
-"line": 17.5,
-"bet_at": "-132"
+"line": 2.5,
+"bet_at": "-632"
 }
 ],
-"key": "401910237:pr:4684272",
-"game_id": 401910237,
-"player_id": 4684272,
-"name": "Ja'Kobe Walter",
-"market": "pr",
-"line": 16.5,
-"dec": 1.8928571428571428,
-"updated": "2027-01-01T11:59Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "TOR",
-"opp": "LAC",
-"game": "LAC @ TOR",
+"key": "401910239:tpm:4278594",
+"game_id": 401910239,
+"player_id": 4278594,
+"name": "Naji Marshall",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.5376344086021505,
+"updated": "2027-01-01T07:42Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
 "flags": [
-"Waiting on teammates: Immanuel Quickley, Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
 ],
 "wait": [
 [
-4395724,
-"Immanuel Quickley"
+3138160,
+"Caleb Martin"
 ],
 [
-3134908,
-"Jakob Poeltl"
+4278049,
+"Daniel Gafford"
 ],
 [
-4432241,
-"Jamal Shead"
+5041939,
+"Cooper Flagg"
+]
+],
+"started": false
+},
+{
+"mu": 16.18173206714647,
+"q_under": 0.515303623898139,
+"p_under": 0.5544442844386772,
+"ev": 0.00890681266710125,
+"bet_at": "-117",
+"alts": [
+{
+"line": 19.5,
+"bet_at": "+105"
+},
+{
+"line": 21.5,
+"bet_at": "-143"
+}
+],
+"key": "401910239:pr:4593125",
+"game_id": 401910239,
+"player_id": 4593125,
+"name": "Santi Aldama",
+"market": "pr",
+"line": 20.5,
+"dec": 1.819672131147541,
+"updated": "2027-01-01T21:18Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"wait": [
+[
+3138160,
+"Caleb Martin"
 ],
 [
-5149115,
-"Allen Graves"
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"started": false
+},
+{
+"mu": 1.3064175237533526,
+"q_under": 0.47881355932203395,
+"p_under": 0.5163474899069487,
+"ev": 0.008107004104042526,
+"bet_at": "-101",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+391"
+},
+{
+"line": 2.5,
+"bet_at": "-303"
+}
+],
+"key": "401910239:tpm:4593125",
+"game_id": 401910239,
+"player_id": 4593125,
+"name": "Santi Aldama",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.9523809523809523,
+"updated": "2027-01-01T07:42Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"started": false
+},
+{
+"mu": 1.6570807855885115,
+"q_under": 0.5930839171262483,
+"p_under": 0.6372616339644415,
+"ev": 0.0056209599554479794,
+"bet_at": "-162",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+173"
+},
+{
+"line": 3.5,
+"bet_at": "-414"
+}
+],
+"key": "401910239:tpm:4432582",
+"game_id": 401910239,
+"player_id": 4432582,
+"name": "Max Christie",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.5780346820809248,
+"updated": "2027-01-01T07:42Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
 ]
 ],
 "started": false
@@ -1117,10 +1053,10 @@
 "started": false
 },
 {
-"mu": 2.014119541373465,
+"mu": 2.0141195413734647,
 "q_under": 0.5211864406779663,
-"p_under": 0.559546361402384,
-"ev": 0.0036307752137998417,
+"p_under": 0.5595463614023839,
+"ev": 0.0036307752137996196,
 "bet_at": "-119",
 "alts": [
 {
@@ -1149,29 +1085,29 @@
 "started": false
 },
 {
-"mu": 1.250559496459157,
-"q_under": 0.505090820232956,
-"p_under": 0.541107588628634,
-"ev": 0.0035927071146459877,
-"bet_at": "-111",
+"mu": 16.540115902622528,
+"q_under": 0.48173997727641615,
+"p_under": 0.5162816837219661,
+"ev": 0.0033398759125002897,
+"bet_at": "-100",
 "alts": [
 {
-"line": 0.5,
-"bet_at": "+358"
+"line": 18.5,
+"bet_at": "+122"
 },
 {
-"line": 2.5,
-"bet_at": "-339"
+"line": 20.5,
+"bet_at": "-123"
 }
 ],
-"key": "401910239:tpm:5211175",
+"key": "401910239:pr:4873153",
 "game_id": 401910239,
-"player_id": 5211175,
-"name": "Zaccharie Risacher",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.8547008547008548,
-"updated": "2027-01-01T07:42Z",
+"player_id": 4873153,
+"name": "Morez Johnson Jr.",
+"market": "pr",
+"line": 19.5,
+"dec": 1.9433962264150944,
+"updated": "2027-01-02T01:42Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "DAL",
 "opp": "HOU",
@@ -1196,7 +1132,7 @@
 "started": false
 },
 {
-"mu": 6.733469027237525,
+"mu": 6.733469027237526,
 "q_under": 0.4747311393223903,
 "p_under": 0.5089375486244796,
 "ev": 0.0030516735026151487,
@@ -1260,29 +1196,29 @@
 "started": false
 },
 {
-"mu": 16.540115902622528,
-"q_under": 0.5182600227235838,
-"p_under": 0.5545372003269121,
-"ev": 0.0017446199453896583,
-"bet_at": "-117",
+"mu": 1.2505594964591569,
+"q_under": 0.5080942166821805,
+"p_under": 0.5434229258608804,
+"ev": 8.084675237651773e-05,
+"bet_at": "-112",
 "alts": [
 {
-"line": 19.5,
-"bet_at": "+105"
+"line": 0.5,
+"bet_at": "+355"
 },
 {
-"line": 21.5,
-"bet_at": "-143"
+"line": 2.5,
+"bet_at": "-342"
 }
 ],
-"key": "401910239:pr:4873153",
+"key": "401910239:tpm:5211175",
 "game_id": 401910239,
-"player_id": 4873153,
-"name": "Morez Johnson Jr.",
-"market": "pr",
-"line": 20.5,
-"dec": 1.8064516129032258,
-"updated": "2027-01-01T20:30Z",
+"player_id": 5211175,
+"name": "Zaccharie Risacher",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.8403361344537816,
+"updated": "2027-01-01T07:42Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "DAL",
 "opp": "HOU",
@@ -1309,8 +1245,8 @@
 {
 "mu": 16.3877156149561,
 "q_under": 0.5010179153094463,
-"p_under": 0.5342228950603649,
-"ev": -0.0012354570610569882,
+"p_under": 0.5342228950603647,
+"ev": -0.0012354570610574322,
 "bet_at": "-108",
 "alts": [
 {
@@ -1339,53 +1275,40 @@
 "started": false
 },
 {
-"mu": 2.13372588849035,
-"q_under": 0.5162199424192044,
-"p_under": 0.5486566644674294,
-"ev": -0.005281006697262058,
-"bet_at": "-114",
+"mu": 14.078610641833468,
+"q_under": 0.49490917976704407,
+"p_under": 0.5255444883285777,
+"ev": -0.0052193613780493475,
+"bet_at": "-104",
 "alts": [
 {
-"line": 1.5,
-"bet_at": "+229"
+"line": 15.5,
+"bet_at": "+119"
 },
 {
-"line": 3.5,
-"bet_at": "-265"
+"line": 17.5,
+"bet_at": "-129"
 }
 ],
-"key": "401910237:tpm:4684272",
+"key": "401910237:pr:4684272",
 "game_id": 401910237,
 "player_id": 4684272,
 "name": "Ja'Kobe Walter",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.8130081300813008,
-"updated": "2027-01-01T09:51Z",
+"market": "pr",
+"line": 16.5,
+"dec": 1.8928571428571428,
+"updated": "2027-01-01T11:59Z",
 "start": "2027-01-02T00:30:00+00:00",
 "team": "TOR",
 "opp": "LAC",
 "game": "LAC @ TOR",
 "flags": [
-"Waiting on teammates: Immanuel Quickley, Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
+"Waiting on teammate: Immanuel Quickley (questionable)"
 ],
 "wait": [
 [
 4395724,
 "Immanuel Quickley"
-],
-[
-3134908,
-"Jakob Poeltl"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
 ]
 ],
 "started": false
@@ -1423,7 +1346,7 @@
 "started": false
 },
 {
-"mu": 11.772591990043956,
+"mu": 11.772591990043962,
 "q_under": 0.5211864406779663,
 "p_under": 0.5520374874387928,
 "ev": -0.009837522530419363,
@@ -1462,7 +1385,7 @@
 "started": true
 },
 {
-"mu": 24.38310357102889,
+"mu": 24.3831035710289,
 "q_under": 0.5101214574898785,
 "p_under": 0.5397889187856391,
 "ev": -0.010386982226328279,
@@ -1533,10 +1456,42 @@
 "started": true
 },
 {
-"mu": 0.8699910181031,
+"mu": 1.6484323754603274,
+"q_under": 0.4312167075336095,
+"p_under": 0.4552795525467348,
+"ev": -0.012043370973585543,
+"bet_at": "+126",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+474"
+},
+{
+"line": 2.5,
+"bet_at": "-220"
+}
+],
+"key": "401910240:tpm:4593841",
+"game_id": 401910240,
+"player_id": 4593841,
+"name": "Baylor Scheierman",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.17,
+"updated": "2027-01-01T22:24Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
+"mu": 0.8699910181030999,
 "q_under": 0.652395082662145,
-"p_under": 0.6866457276645527,
-"ev": -0.01219386546502943,
+"p_under": 0.6866457276645526,
+"ev": -0.012193865465029652,
 "bet_at": "-200",
 "alts": [
 {
@@ -1565,39 +1520,50 @@
 "started": false
 },
 {
-"mu": 1.6484323754603278,
-"q_under": 0.4329742261011864,
-"p_under": 0.4566588057671147,
-"ev": -0.013616979543032204,
-"bet_at": "+126",
+"mu": 0.6173073787994194,
+"q_under": 0.5040451438048623,
+"p_under": 0.5317195664427979,
+"ev": -0.01381926565737468,
+"bet_at": "-107",
 "alts": [
 {
-"line": 0.5,
-"bet_at": "+472"
-},
-{
-"line": 2.5,
-"bet_at": "-221"
+"line": 1.5,
+"bet_at": "-485"
 }
 ],
-"key": "401910240:tpm:4593841",
-"game_id": 401910240,
-"player_id": 4593841,
-"name": "Baylor Scheierman",
-"market": "tpm",
-"line": 1.5,
-"dec": 2.16,
-"updated": "2027-01-01T22:24Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
+"key": "401910239:blk:5211175",
+"game_id": 401910239,
+"player_id": 5211175,
+"name": "Zaccharie Risacher",
+"market": "blk",
+"line": 0.5,
+"dec": 1.8547008547008548,
+"updated": "2027-01-01T22:50Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
 "started": false
 },
 {
-"mu": 8.497978085066539,
+"mu": 8.497978085066535,
 "q_under": 0.5273190869354054,
 "p_under": 0.5548831221283794,
 "ev": -0.014974922733341889,
@@ -1636,10 +1602,10 @@
 "started": true
 },
 {
-"mu": 1.772046547262799,
+"mu": 1.7720465472627989,
 "q_under": 0.41271405691758045,
-"p_under": 0.4332506234093356,
-"ev": -0.016521084860808166,
+"p_under": 0.43325062340933573,
+"ev": -0.016521084860807833,
 "bet_at": "+138",
 "alts": [
 {
@@ -1707,48 +1673,40 @@
 "started": true
 },
 {
-"mu": 15.450320994218474,
-"q_under": 0.5203045685279188,
-"p_under": 0.5447284911693395,
-"ev": -0.019488715895188857,
-"bet_at": "-112",
+"mu": 2.2486710916269903,
+"q_under": 0.5162199424192044,
+"p_under": 0.5422046307684643,
+"ev": -0.01697859624904452,
+"bet_at": "-111",
 "alts": [
 {
-"line": 16.5,
-"bet_at": "+110"
+"line": 1.5,
+"bet_at": "+232"
 },
 {
-"line": 18.5,
-"bet_at": "-138"
+"line": 3.5,
+"bet_at": "-254"
 }
 ],
-"key": "401910239:pr:5211175",
-"game_id": 401910239,
-"player_id": 5211175,
-"name": "Zaccharie Risacher",
-"market": "pr",
-"line": 17.5,
-"dec": 1.8,
-"updated": "2027-01-01T17:35Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "DAL",
-"opp": "HOU",
-"game": "DAL @ HOU",
+"key": "401910237:tpm:4684272",
+"game_id": 401910237,
+"player_id": 4684272,
+"name": "Ja'Kobe Walter",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.8130081300813008,
+"updated": "2027-01-01T09:51Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "TOR",
+"opp": "LAC",
+"game": "LAC @ TOR",
 "flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+"Waiting on teammate: Immanuel Quickley (questionable)"
 ],
 "wait": [
 [
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
+4395724,
+"Immanuel Quickley"
 ]
 ],
 "started": false
@@ -1786,6 +1744,53 @@
 "started": false
 },
 {
+"mu": 15.450320994218474,
+"q_under": 0.48173997727641615,
+"p_under": 0.5044792707777965,
+"ev": -0.019596888865791695,
+"bet_at": "+104",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+128"
+},
+{
+"line": 17.5,
+"bet_at": "-118"
+}
+],
+"key": "401910239:pr:5211175",
+"game_id": 401910239,
+"player_id": 5211175,
+"name": "Zaccharie Risacher",
+"market": "pr",
+"line": 16.5,
+"dec": 1.9433962264150944,
+"updated": "2027-01-02T01:43Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"started": false
+},
+{
 "mu": 19.29920707952483,
 "q_under": 0.48378005758079556,
 "p_under": 0.5063548855721443,
@@ -1818,51 +1823,19 @@
 "started": false
 },
 {
-"mu": 20.244719590832982,
-"q_under": 0.48581617766250607,
-"p_under": 0.5083013464161329,
-"ev": -0.02104925875411434,
-"bet_at": "+103",
-"alts": [
-{
-"line": 20.5,
-"bet_at": "+125"
-},
-{
-"line": 22.5,
-"bet_at": "-118"
-}
-],
-"key": "401910237:pr:3913176",
-"game_id": 401910237,
-"player_id": 3913176,
-"name": "Brandon Ingram",
-"market": "pr",
-"line": 21.5,
-"dec": 1.925925925925926,
-"updated": "2027-01-02T00:08Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "LAC",
-"opp": "TOR",
-"game": "LAC @ TOR",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 10.886306175321689,
-"q_under": 0.5223540887660544,
-"p_under": 0.545768106240135,
-"ev": -0.02108260309309118,
-"bet_at": "-113",
+"mu": 10.886306175321693,
+"q_under": 0.5203045685279188,
+"p_under": 0.5439778225525183,
+"ev": -0.020839919405467144,
+"bet_at": "-112",
 "alts": [
 {
 "line": 11.5,
-"bet_at": "+112"
+"bet_at": "+113"
 },
 {
 "line": 13.5,
-"bet_at": "-142"
+"bet_at": "-141"
 }
 ],
 "key": "401910239:pr:4711272",
@@ -1871,8 +1844,8 @@
 "name": "Reed Sheppard",
 "market": "pr",
 "line": 12.5,
-"dec": 1.7936507936507935,
-"updated": "2027-01-02T01:14Z",
+"dec": 1.8,
+"updated": "2027-01-02T01:37Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "HOU",
 "opp": "DAL",
@@ -1893,10 +1866,10 @@
 "started": false
 },
 {
-"mu": 2.444541514855295,
+"mu": 2.4445415148552945,
 "q_under": 0.4898785425101214,
-"p_under": 0.5114815728764257,
-"ev": -0.0235351790540963,
+"p_under": 0.5114815728764256,
+"ev": -0.023535179054096522,
 "bet_at": "+101",
 "alts": [
 {
@@ -1925,10 +1898,46 @@
 "started": false
 },
 {
+"mu": 0.6832989758948366,
+"q_under": 0.4828753324200177,
+"p_under": 0.5046955767910257,
+"ev": -0.023626314058482922,
+"bet_at": "+104",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-426"
+}
+],
+"key": "401910239:blk:4433192",
+"game_id": 401910239,
+"player_id": 4433192,
+"name": "Tari Eason",
+"market": "blk",
+"line": 0.5,
+"dec": 1.9345794392523366,
+"updated": "2027-01-02T01:42Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"He's questionable: confirm he's active",
+"Waiting on teammate: Marcus Smart (questionable)"
+],
+"wait": [
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
+},
+{
 "mu": 13.575129222491489,
 "q_under": 0.5281576830249397,
-"p_under": 0.5515679283235548,
-"ev": -0.024149049889095275,
+"p_under": 0.5515679283235546,
+"ev": -0.02414904988909572,
 "bet_at": "-115",
 "alts": [
 {
@@ -1957,33 +1966,108 @@
 "started": true
 },
 {
-"mu": 17.338915907016826,
+"mu": 20.24471959083299,
 "q_under": 0.49393105680530835,
-"p_under": 0.5154417533836607,
-"ev": -0.024342395380927973,
+"p_under": 0.5154332961159819,
+"ev": -0.024358403780462945,
 "bet_at": "-100",
 "alts": [
 {
-"line": 17.5,
-"bet_at": "+122"
+"line": 20.5,
+"bet_at": "+121"
 },
 {
-"line": 19.5,
-"bet_at": "-122"
+"line": 22.5,
+"bet_at": "-121"
 }
 ],
-"key": "401910236:pr:4684742",
-"game_id": 401910236,
-"player_id": 4684742,
-"name": "Ausar Thompson",
+"key": "401910237:pr:3913176",
+"game_id": 401910237,
+"player_id": 3913176,
+"name": "Brandon Ingram",
 "market": "pr",
-"line": 18.5,
+"line": 21.5,
 "dec": 1.8928571428571428,
-"updated": "2027-01-01T11:30Z",
+"updated": "2027-01-02T00:08Z",
 "start": "2027-01-02T00:30:00+00:00",
-"team": "DET",
-"opp": "ORL",
-"game": "ORL @ DET",
+"team": "LAC",
+"opp": "TOR",
+"game": "LAC @ TOR",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
+"mu": 0.40129836816518466,
+"q_under": 0.6313552198659911,
+"p_under": 0.6577425513746913,
+"ev": -0.0245074238066173,
+"bet_at": "-177",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-875"
+}
+],
+"key": "401910239:blk:4593125",
+"game_id": 401910239,
+"player_id": 4593125,
+"name": "Santi Aldama",
+"market": "blk",
+"line": 0.5,
+"dec": 1.4830917874396135,
+"updated": "2027-01-02T01:41Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"started": false
+},
+{
+"mu": 13.955113813385214,
+"q_under": 0.5223540887660544,
+"p_under": 0.5438194051837556,
+"ev": -0.024577892289454284,
+"bet_at": "-112",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+111"
+},
+{
+"line": 16.5,
+"bet_at": "-138"
+}
+],
+"key": "401910240:pr:4593841",
+"game_id": 401910240,
+"player_id": 4593841,
+"name": "Baylor Scheierman",
+"market": "pr",
+"line": 15.5,
+"dec": 1.7936507936507935,
+"updated": "2027-01-01T22:57Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
 "flags": [],
 "wait": [],
 "started": false
@@ -2024,11 +2108,11 @@
 "started": true
 },
 {
-"mu": 0.7250128811191658,
-"q_under": 0.467741935483871,
-"p_under": 0.4872871671516572,
-"ev": -0.025425665696685584,
-"bet_at": "+111",
+"mu": 0.7250128811191657,
+"q_under": 0.46693386773547096,
+"p_under": 0.48687663046912166,
+"ev": -0.026246739061756674,
+"bet_at": "+112",
 "alts": [
 {
 "line": 1.5,
@@ -2063,113 +2147,72 @@
 "started": false
 },
 {
-"mu": 20.969361471017027,
-"q_under": 0.5101214574898785,
-"p_under": 0.5311468444115931,
-"ev": -0.026230785245412558,
-"bet_at": "-106",
+"mu": 0.8066624023537825,
+"q_under": 0.43474525302861067,
+"p_under": 0.4526348808613585,
+"ev": -0.02683500614807921,
+"bet_at": "+128",
 "alts": [
 {
-"line": 21.5,
-"bet_at": "+114"
-},
-{
-"line": 23.5,
-"bet_at": "-129"
+"line": 1.5,
+"bet_at": "-334"
 }
 ],
-"key": "401910237:pr:5093267",
-"game_id": 401910237,
-"player_id": 5093267,
-"name": "Collin Murray-Boyles",
-"market": "pr",
-"line": 22.5,
-"dec": 1.8333333333333335,
-"updated": "2027-01-01T17:28Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "TOR",
-"opp": "LAC",
-"game": "LAC @ TOR",
+"key": "401910239:blk:4871144",
+"game_id": 401910239,
+"player_id": 4871144,
+"name": "Alperen Sengun",
+"market": "blk",
+"line": 0.5,
+"dec": 2.15,
+"updated": "2027-01-01T22:54Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
 "flags": [
-"Waiting on teammates: Immanuel Quickley, Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
 ],
 "wait": [
 [
-4395724,
-"Immanuel Quickley"
+4433192,
+"Tari Eason"
 ],
 [
-3134908,
-"Jakob Poeltl"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
+2990992,
+"Marcus Smart"
 ]
 ],
 "started": false
 },
 {
-"mu": 13.955113813385207,
-"q_under": 0.5232248162210196,
-"p_under": 0.5445803775420355,
-"ev": -0.026616175574472045,
-"bet_at": "-112",
+"mu": 17.33891590701682,
+"q_under": 0.5020223264843877,
+"p_under": 0.5225438962896338,
+"ev": -0.02698722759861294,
+"bet_at": "-103",
 "alts": [
 {
-"line": 14.5,
-"bet_at": "+110"
+"line": 17.5,
+"bet_at": "+119"
 },
 {
-"line": 16.5,
-"bet_at": "-139"
+"line": 19.5,
+"bet_at": "-126"
 }
 ],
-"key": "401910240:pr:4593841",
-"game_id": 401910240,
-"player_id": 4593841,
-"name": "Baylor Scheierman",
+"key": "401910236:pr:4684742",
+"game_id": 401910236,
+"player_id": 4684742,
+"name": "Ausar Thompson",
 "market": "pr",
-"line": 15.5,
-"dec": 1.7874015748031495,
-"updated": "2027-01-01T22:57Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 1.022658982748997,
-"q_under": 0.3367670364500793,
-"p_under": 0.3487311284909276,
-"ev": -0.027040151510312027,
-"bet_at": "+195",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-212"
-}
-],
-"key": "401910237:tpm:3064290",
-"game_id": 401910237,
-"player_id": 3064290,
-"name": "Aaron Gordon",
-"market": "tpm",
-"line": 0.5,
-"dec": 2.79,
-"updated": "2027-01-01T22:32Z",
+"line": 18.5,
+"dec": 1.8620689655172413,
+"updated": "2027-01-01T11:30Z",
 "start": "2027-01-02T00:30:00+00:00",
-"team": "LAC",
-"opp": "TOR",
-"game": "LAC @ TOR",
+"team": "DET",
+"opp": "ORL",
+"game": "ORL @ DET",
 "flags": [],
 "wait": [],
 "started": false
@@ -2216,8 +2259,8 @@
 {
 "mu": 17.200630098714388,
 "q_under": 0.47677518377898054,
-"p_under": 0.4949744615517696,
-"ev": -0.029088556186913417,
+"p_under": 0.4949744615517697,
+"ev": -0.029088556186913195,
 "bet_at": "+108",
 "alts": [
 {
@@ -2278,46 +2321,6 @@
 "started": false
 },
 {
-"mu": 17.115525004159675,
-"q_under": 0.4887892376681614,
-"p_under": 0.5060961597058747,
-"ev": -0.029595436894240157,
-"bet_at": "+104",
-"alts": [
-{
-"line": 16.5,
-"bet_at": "+127"
-},
-{
-"line": 18.5,
-"bet_at": "-118"
-}
-],
-"key": "401910238:pr:5124612",
-"game_id": 401910238,
-"player_id": 5124612,
-"name": "VJ Edgecombe",
-"market": "pr",
-"line": 17.5,
-"dec": 1.9174311926605505,
-"updated": "2027-01-01T22:41Z",
-"start": "2027-01-02T01:00:00+00:00",
-"team": "PHI",
-"opp": "MIL",
-"game": "PHI @ MIL",
-"flags": [
-"He's questionable: confirm he's active",
-"Waiting on teammate: Kentavious Caldwell-Pope (questionable)"
-],
-"wait": [
-[
-2581018,
-"Kentavious Caldwell-Pope"
-]
-],
-"started": false
-},
-{
 "mu": 2.943639159282671,
 "q_under": 0.4143260606436796,
 "p_under": 0.4293724939165716,
@@ -2350,53 +2353,10 @@
 "started": false
 },
 {
-"mu": 1.9897528063594656,
-"q_under": 0.3890628600864885,
-"p_under": 0.40262865951076254,
-"ev": -0.029664930579062165,
-"bet_at": "+156",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+573"
-},
-{
-"line": 2.5,
-"bet_at": "-169"
-}
-],
-"key": "401910239:tpm:4432639",
-"game_id": 401910239,
-"player_id": 4432639,
-"name": "Jabari Smith Jr.",
-"market": "tpm",
-"line": 1.5,
-"dec": 2.41,
-"updated": "2027-01-01T07:43Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "HOU",
-"opp": "DAL",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
-"started": false
-},
-{
-"mu": 1.7799949721980637,
+"mu": 1.7799949721980635,
 "q_under": 0.4336052649619523,
-"p_under": 0.44916676853931203,
-"ev": -0.02979977995508598,
+"p_under": 0.4491667685393119,
+"ev": -0.029799779955086203,
 "bet_at": "+129",
 "alts": [
 {
@@ -2464,6 +2424,46 @@
 "started": false
 },
 {
+"mu": 17.115525004159675,
+"q_under": 0.48581617766250607,
+"p_under": 0.5034813813311851,
+"ev": -0.030332154473272976,
+"bet_at": "+105",
+"alts": [
+{
+"line": 16.5,
+"bet_at": "+128"
+},
+{
+"line": 18.5,
+"bet_at": "-117"
+}
+],
+"key": "401910238:pr:5124612",
+"game_id": 401910238,
+"player_id": 5124612,
+"name": "VJ Edgecombe",
+"market": "pr",
+"line": 17.5,
+"dec": 1.925925925925926,
+"updated": "2027-01-01T22:41Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "PHI",
+"opp": "MIL",
+"game": "PHI @ MIL",
+"flags": [
+"He's questionable: confirm he's active",
+"Waiting on teammate: Kentavious Caldwell-Pope (questionable)"
+],
+"wait": [
+[
+2581018,
+"Kentavious Caldwell-Pope"
+]
+],
+"started": false
+},
+{
 "mu": 21.48340953832659,
 "q_under": 0.5040451438048623,
 "p_under": 0.5226916562717796,
@@ -2496,10 +2496,10 @@
 "started": false
 },
 {
-"mu": 15.766986739581677,
+"mu": 15.76698673958167,
 "q_under": 0.5,
-"p_under": 0.5184096840689497,
-"ev": -0.030799286305876694,
+"p_under": 0.5184096840689499,
+"ev": -0.03079928630587625,
 "bet_at": "-101",
 "alts": [
 {
@@ -2528,49 +2528,42 @@
 "started": false
 },
 {
-"mu": 22.939563682855887,
-"q_under": 0.4919057833178194,
-"p_under": 0.5091651260178536,
-"ev": -0.032127553245341334,
-"bet_at": "+102",
+"mu": 21.688472221266416,
+"q_under": 0.5132555673382821,
+"p_under": 0.529527793780002,
+"ev": -0.032845930368756715,
+"bet_at": "-106",
 "alts": [
 {
-"line": 22.5,
-"bet_at": "+124"
+"line": 21.5,
+"bet_at": "+114"
 },
 {
-"line": 24.5,
-"bet_at": "-118"
+"line": 23.5,
+"bet_at": "-128"
 }
 ],
-"key": "401910238:pr:5082206",
-"game_id": 401910238,
-"player_id": 5082206,
-"name": "Brayden Burries",
+"key": "401910236:pr:4066320",
+"game_id": 401910236,
+"player_id": 4066320,
+"name": "Desmond Bane",
 "market": "pr",
-"line": 23.5,
-"dec": 1.900900900900901,
-"updated": "2027-01-01T22:36Z",
-"start": "2027-01-02T01:00:00+00:00",
-"team": "MIL",
-"opp": "PHI",
-"game": "PHI @ MIL",
-"flags": [
-"Waiting on teammate: Ryan Rollins (questionable)"
-],
-"wait": [
-[
-4591725,
-"Ryan Rollins"
-]
-],
+"line": 22.5,
+"dec": 1.8264462809917354,
+"updated": "2027-01-01T23:21Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "ORL",
+"opp": "DET",
+"game": "ORL @ DET",
+"flags": [],
+"wait": [],
 "started": false
 },
 {
-"mu": 15.46121064237133,
+"mu": 15.461210642371338,
 "q_under": 0.47881355932203395,
-"p_under": 0.4953387670314766,
-"ev": -0.032910026271879,
+"p_under": 0.4953387670314765,
+"ev": -0.03291002627187922,
 "bet_at": "+108",
 "alts": [
 {
@@ -2599,89 +2592,107 @@
 "started": false
 },
 {
-"mu": 1.595100942004215,
-"q_under": 0.48674443266171785,
-"p_under": 0.5020272720375429,
-"ev": -0.03313266126102832,
-"bet_at": "+105",
+"mu": 14.573077120829938,
+"q_under": 0.48173997727641615,
+"p_under": 0.4972914067572439,
+"ev": -0.03356575667931838,
+"bet_at": "+107",
 "alts": [
 {
-"line": 0.5,
-"bet_at": "+396"
+"line": 13.5,
+"bet_at": "+133"
 },
 {
-"line": 2.5,
-"bet_at": "-265"
+"line": 15.5,
+"bet_at": "-115"
 }
 ],
-"key": "401910239:tpm:3202",
+"key": "401910239:pr:4433192",
 "game_id": 401910239,
-"player_id": 3202,
-"name": "Kevin Durant",
+"player_id": 4433192,
+"name": "Tari Eason",
+"market": "pr",
+"line": 14.5,
+"dec": 1.9433962264150944,
+"updated": "2027-01-01T19:09Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"He's questionable: confirm he's active",
+"Waiting on teammate: Marcus Smart (questionable)"
+],
+"wait": [
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
+},
+{
+"mu": 16.914441415140548,
+"q_under": 0.5112107623318386,
+"p_under": 0.5270832743878862,
+"ev": -0.03368066362220867,
+"bet_at": "-105",
+"alts": [
+{
+"line": 16.5,
+"bet_at": "+117"
+},
+{
+"line": 18.5,
+"bet_at": "-128"
+}
+],
+"key": "401910236:pr:5107199",
+"game_id": 401910236,
+"player_id": 5107199,
+"name": "Daniss Jenkins",
+"market": "pr",
+"line": 17.5,
+"dec": 1.8333333333333335,
+"updated": "2027-01-01T22:35Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "DET",
+"opp": "ORL",
+"game": "ORL @ DET",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
+"mu": 1.022658982748997,
+"q_under": 0.3450360672142767,
+"p_under": 0.35524791793803223,
+"ev": -0.033725663208552414,
+"bet_at": "+190",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-217"
+}
+],
+"key": "401910237:tpm:3064290",
+"game_id": 401910237,
+"player_id": 3064290,
+"name": "Aaron Gordon",
 "market": "tpm",
-"line": 1.5,
-"dec": 1.925925925925926,
-"updated": "2027-01-01T07:43Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "HOU",
-"opp": "DAL",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
-"started": false
-},
-{
-"mu": 0.8066624023537825,
-"q_under": 0.44080158617759524,
-"p_under": 0.45572281095635514,
-"ev": -0.03386764077252702,
-"bet_at": "+126",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-338"
-}
-],
-"key": "401910239:blk:4871144",
-"game_id": 401910239,
-"player_id": 4871144,
-"name": "Alperen Sengun",
-"market": "blk",
 "line": 0.5,
-"dec": 2.12,
-"updated": "2027-01-01T22:54Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "HOU",
-"opp": "DAL",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
+"dec": 2.7199999999999998,
+"updated": "2027-01-01T22:32Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "LAC",
+"opp": "TOR",
+"game": "LAC @ TOR",
+"flags": [],
+"wait": [],
 "started": false
 },
 {
-"mu": 19.39529349579567,
+"mu": 19.395293495795677,
 "q_under": 0.4908312958435208,
 "p_under": 0.5058703782545384,
 "ev": -0.034247459695881166,
@@ -2720,85 +2731,10 @@
 "started": true
 },
 {
-"mu": 1.4746243587036685,
-"q_under": 0.5182600227235838,
-"p_under": 0.5345584918920863,
-"ev": -0.03434595013042485,
-"bet_at": "-108",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+353"
-},
-{
-"line": 2.5,
-"bet_at": "-308"
-}
-],
-"key": "401910236:tpm:4066372",
-"game_id": 401910236,
-"player_id": 4066372,
-"name": "Kevin Huerter",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.8064516129032258,
-"updated": "2027-01-01T10:09Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "DET",
-"opp": "ORL",
-"game": "ORL @ DET",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 2.14719004625012,
-"q_under": 0.5745729303547964,
-"p_under": 0.5926784555193274,
-"ev": -0.034567798871032784,
-"bet_at": "-136",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+192"
-},
-{
-"line": 3.5,
-"bet_at": "-312"
-}
-],
-"key": "401910239:tpm:4711272",
-"game_id": 401910239,
-"player_id": 4711272,
-"name": "Reed Sheppard",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.6289308176100628,
-"updated": "2027-01-02T01:14Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "HOU",
-"opp": "DAL",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
-"started": false
-},
-{
-"mu": 19.252479379636707,
+"mu": 19.252479379636718,
 "q_under": 0.4989820846905537,
-"p_under": 0.5139208352759228,
-"ev": -0.03527141448203963,
+"p_under": 0.5139208352759226,
+"ev": -0.035271414482040075,
 "bet_at": "+100",
 "alts": [
 {
@@ -2838,29 +2774,150 @@
 "started": false
 },
 {
-"mu": 14.892117015413023,
-"q_under": 0.4747311393223903,
-"p_under": 0.48896665146506235,
-"ev": -0.03630844419992563,
-"bet_at": "+111",
+"mu": 2.423059262270339,
+"q_under": 0.5223540887660544,
+"p_under": 0.5377328386845672,
+"ev": -0.03549506712133188,
+"bet_at": "-109",
 "alts": [
 {
-"line": 13.5,
-"bet_at": "+137"
+"line": 1.5,
+"bet_at": "+233"
 },
 {
-"line": 15.5,
-"bet_at": "-112"
+"line": 3.5,
+"bet_at": "-243"
 }
 ],
-"key": "401910236:pr:4278562",
-"game_id": 401910236,
-"player_id": 4278562,
-"name": "Paul Reed",
+"key": "401910238:tpm:4431678",
+"game_id": 401910238,
+"player_id": 4431678,
+"name": "Tyrese Maxey",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.7936507936507935,
+"updated": "2027-01-01T10:44Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "PHI",
+"opp": "MIL",
+"game": "PHI @ MIL",
+"flags": [
+"Waiting on teammates: Kentavious Caldwell-Pope, VJ Edgecombe (questionable)"
+],
+"wait": [
+[
+2581018,
+"Kentavious Caldwell-Pope"
+],
+[
+5124612,
+"VJ Edgecombe"
+]
+],
+"started": false
+},
+{
+"mu": 1.0546388784132494,
+"q_under": 0.6520906479412704,
+"p_under": 0.669432869535596,
+"ev": -0.03566278265136624,
+"bet_at": "-186",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+222"
+},
+{
+"line": 2.5,
+"bet_at": "-589"
+}
+],
+"key": "401910238:tpm:5164559",
+"game_id": 401910238,
+"player_id": 5164559,
+"name": "Nate Ament",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.4405286343612334,
+"updated": "2027-01-02T01:48Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "MIL",
+"opp": "PHI",
+"game": "PHI @ MIL",
+"flags": [
+"Waiting on teammate: Ryan Rollins (questionable)"
+],
+"wait": [
+[
+4591725,
+"Ryan Rollins"
+]
+],
+"started": false
+},
+{
+"mu": 22.939563682855887,
+"q_under": 0.5060689431946916,
+"p_under": 0.5216030454881705,
+"ev": -0.03636047528456643,
+"bet_at": "-103",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+118"
+},
+{
+"line": 24.5,
+"bet_at": "-124"
+}
+],
+"key": "401910238:pr:5082206",
+"game_id": 401910238,
+"player_id": 5082206,
+"name": "Brayden Burries",
 "market": "pr",
-"line": 14.5,
-"dec": 1.970873786407767,
-"updated": "2027-01-01T16:33Z",
+"line": 23.5,
+"dec": 1.847457627118644,
+"updated": "2027-01-01T22:36Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "MIL",
+"opp": "PHI",
+"game": "PHI @ MIL",
+"flags": [
+"Waiting on teammate: Ryan Rollins (questionable)"
+],
+"wait": [
+[
+4591725,
+"Ryan Rollins"
+]
+],
+"started": false
+},
+{
+"mu": 1.4746243587036683,
+"q_under": 0.5191532258064516,
+"p_under": 0.5352494901710034,
+"ev": -0.03655091769219376,
+"bet_at": "-108",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+352"
+},
+{
+"line": 2.5,
+"bet_at": "-308"
+}
+],
+"key": "401910236:tpm:4066372",
+"game_id": 401910236,
+"player_id": 4066372,
+"name": "Kevin Huerter",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.8,
+"updated": "2027-01-01T10:09Z",
 "start": "2027-01-02T00:30:00+00:00",
 "team": "DET",
 "opp": "ORL",
@@ -2913,7 +2970,7 @@
 "started": false
 },
 {
-"mu": 1.8087691473489458,
+"mu": 1.8087691473489453,
 "q_under": 0.4396419301869803,
 "p_under": 0.45220371089042066,
 "ev": -0.03680609580340399,
@@ -2945,7 +3002,7 @@
 "started": false
 },
 {
-"mu": 1.1861387658069502,
+"mu": 1.18613876580695,
 "q_under": 0.6095030038230475,
 "p_under": 0.6262254044101558,
 "ev": -0.03709427063814752,
@@ -2977,7 +3034,114 @@
 "started": false
 },
 {
-"mu": 1.9797586869567187,
+"mu": 2.147190046250119,
+"q_under": 0.5834970530451866,
+"p_under": 0.5995215502418774,
+"ev": -0.0371320556721364,
+"bet_at": "-139",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+186"
+},
+{
+"line": 3.5,
+"bet_at": "-320"
+}
+],
+"key": "401910239:tpm:4711272",
+"game_id": 401910239,
+"player_id": 4711272,
+"name": "Reed Sheppard",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.606060606060606,
+"updated": "2027-01-02T01:14Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
+],
+"wait": [
+[
+4433192,
+"Tari Eason"
+],
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
+},
+{
+"mu": 2.6732000616720515,
+"q_under": 0.47764591123394573,
+"p_under": 0.4908285926039322,
+"ev": -0.03722083758459449,
+"bet_at": "+110",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+275"
+},
+{
+"line": 3.5,
+"bet_at": "-198"
+}
+],
+"key": "401910236:tpm:4702382",
+"game_id": 401910236,
+"player_id": 4702382,
+"name": "Tristan da Silva",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.9615384615384617,
+"updated": "2027-01-01T10:03Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "ORL",
+"opp": "DET",
+"game": "ORL @ DET",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
+"mu": 14.89211701541303,
+"q_under": 0.47677518377898054,
+"p_under": 0.4907668697373504,
+"ev": -0.03734190936135107,
+"bet_at": "+110",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+136"
+},
+{
+"line": 15.5,
+"bet_at": "-112"
+}
+],
+"key": "401910236:pr:4278562",
+"game_id": 401910236,
+"player_id": 4278562,
+"name": "Paul Reed",
+"market": "pr",
+"line": 14.5,
+"dec": 1.9615384615384617,
+"updated": "2027-01-01T16:33Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "DET",
+"opp": "ORL",
+"game": "ORL @ DET",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
+"mu": 1.979758686956719,
 "q_under": 0.4017928373536792,
 "p_under": 0.41313761192805054,
 "ev": -0.03738936420764216,
@@ -3009,198 +3173,39 @@
 "started": true
 },
 {
-"mu": 28.797559378896597,
-"q_under": 0.4846963761018609,
-"p_under": 0.4974077800930856,
-"ev": -0.03772513570776892,
-"bet_at": "+107",
+"mu": 3.118207858780582,
+"q_under": 0.402285447761194,
+"p_under": 0.4128008910200873,
+"ev": -0.03817392392319652,
+"bet_at": "+150",
 "alts": [
 {
-"line": 27.5,
-"bet_at": "+129"
+"line": 1.5,
+"bet_at": "+370"
 },
 {
-"line": 29.5,
-"bet_at": "-112"
+"line": 3.5,
+"bet_at": "-141"
 }
 ],
-"key": "401910237:pr:4395625",
-"game_id": 401910237,
-"player_id": 4395625,
-"name": "RJ Barrett",
-"market": "pr",
-"line": 28.5,
-"dec": 1.9345794392523366,
-"updated": "2027-01-01T22:32Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "TOR",
-"opp": "LAC",
-"game": "LAC @ TOR",
-"flags": [
-"Waiting on teammates: Immanuel Quickley, Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
-],
-"wait": [
-[
-4395724,
-"Immanuel Quickley"
-],
-[
-3134908,
-"Jakob Poeltl"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
-]
-],
-"started": false
-},
-{
-"mu": 21.688472221266416,
-"q_under": 0.5232248162210196,
-"p_under": 0.5382622158749283,
-"ev": -0.03790926768812031,
-"bet_at": "-109",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+111"
-},
-{
-"line": 23.5,
-"bet_at": "-132"
-}
-],
-"key": "401910236:pr:4066320",
-"game_id": 401910236,
-"player_id": 4066320,
-"name": "Desmond Bane",
-"market": "pr",
-"line": 22.5,
-"dec": 1.7874015748031495,
-"updated": "2027-01-01T23:21Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "ORL",
-"opp": "DET",
-"game": "ORL @ DET",
+"key": "401910240:tpm:4066354",
+"game_id": 401910240,
+"player_id": 4066354,
+"name": "Payton Pritchard",
+"market": "tpm",
+"line": 2.5,
+"dec": 2.33,
+"updated": "2027-01-02T00:43Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
 "flags": [],
 "wait": [],
 "started": false
 },
 {
-"mu": 17.007881578181074,
-"q_under": 0.4747311393223903,
-"p_under": 0.4880786541268771,
-"ev": -0.03805857487615483,
-"bet_at": "+111",
-"alts": [
-{
-"line": 15.5,
-"bet_at": "+137"
-},
-{
-"line": 17.5,
-"bet_at": "-110"
-}
-],
-"key": "401910236:pr:4712849",
-"game_id": 401910236,
-"player_id": 4712849,
-"name": "Anthony Black",
-"market": "pr",
-"line": 16.5,
-"dec": 1.970873786407767,
-"updated": "2027-01-02T00:33Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "ORL",
-"opp": "DET",
-"game": "ORL @ DET",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 29.816541335205372,
-"q_under": 0.5203045685279188,
-"p_under": 0.5342358175980902,
-"ev": -0.03837552832343749,
-"bet_at": "-108",
-"alts": [
-{
-"line": 29.5,
-"bet_at": "+112"
-},
-{
-"line": 31.5,
-"bet_at": "-129"
-}
-],
-"key": "401910238:pr:3059318",
-"game_id": 401910238,
-"player_id": 3059318,
-"name": "Joel Embiid",
-"market": "pr",
-"line": 30.5,
-"dec": 1.8,
-"updated": "2027-01-02T00:41Z",
-"start": "2027-01-02T01:00:00+00:00",
-"team": "PHI",
-"opp": "MIL",
-"game": "PHI @ MIL",
-"flags": [
-"Waiting on teammates: Kentavious Caldwell-Pope, VJ Edgecombe (questionable)"
-],
-"wait": [
-[
-2581018,
-"Kentavious Caldwell-Pope"
-],
-[
-5124612,
-"VJ Edgecombe"
-]
-],
-"started": false
-},
-{
-"mu": 16.914441415140548,
-"q_under": 0.5191532258064516,
-"p_under": 0.5340450910484269,
-"ev": -0.038718836112831556,
-"bet_at": "-108",
-"alts": [
-{
-"line": 16.5,
-"bet_at": "+114"
-},
-{
-"line": 18.5,
-"bet_at": "-132"
-}
-],
-"key": "401910236:pr:5107199",
-"game_id": 401910236,
-"player_id": 5107199,
-"name": "Daniss Jenkins",
-"market": "pr",
-"line": 17.5,
-"dec": 1.8,
-"updated": "2027-01-01T22:35Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "DET",
-"opp": "ORL",
-"game": "ORL @ DET",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 12.623424141036283,
+"mu": 12.623424141036276,
 "q_under": 0.5010179153094463,
 "p_under": 0.5141532048925221,
 "ev": -0.03875705172267607,
@@ -3234,6 +3239,131 @@
 [
 4591725,
 "Ryan Rollins"
+]
+],
+"started": false
+},
+{
+"mu": 22.1048462867929,
+"q_under": 0.5101214574898785,
+"p_under": 0.5242729586555035,
+"ev": -0.03883290913157689,
+"bet_at": "-104",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+117"
+},
+{
+"line": 23.5,
+"bet_at": "-125"
+}
+],
+"key": "401910237:pr:5093267",
+"game_id": 401910237,
+"player_id": 5093267,
+"name": "Collin Murray-Boyles",
+"market": "pr",
+"line": 22.5,
+"dec": 1.8333333333333335,
+"updated": "2027-01-01T17:28Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "TOR",
+"opp": "LAC",
+"game": "LAC @ TOR",
+"flags": [
+"Waiting on teammate: Immanuel Quickley (questionable)"
+],
+"wait": [
+[
+4395724,
+"Immanuel Quickley"
+]
+],
+"started": false
+},
+{
+"mu": 22.527350492546418,
+"q_under": 0.4989820846905537,
+"p_under": 0.5119591862820477,
+"ev": -0.03895380820738403,
+"bet_at": "+101",
+"alts": [
+{
+"line": 21.5,
+"bet_at": "+123"
+},
+{
+"line": 23.5,
+"bet_at": "-119"
+}
+],
+"key": "401910239:pr:4684740",
+"game_id": 401910239,
+"player_id": 4684740,
+"name": "Amen Thompson",
+"market": "pr",
+"line": 22.5,
+"dec": 1.8771929824561404,
+"updated": "2027-01-01T08:33Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
+],
+"wait": [
+[
+4433192,
+"Tari Eason"
+],
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
+},
+{
+"mu": 29.816541335205372,
+"q_under": 0.47881355932203395,
+"p_under": 0.492058511559044,
+"ev": -0.03931433457519984,
+"bet_at": "+109",
+"alts": [
+{
+"line": 28.5,
+"bet_at": "+132"
+},
+{
+"line": 30.5,
+"bet_at": "-110"
+}
+],
+"key": "401910238:pr:3059318",
+"game_id": 401910238,
+"player_id": 3059318,
+"name": "Joel Embiid",
+"market": "pr",
+"line": 29.5,
+"dec": 1.9523809523809523,
+"updated": "2027-01-02T01:48Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "PHI",
+"opp": "MIL",
+"game": "PHI @ MIL",
+"flags": [
+"Waiting on teammates: Kentavious Caldwell-Pope, VJ Edgecombe (questionable)"
+],
+"wait": [
+[
+2581018,
+"Kentavious Caldwell-Pope"
+],
+[
+5124612,
+"VJ Edgecombe"
 ]
 ],
 "started": false
@@ -3282,38 +3412,41 @@
 "started": false
 },
 {
-"mu": 14.573077120829938,
-"q_under": 0.505090820232956,
-"p_under": 0.5178166020431623,
-"ev": -0.03960510561225461,
-"bet_at": "-101",
+"mu": 30.972884151093627,
+"q_under": 0.4846963761018609,
+"p_under": 0.49626279631662396,
+"ev": -0.03994019777998914,
+"bet_at": "+108",
 "alts": [
 {
-"line": 13.5,
-"bet_at": "+123"
+"line": 29.5,
+"bet_at": "+130"
 },
 {
-"line": 15.5,
-"bet_at": "-125"
+"line": 31.5,
+"bet_at": "-112"
 }
 ],
-"key": "401910239:pr:4433192",
+"key": "401910239:pr:4871144",
 "game_id": 401910239,
-"player_id": 4433192,
-"name": "Tari Eason",
+"player_id": 4871144,
+"name": "Alperen Sengun",
 "market": "pr",
-"line": 14.5,
-"dec": 1.8547008547008548,
-"updated": "2027-01-01T19:09Z",
+"line": 30.5,
+"dec": 1.9345794392523366,
+"updated": "2027-01-02T01:06Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "HOU",
 "opp": "DAL",
 "game": "DAL @ HOU",
 "flags": [
-"He's questionable: confirm he's active",
-"Waiting on teammate: Marcus Smart (questionable)"
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
 ],
 "wait": [
+[
+4433192,
+"Tari Eason"
+],
 [
 2990992,
 "Marcus Smart"
@@ -3322,10 +3455,10 @@
 "started": false
 },
 {
-"mu": 1.4364433719768746,
+"mu": 1.4364433719768743,
 "q_under": 0.5411245353159853,
-"p_under": 0.5549006453327391,
-"ev": -0.04006238727110101,
+"p_under": 0.554900645332739,
+"ev": -0.04006238727110123,
 "bet_at": "-117",
 "alts": [
 {
@@ -3354,10 +3487,42 @@
 "started": false
 },
 {
-"mu": 1.4397202307250176,
+"mu": 17.007881578181074,
+"q_under": 0.5252688606776098,
+"p_under": 0.5388004024054627,
+"ev": -0.04026178321526963,
+"bet_at": "-110",
+"alts": [
+{
+"line": 16.5,
+"bet_at": "+112"
+},
+{
+"line": 18.5,
+"bet_at": "-134"
+}
+],
+"key": "401910236:pr:4712849",
+"game_id": 401910236,
+"player_id": 4712849,
+"name": "Anthony Black",
+"market": "pr",
+"line": 17.5,
+"dec": 1.78125,
+"updated": "2027-01-02T00:33Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "ORL",
+"opp": "DET",
+"game": "ORL @ DET",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
+"mu": 1.4397202307250179,
 "q_under": 0.5411245353159853,
-"p_under": 0.5546698183984364,
-"ev": -0.04046170101876323,
+"p_under": 0.5546698183984362,
+"ev": -0.040461701018763674,
 "bet_at": "-117",
 "alts": [
 {
@@ -3386,104 +3551,61 @@
 "started": true
 },
 {
-"mu": 19.110050750039164,
-"q_under": 0.47677518377898054,
-"p_under": 0.48913330040908065,
-"ev": -0.04054621842834172,
-"bet_at": "+111",
+"mu": 1.5982716325700184,
+"q_under": 0.4959548561951378,
+"p_under": 0.5089727119187999,
+"ev": -0.04060895894951877,
+"bet_at": "+102",
 "alts": [
 {
-"line": 17.5,
-"bet_at": "+135"
+"line": 0.5,
+"bet_at": "+385"
 },
 {
-"line": 19.5,
-"bet_at": "-110"
+"line": 2.5,
+"bet_at": "-271"
 }
 ],
-"key": "401910236:pr:4433621",
-"game_id": 401910236,
-"player_id": 4433621,
-"name": "Jalen Duren",
-"market": "pr",
-"line": 18.5,
-"dec": 1.9615384615384617,
-"updated": "2027-01-01T22:45Z",
+"key": "401910237:tpm:5254165",
+"game_id": 401910237,
+"player_id": 5254165,
+"name": "Keaton Wagler",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.8849557522123894,
+"updated": "2027-01-01T21:57Z",
 "start": "2027-01-02T00:30:00+00:00",
-"team": "DET",
-"opp": "ORL",
-"game": "ORL @ DET",
+"team": "LAC",
+"opp": "TOR",
+"game": "LAC @ TOR",
 "flags": [],
 "wait": [],
 "started": false
 },
 {
-"mu": 2.4230592622703395,
-"q_under": 0.5302041802585478,
-"p_under": 0.5438033131125637,
-"ev": -0.04107965397708235,
-"bet_at": "-112",
+"mu": 1.595100942004215,
+"q_under": 0.5010179153094463,
+"p_under": 0.513107460911406,
+"ev": -0.040712138296067124,
+"bet_at": "+101",
 "alts": [
 {
-"line": 1.5,
-"bet_at": "+227"
+"line": 0.5,
+"bet_at": "+379"
 },
 {
-"line": 3.5,
-"bet_at": "-249"
-}
-],
-"key": "401910238:tpm:4431678",
-"game_id": 401910238,
-"player_id": 4431678,
-"name": "Tyrese Maxey",
-"market": "tpm",
 "line": 2.5,
-"dec": 1.7633587786259541,
-"updated": "2027-01-01T10:44Z",
-"start": "2027-01-02T01:00:00+00:00",
-"team": "PHI",
-"opp": "MIL",
-"game": "PHI @ MIL",
-"flags": [
-"Waiting on teammates: Kentavious Caldwell-Pope, VJ Edgecombe (questionable)"
-],
-"wait": [
-[
-2581018,
-"Kentavious Caldwell-Pope"
-],
-[
-5124612,
-"VJ Edgecombe"
-]
-],
-"started": false
-},
-{
-"mu": 22.527350492546418,
-"q_under": 0.5091687041564792,
-"p_under": 0.5209042537145945,
-"ev": -0.04136107929835131,
-"bet_at": "-102",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+118"
-},
-{
-"line": 23.5,
-"bet_at": "-124"
+"bet_at": "-276"
 }
 ],
-"key": "401910239:pr:4684740",
+"key": "401910239:tpm:3202",
 "game_id": 401910239,
-"player_id": 4684740,
-"name": "Amen Thompson",
-"market": "pr",
-"line": 22.5,
-"dec": 1.8403361344537816,
-"updated": "2027-01-01T08:33Z",
+"player_id": 3202,
+"name": "Kevin Durant",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.8695652173913042,
+"updated": "2027-01-01T07:43Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "HOU",
 "opp": "DAL",
@@ -3504,53 +3626,49 @@
 "started": false
 },
 {
-"mu": 26.21262034368874,
-"q_under": 0.5162199424192044,
-"p_under": 0.5286364822254424,
-"ev": -0.041577759867693964,
-"bet_at": "-105",
+"mu": 12.762834860544334,
+"q_under": 0.505090820232956,
+"p_under": 0.5167376806331399,
+"ev": -0.041606182073578135,
+"bet_at": "-101",
 "alts": [
 {
-"line": 25.5,
-"bet_at": "+114"
+"line": 11.5,
+"bet_at": "+125"
 },
 {
-"line": 27.5,
-"bet_at": "-127"
+"line": 13.5,
+"bet_at": "-126"
 }
 ],
-"key": "401910238:pr:3917376",
+"key": "401910238:pr:5164559",
 "game_id": 401910238,
-"player_id": 3917376,
-"name": "Jaylen Brown",
+"player_id": 5164559,
+"name": "Nate Ament",
 "market": "pr",
-"line": 26.5,
-"dec": 1.8130081300813008,
-"updated": "2027-01-01T11:52Z",
+"line": 12.5,
+"dec": 1.8547008547008548,
+"updated": "2027-01-02T01:49Z",
 "start": "2027-01-02T01:00:00+00:00",
-"team": "PHI",
-"opp": "MIL",
+"team": "MIL",
+"opp": "PHI",
 "game": "PHI @ MIL",
 "flags": [
-"Waiting on teammates: Kentavious Caldwell-Pope, VJ Edgecombe (questionable)"
+"Waiting on teammate: Ryan Rollins (questionable)"
 ],
 "wait": [
 [
-2581018,
-"Kentavious Caldwell-Pope"
-],
-[
-5124612,
-"VJ Edgecombe"
+4591725,
+"Ryan Rollins"
 ]
 ],
 "started": false
 },
 {
-"mu": 1.197834487240637,
+"mu": 1.1978344872406368,
 "q_under": 0.6215220949263502,
-"p_under": 0.634487012861489,
-"ev": -0.041795123433669756,
+"p_under": 0.6344870128614891,
+"ev": -0.041795123433669534,
 "bet_at": "-160",
 "alts": [
 {
@@ -3569,38 +3687,6 @@
 "market": "tpm",
 "line": 1.5,
 "dec": 1.510204081632653,
-"updated": "2027-01-01T10:03Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "ORL",
-"opp": "DET",
-"game": "ORL @ DET",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 2.673200061672052,
-"q_under": 0.48581617766250607,
-"p_under": 0.49717894394533435,
-"ev": -0.04247018203120789,
-"bet_at": "+107",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+269"
-},
-{
-"line": 3.5,
-"bet_at": "-203"
-}
-],
-"key": "401910236:tpm:4702382",
-"game_id": 401910236,
-"player_id": 4702382,
-"name": "Tristan da Silva",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.925925925925926,
 "updated": "2027-01-01T10:03Z",
 "start": "2027-01-02T00:30:00+00:00",
 "team": "ORL",
@@ -3643,38 +3729,41 @@
 "started": false
 },
 {
-"mu": 1.1408075743170096,
-"q_under": 0.6416908563134979,
-"p_under": 0.6544258414563272,
-"ev": -0.04259923194352122,
-"bet_at": "-174",
+"mu": 1.9897528063594652,
+"q_under": 0.4111138280963442,
+"p_under": 0.41989899517975326,
+"ev": -0.04263029099016247,
+"bet_at": "+145",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+231"
+"bet_at": "+534"
 },
 {
 "line": 2.5,
-"bet_at": "-536"
+"bet_at": "-181"
 }
 ],
-"key": "401910239:tpm:4433192",
+"key": "401910239:tpm:4432639",
 "game_id": 401910239,
-"player_id": 4433192,
-"name": "Tari Eason",
+"player_id": 4432639,
+"name": "Jabari Smith Jr.",
 "market": "tpm",
 "line": 1.5,
-"dec": 1.462962962962963,
-"updated": "2027-01-01T09:01Z",
+"dec": 2.2800000000000002,
+"updated": "2027-01-01T07:43Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "HOU",
 "opp": "DAL",
 "game": "DAL @ HOU",
 "flags": [
-"He's questionable: confirm he's active",
-"Waiting on teammate: Marcus Smart (questionable)"
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
 ],
 "wait": [
+[
+4433192,
+"Tari Eason"
+],
 [
 2990992,
 "Marcus Smart"
@@ -3683,65 +3772,116 @@
 "started": false
 },
 {
-"mu": 1.5982716325700186,
-"q_under": 0.505090820232956,
-"p_under": 0.5160607710357445,
-"ev": -0.042861646882422444,
-"bet_at": "-100",
+"mu": 9.642806360186656,
+"q_under": 0.5141838223374939,
+"p_under": 0.526050807159594,
+"ev": -0.04276000664401758,
+"bet_at": "-104",
 "alts": [
 {
-"line": 0.5,
-"bet_at": "+374"
+"line": 8.5,
+"bet_at": "+123"
 },
 {
-"line": 2.5,
-"bet_at": "-278"
+"line": 10.5,
+"bet_at": "-133"
 }
 ],
-"key": "401910237:tpm:5254165",
-"game_id": 401910237,
-"player_id": 5254165,
-"name": "Keaton Wagler",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.8547008547008548,
-"updated": "2027-01-01T21:57Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "LAC",
-"opp": "TOR",
-"game": "LAC @ TOR",
-"flags": [],
-"wait": [],
+"key": "401910239:pr:2990992",
+"game_id": 401910239,
+"player_id": 2990992,
+"name": "Marcus Smart",
+"market": "pr",
+"line": 9.5,
+"dec": 1.819672131147541,
+"updated": "2027-01-02T01:27Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"He's questionable: confirm he's active",
+"Waiting on teammate: Tari Eason (questionable)"
+],
+"wait": [
+[
+4433192,
+"Tari Eason"
+]
+],
 "started": false
 },
 {
-"mu": 14.920230756378029,
-"q_under": 0.5010179153094463,
-"p_under": 0.5118989086306822,
-"ev": -0.04297160560350721,
-"bet_at": "+101",
+"mu": 0.37551314179708584,
+"q_under": 0.6416908563134979,
+"p_under": 0.654243432628736,
+"ev": -0.042866089302404764,
+"bet_at": "-174",
 "alts": [
 {
-"line": 13.5,
-"bet_at": "+126"
-},
-{
-"line": 15.5,
-"bet_at": "-122"
+"line": 1.5,
+"bet_at": "-1013"
 }
 ],
-"key": "401910240:pr:4432174",
-"game_id": 401910240,
-"player_id": 4432174,
-"name": "Cam Thomas",
+"key": "401910239:tpm:4873153",
+"game_id": 401910239,
+"player_id": 4873153,
+"name": "Morez Johnson Jr.",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.462962962962963,
+"updated": "2027-01-02T01:15Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "DAL",
+"opp": "HOU",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
+],
+"wait": [
+[
+3138160,
+"Caleb Martin"
+],
+[
+4278049,
+"Daniel Gafford"
+],
+[
+5041939,
+"Cooper Flagg"
+]
+],
+"started": false
+},
+{
+"mu": 18.211591238442995,
+"q_under": 0.48378005758079556,
+"p_under": 0.4947026171382042,
+"ev": -0.042958488340109624,
+"bet_at": "+108",
+"alts": [
+{
+"line": 16.5,
+"bet_at": "+133"
+},
+{
+"line": 18.5,
+"bet_at": "-113"
+}
+],
+"key": "401910236:pr:4432165",
+"game_id": 401910236,
+"player_id": 4432165,
+"name": "Jalen Suggs",
 "market": "pr",
-"line": 14.5,
-"dec": 1.8695652173913042,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
+"line": 17.5,
+"dec": 1.9345794392523366,
+"updated": "2027-01-01T17:20Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "ORL",
+"opp": "DET",
+"game": "ORL @ DET",
 "flags": [],
 "wait": [],
 "started": false
@@ -3779,29 +3919,61 @@
 "started": true
 },
 {
-"mu": 2.8154037398918903,
-"q_under": 0.46086548976722386,
-"p_under": 0.47127885529372093,
-"ev": -0.043303923753746365,
-"bet_at": "+119",
+"mu": 14.920230756378034,
+"q_under": 0.5030539946249695,
+"p_under": 0.5136874879867143,
+"ev": -0.043478470645428646,
+"bet_at": "+101",
 "alts": [
 {
-"line": 1.5,
-"bet_at": "+296"
+"line": 13.5,
+"bet_at": "+125"
 },
 {
-"line": 3.5,
-"bet_at": "-181"
+"line": 15.5,
+"bet_at": "-123"
 }
 ],
-"key": "401910238:tpm:4397475",
+"key": "401910240:pr:4432174",
+"game_id": 401910240,
+"player_id": 4432174,
+"name": "Cam Thomas",
+"market": "pr",
+"line": 14.5,
+"dec": 1.8620689655172413,
+"updated": "2027-01-01T22:08Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
+"mu": 27.610418438861046,
+"q_under": 0.5132555673382821,
+"p_under": 0.5236525806497054,
+"ev": -0.043576691540620716,
+"bet_at": "-103",
+"alts": [
+{
+"line": 26.5,
+"bet_at": "+116"
+},
+{
+"line": 28.5,
+"bet_at": "-124"
+}
+],
+"key": "401910238:pr:5105623",
 "game_id": 401910238,
-"player_id": 4397475,
-"name": "AJ Green",
-"market": "tpm",
-"line": 2.5,
-"dec": 2.0300000000000002,
-"updated": "2027-01-01T22:56Z",
+"player_id": 5105623,
+"name": "Kel'el Ware",
+"market": "pr",
+"line": 27.5,
+"dec": 1.8264462809917354,
+"updated": "2027-01-02T01:47Z",
 "start": "2027-01-02T01:00:00+00:00",
 "team": "MIL",
 "opp": "PHI",
@@ -3818,35 +3990,46 @@
 "started": false
 },
 {
-"mu": 18.211591238443003,
-"q_under": 0.4908312958435208,
-"p_under": 0.500904581781647,
-"ev": -0.04372761659867386,
-"bet_at": "+106",
+"mu": 26.21262034368874,
+"q_under": 0.5232248162210196,
+"p_under": 0.534778608106361,
+"ev": -0.044135873699653994,
+"bet_at": "-108",
 "alts": [
 {
-"line": 16.5,
-"bet_at": "+130"
+"line": 25.5,
+"bet_at": "+112"
 },
 {
-"line": 18.5,
-"bet_at": "-116"
+"line": 27.5,
+"bet_at": "-130"
 }
 ],
-"key": "401910236:pr:4432165",
-"game_id": 401910236,
-"player_id": 4432165,
-"name": "Jalen Suggs",
+"key": "401910238:pr:3917376",
+"game_id": 401910238,
+"player_id": 3917376,
+"name": "Jaylen Brown",
 "market": "pr",
-"line": 17.5,
-"dec": 1.9090909090909092,
-"updated": "2027-01-01T17:20Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "ORL",
-"opp": "DET",
-"game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"line": 26.5,
+"dec": 1.7874015748031495,
+"updated": "2027-01-02T01:50Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "PHI",
+"opp": "MIL",
+"game": "PHI @ MIL",
+"flags": [
+"Waiting on teammates: Kentavious Caldwell-Pope, VJ Edgecombe (questionable)"
+],
+"wait": [
+[
+2581018,
+"Kentavious Caldwell-Pope"
+],
+[
+5124612,
+"VJ Edgecombe"
+]
+],
 "started": false
 },
 {
@@ -3882,7 +4065,7 @@
 "started": false
 },
 {
-"mu": 2.147045007300951,
+"mu": 2.1470450073009504,
 "q_under": 0.6012291860215822,
 "p_under": 0.613137766280502,
 "ev": -0.044327168758323654,
@@ -3916,8 +4099,8 @@
 {
 "mu": 1.111823818941046,
 "q_under": 0.6560868484296014,
-"p_under": 0.6677460618335591,
-"ev": -0.044432359789906894,
+"p_under": 0.667746061833559,
+"ev": -0.044432359789907006,
 "bet_at": "-184",
 "alts": [
 {
@@ -3946,85 +4129,33 @@
 "started": true
 },
 {
-"mu": 1.8013311578556486,
-"q_under": 0.4569015166058744,
-"p_under": 0.4660910916056191,
-"ev": -0.04451326220848084,
-"bet_at": "+121",
+"mu": 19.11005075003917,
+"q_under": 0.49694600537503053,
+"p_under": 0.506876045578283,
+"ev": -0.044561082228546156,
+"bet_at": "+103",
 "alts": [
 {
-"line": 0.5,
-"bet_at": "+448"
+"line": 17.5,
+"bet_at": "+126"
 },
 {
-"line": 2.5,
-"bet_at": "-222"
+"line": 19.5,
+"bet_at": "-118"
 }
 ],
-"key": "401910237:tpm:4395625",
-"game_id": 401910237,
-"player_id": 4395625,
-"name": "RJ Barrett",
-"market": "tpm",
-"line": 1.5,
-"dec": 2.05,
-"updated": "2027-01-01T09:51Z",
+"key": "401910236:pr:4433621",
+"game_id": 401910236,
+"player_id": 4433621,
+"name": "Jalen Duren",
+"market": "pr",
+"line": 18.5,
+"dec": 1.8849557522123894,
+"updated": "2027-01-02T01:25Z",
 "start": "2027-01-02T00:30:00+00:00",
-"team": "TOR",
-"opp": "LAC",
-"game": "LAC @ TOR",
-"flags": [
-"Waiting on teammates: Immanuel Quickley, Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
-],
-"wait": [
-[
-4395724,
-"Immanuel Quickley"
-],
-[
-3134908,
-"Jakob Poeltl"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
-]
-],
-"started": false
-},
-{
-"mu": 1.3874426885262536,
-"q_under": 0.5699106088716479,
-"p_under": 0.5805987143751459,
-"ev": -0.044821469898953636,
-"bet_at": "-129",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+298"
-},
-{
-"line": 2.5,
-"bet_at": "-373"
-}
-],
-"key": "401910240:tpm:4432174",
-"game_id": 401910240,
-"player_id": 4432174,
-"name": "Cam Thomas",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.6451612903225805,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
+"team": "DET",
+"opp": "ORL",
+"game": "ORL @ DET",
 "flags": [],
 "wait": [],
 "started": false
@@ -4069,49 +4200,6 @@
 "started": false
 },
 {
-"mu": 30.972884151093627,
-"q_under": 0.49393105680530835,
-"p_under": 0.5043838718385834,
-"ev": -0.045273385448395875,
-"bet_at": "+104",
-"alts": [
-{
-"line": 29.5,
-"bet_at": "+126"
-},
-{
-"line": 31.5,
-"bet_at": "-115"
-}
-],
-"key": "401910239:pr:4871144",
-"game_id": 401910239,
-"player_id": 4871144,
-"name": "Alperen Sengun",
-"market": "pr",
-"line": 30.5,
-"dec": 1.8928571428571428,
-"updated": "2027-01-02T01:06Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "HOU",
-"opp": "DAL",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
-"started": false
-},
-{
 "mu": 14.188254231610504,
 "q_under": 0.4989820846905537,
 "p_under": 0.5083478632156355,
@@ -4144,68 +4232,19 @@
 "started": false
 },
 {
-"mu": 22.39379052462189,
-"q_under": 0.4908312958435208,
-"p_under": 0.49965320515138356,
-"ev": -0.046116608347358645,
-"bet_at": "+106",
-"alts": [
-{
-"line": 20.5,
-"bet_at": "+129"
-},
-{
-"line": 22.5,
-"bet_at": "-114"
-}
-],
-"key": "401910237:pr:4395724",
-"game_id": 401910237,
-"player_id": 4395724,
-"name": "Immanuel Quickley",
-"market": "pr",
-"line": 21.5,
-"dec": 1.9090909090909092,
-"updated": "2027-01-01T11:59Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "TOR",
-"opp": "LAC",
-"game": "LAC @ TOR",
-"flags": [
-"He's questionable: confirm he's active",
-"Waiting on teammate: Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
-],
-"wait": [
-[
-3134908,
-"Jakob Poeltl"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
-]
-],
-"started": false
-},
-{
 "mu": 14.761016245669344,
-"q_under": 0.5203045685279188,
-"p_under": 0.5298996469288931,
-"ev": -0.04618063552799234,
-"bet_at": "-106",
+"q_under": 0.5162199424192044,
+"p_under": 0.5263158072035861,
+"ev": -0.04578516254959597,
+"bet_at": "-104",
 "alts": [
 {
 "line": 13.5,
-"bet_at": "+117"
+"bet_at": "+119"
 },
 {
 "line": 15.5,
-"bet_at": "-131"
+"bet_at": "-129"
 }
 ],
 "key": "401910236:pr:4397140",
@@ -4214,7 +4253,7 @@
 "name": "Kevin Porter Jr.",
 "market": "pr",
 "line": 14.5,
-"dec": 1.8,
+"dec": 1.8130081300813008,
 "updated": "2027-01-01T16:13Z",
 "start": "2027-01-02T00:30:00+00:00",
 "team": "ORL",
@@ -4225,53 +4264,10 @@
 "started": false
 },
 {
-"mu": 13.743519544064663,
-"q_under": 0.4755909035433872,
-"p_under": 0.48395377838614617,
-"ev": -0.04618818434575078,
-"bet_at": "+113",
-"alts": [
-{
-"line": 11.5,
-"bet_at": "+142"
-},
-{
-"line": 13.5,
-"bet_at": "-110"
-}
-],
-"key": "401910239:pr:2991230",
-"game_id": 401910239,
-"player_id": 2991230,
-"name": "Fred VanVleet",
-"market": "pr",
-"line": 12.5,
-"dec": 1.970873786407767,
-"updated": "2027-01-02T01:05Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "HOU",
-"opp": "DAL",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
-"started": false
-},
-{
-"mu": 3.123144476701236,
+"mu": 3.123144476701235,
 "q_under": 0.4143260606436796,
-"p_under": 0.4220133156175243,
-"ev": -0.046249906704395105,
+"p_under": 0.4220133156175242,
+"ev": -0.04624990670439544,
 "bet_at": "+144",
 "alts": [
 {
@@ -4300,58 +4296,51 @@
 "started": false
 },
 {
-"mu": 27.610418438861046,
-"q_under": 0.5203045685279188,
-"p_under": 0.5298379381919642,
-"ev": -0.04629171125446441,
-"bet_at": "-106",
+"mu": 1.3874426885262534,
+"q_under": 0.5705274459804053,
+"p_under": 0.5810744425756272,
+"ev": -0.0464419403887143,
+"bet_at": "-129",
 "alts": [
 {
-"line": 26.5,
-"bet_at": "+114"
+"line": 0.5,
+"bet_at": "+297"
 },
 {
-"line": 28.5,
-"bet_at": "-127"
+"line": 2.5,
+"bet_at": "-374"
 }
 ],
-"key": "401910238:pr:5105623",
-"game_id": 401910238,
-"player_id": 5105623,
-"name": "Kel'el Ware",
-"market": "pr",
-"line": 27.5,
-"dec": 1.8,
-"updated": "2027-01-02T00:41Z",
-"start": "2027-01-02T01:00:00+00:00",
-"team": "MIL",
-"opp": "PHI",
-"game": "PHI @ MIL",
-"flags": [
-"Waiting on teammate: Ryan Rollins (questionable)"
-],
-"wait": [
-[
-4591725,
-"Ryan Rollins"
-]
-],
+"key": "401910240:tpm:4432174",
+"game_id": 401910240,
+"player_id": 4432174,
+"name": "Cam Thomas",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.641025641025641,
+"updated": "2027-01-01T22:08Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
 "started": false
 },
 {
 "mu": 12.672889602989867,
-"q_under": 0.5211864406779663,
-"p_under": 0.5315014791719568,
-"ev": -0.046671950056649036,
-"bet_at": "-107",
+"q_under": 0.5314401622718052,
+"p_under": 0.5404927925481526,
+"ev": -0.046917289476158364,
+"bet_at": "-110",
 "alts": [
 {
 "line": 11.5,
-"bet_at": "+118"
+"bet_at": "+114"
 },
 {
 "line": 13.5,
-"bet_at": "-133"
+"bet_at": "-138"
 }
 ],
 "key": "401910236:pr:4066372",
@@ -4360,7 +4349,7 @@
 "name": "Kevin Huerter",
 "market": "pr",
 "line": 12.5,
-"dec": 1.7936507936507935,
+"dec": 1.7633587786259541,
 "updated": "2027-01-01T19:46Z",
 "start": "2027-01-02T00:30:00+00:00",
 "team": "DET",
@@ -4371,42 +4360,10 @@
 "started": false
 },
 {
-"mu": 3.118207858780583,
-"q_under": 0.5972171365800074,
-"p_under": 0.6065415170682664,
-"ev": -0.04686333032129564,
-"bet_at": "-143",
-"alts": [
-{
-"line": 2.5,
-"bet_at": "+147"
-},
-{
-"line": 4.5,
-"bet_at": "-280"
-}
-],
-"key": "401910240:tpm:4066354",
-"game_id": 401910240,
-"player_id": 4066354,
-"name": "Payton Pritchard",
-"market": "tpm",
-"line": 3.5,
-"dec": 1.5714285714285714,
-"updated": "2027-01-02T00:38Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 17.63388109149704,
 "q_under": 0.47677518377898054,
-"p_under": 0.48587574517445964,
-"ev": -0.04693603831163684,
+"p_under": 0.48587574517445975,
+"ev": -0.04693603831163662,
 "bet_at": "+112",
 "alts": [
 {
@@ -4435,7 +4392,39 @@
 "started": true
 },
 {
-"mu": 20.783409463087374,
+"mu": 18.621428275611635,
+"q_under": 0.48173997727641615,
+"p_under": 0.4903307477210128,
+"ev": -0.0470930751836921,
+"bet_at": "+110",
+"alts": [
+{
+"line": 16.5,
+"bet_at": "+135"
+},
+{
+"line": 18.5,
+"bet_at": "-111"
+}
+],
+"key": "401910236:pr:4277847",
+"game_id": 401910236,
+"player_id": 4277847,
+"name": "Wendell Carter Jr.",
+"market": "pr",
+"line": 17.5,
+"dec": 1.9433962264150944,
+"updated": "2027-01-01T11:23Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "ORL",
+"opp": "DET",
+"game": "ORL @ DET",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
+"mu": 20.783409463087363,
 "q_under": 0.5203045685279188,
 "p_under": 0.5292814120922152,
 "ev": -0.04729345823401254,
@@ -4476,8 +4465,8 @@
 {
 "mu": 3.340868573559787,
 "q_under": 0.5560047648269141,
-"p_under": 0.5653968275167103,
-"ev": -0.047345071444446996,
+"p_under": 0.56539682751671,
+"ev": -0.04734507144444744,
 "bet_at": "-122",
 "alts": [
 {
@@ -4506,7 +4495,7 @@
 "started": false
 },
 {
-"mu": 1.4806069264893837,
+"mu": 1.4806069264893833,
 "q_under": 0.5457986373959122,
 "p_under": 0.5554408195677523,
 "ev": -0.04781573788385318,
@@ -4545,7 +4534,7 @@
 "started": true
 },
 {
-"mu": 1.7758461234971803,
+"mu": 1.77584612349718,
 "q_under": 0.467741935483871,
 "p_under": 0.4760276470417074,
 "ev": -0.04794470591658517,
@@ -4584,50 +4573,40 @@
 "started": false
 },
 {
-"mu": 2.7546163955964005,
-"q_under": 0.48378005758079556,
-"p_under": 0.49183777256838157,
-"ev": -0.048500757741542166,
-"bet_at": "+109",
+"mu": 2.81540373989189,
+"q_under": 0.46979581974145224,
+"p_under": 0.47822744309657106,
+"ev": -0.04828003898603184,
+"bet_at": "+115",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+273"
+"bet_at": "+288"
 },
 {
 "line": 3.5,
-"bet_at": "-197"
+"bet_at": "-186"
 }
 ],
-"key": "401910237:tpm:4395724",
-"game_id": 401910237,
-"player_id": 4395724,
-"name": "Immanuel Quickley",
+"key": "401910238:tpm:4397475",
+"game_id": 401910238,
+"player_id": 4397475,
+"name": "AJ Green",
 "market": "tpm",
 "line": 2.5,
-"dec": 1.9345794392523366,
-"updated": "2027-01-01T09:51Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "TOR",
-"opp": "LAC",
-"game": "LAC @ TOR",
+"dec": 1.99009900990099,
+"updated": "2027-01-01T22:56Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "MIL",
+"opp": "PHI",
+"game": "PHI @ MIL",
 "flags": [
-"He's questionable: confirm he's active",
-"Waiting on teammate: Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
+"Waiting on teammate: Ryan Rollins (questionable)"
 ],
 "wait": [
 [
-3134908,
-"Jakob Poeltl"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
+4591725,
+"Ryan Rollins"
 ]
 ],
 "started": false
@@ -4704,6 +4683,88 @@
 "started": false
 },
 {
+"mu": 13.743519544064663,
+"q_under": 0.4887892376681614,
+"p_under": 0.4955651812187509,
+"ev": -0.04978786353468856,
+"bet_at": "+108",
+"alts": [
+{
+"line": 11.5,
+"bet_at": "+135"
+},
+{
+"line": 13.5,
+"bet_at": "-116"
+}
+],
+"key": "401910239:pr:2991230",
+"game_id": 401910239,
+"player_id": 2991230,
+"name": "Fred VanVleet",
+"market": "pr",
+"line": 12.5,
+"dec": 1.9174311926605505,
+"updated": "2027-01-02T01:05Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
+],
+"wait": [
+[
+4433192,
+"Tari Eason"
+],
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
+},
+{
+"mu": 29.94438361462917,
+"q_under": 0.4846963761018609,
+"p_under": 0.49070263017559557,
+"ev": -0.05069678087524965,
+"bet_at": "+110",
+"alts": [
+{
+"line": 27.5,
+"bet_at": "+133"
+},
+{
+"line": 29.5,
+"bet_at": "-110"
+}
+],
+"key": "401910237:pr:4395625",
+"game_id": 401910237,
+"player_id": 4395625,
+"name": "RJ Barrett",
+"market": "pr",
+"line": 28.5,
+"dec": 1.9345794392523366,
+"updated": "2027-01-01T22:32Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "TOR",
+"opp": "LAC",
+"game": "LAC @ TOR",
+"flags": [
+"Waiting on teammate: Immanuel Quickley (questionable)"
+],
+"wait": [
+[
+4395724,
+"Immanuel Quickley"
+]
+],
+"started": false
+},
+{
 "mu": 12.304857822912053,
 "q_under": 0.5060689431946916,
 "p_under": 0.513788920174995,
@@ -4736,88 +4797,46 @@
 "started": false
 },
 {
-"mu": 18.621428275611635,
-"q_under": 0.4919057833178194,
-"p_under": 0.49927184125419943,
-"ev": -0.050933707165440656,
-"bet_at": "+106",
+"mu": 1.8622316664009,
+"q_under": 0.4569015166058744,
+"p_under": 0.46257879703081417,
+"ev": -0.05171346608683103,
+"bet_at": "+123",
 "alts": [
 {
-"line": 16.5,
-"bet_at": "+130"
+"line": 0.5,
+"bet_at": "+453"
 },
 {
-"line": 18.5,
-"bet_at": "-115"
+"line": 2.5,
+"bet_at": "-217"
 }
 ],
-"key": "401910236:pr:4277847",
-"game_id": 401910236,
-"player_id": 4277847,
-"name": "Wendell Carter Jr.",
-"market": "pr",
-"line": 17.5,
-"dec": 1.900900900900901,
-"updated": "2027-01-01T11:23Z",
-"start": "2027-01-02T00:30:00+00:00",
-"team": "ORL",
-"opp": "DET",
-"game": "ORL @ DET",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 21.011249813112393,
-"q_under": 0.5232248162210196,
-"p_under": 0.5304608512904359,
-"ev": -0.05185343903205564,
-"bet_at": "-106",
-"alts": [
-{
-"line": 19.5,
-"bet_at": "+114"
-},
-{
-"line": 21.5,
-"bet_at": "-129"
-}
-],
-"key": "401910237:pr:3134908",
+"key": "401910237:tpm:4395625",
 "game_id": 401910237,
-"player_id": 3134908,
-"name": "Jakob Poeltl",
-"market": "pr",
-"line": 20.5,
-"dec": 1.7874015748031495,
-"updated": "2027-01-01T17:28Z",
+"player_id": 4395625,
+"name": "RJ Barrett",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.05,
+"updated": "2027-01-01T09:51Z",
 "start": "2027-01-02T00:30:00+00:00",
 "team": "TOR",
 "opp": "LAC",
 "game": "LAC @ TOR",
 "flags": [
-"He's questionable: confirm he's active",
-"Waiting on teammate: Immanuel Quickley (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
+"Waiting on teammate: Immanuel Quickley (questionable)"
 ],
 "wait": [
 [
 4395724,
 "Immanuel Quickley"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
 ]
 ],
 "started": false
 },
 {
-"mu": 2.202438504325497,
+"mu": 2.2024385043254964,
 "q_under": 0.6109371399135115,
 "p_under": 0.6176193317825813,
 "ev": -0.052102950686626626,
@@ -4881,147 +4900,25 @@
 "started": false
 },
 {
-"mu": 2.9334890991537366,
-"q_under": 0.46366014107949594,
-"p_under": 0.46828847948464447,
-"ev": -0.05405727144101813,
-"bet_at": "+120",
+"mu": 0.36475266444858717,
+"q_under": 0.6960007560602959,
+"p_under": 0.7017458623677222,
+"ev": -0.05288845148971766,
+"bet_at": "-214",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+298"
-},
-{
-"line": 3.5,
-"bet_at": "-177"
+"bet_at": "-1049"
 }
 ],
-"key": "401910238:tpm:4395725",
-"game_id": 401910238,
-"player_id": 4395725,
-"name": "Tyler Herro",
-"market": "tpm",
-"line": 2.5,
-"dec": 2.02,
-"updated": "2027-01-01T22:00Z",
-"start": "2027-01-02T01:00:00+00:00",
-"team": "MIL",
-"opp": "PHI",
-"game": "PHI @ MIL",
-"flags": [
-"Waiting on teammate: Ryan Rollins (questionable)"
-],
-"wait": [
-[
-4591725,
-"Ryan Rollins"
-]
-],
-"started": false
-},
-{
-"mu": 1.5015097720408646,
-"q_under": 0.5585303332383937,
-"p_under": 0.5638690761439803,
-"ev": -0.055138304839816854,
-"bet_at": "-121",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+313"
-},
-{
-"line": 2.5,
-"bet_at": "-340"
-}
-],
-"key": "401910238:tpm:5124612",
-"game_id": 401910238,
-"player_id": 5124612,
-"name": "VJ Edgecombe",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.6756756756756757,
-"updated": "2027-01-01T10:44Z",
-"start": "2027-01-02T01:00:00+00:00",
-"team": "PHI",
-"opp": "MIL",
-"game": "PHI @ MIL",
-"flags": [
-"He's questionable: confirm he's active",
-"Waiting on teammate: Kentavious Caldwell-Pope (questionable)"
-],
-"wait": [
-[
-2581018,
-"Kentavious Caldwell-Pope"
-]
-],
-"started": false
-},
-{
-"mu": 24.760735832201835,
-"q_under": 0.5132555673382821,
-"p_under": 0.5171113458057075,
-"ev": -0.05552390559453424,
-"bet_at": "-101",
-"alts": [
-{
-"line": 22.5,
-"bet_at": "+120"
-},
-{
-"line": 24.5,
-"bet_at": "-122"
-}
-],
-"key": "401910238:pr:1966",
-"game_id": 401910238,
-"player_id": 1966,
-"name": "LeBron James",
-"market": "pr",
-"line": 23.5,
-"dec": 1.8264462809917354,
-"updated": "2027-01-02T00:41Z",
-"start": "2027-01-02T01:00:00+00:00",
-"team": "PHI",
-"opp": "MIL",
-"game": "PHI @ MIL",
-"flags": [
-"Waiting on teammates: Kentavious Caldwell-Pope, VJ Edgecombe (questionable)"
-],
-"wait": [
-[
-2581018,
-"Kentavious Caldwell-Pope"
-],
-[
-5124612,
-"VJ Edgecombe"
-]
-],
-"started": false
-},
-{
-"mu": 0.7486336734330417,
-"q_under": 0.47969543147208116,
-"p_under": 0.48343738195733554,
-"ev": -0.05614606379758302,
-"bet_at": "+113",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-400"
-}
-],
-"key": "401910239:tpm:4871144",
+"key": "401910239:blk:2991230",
 "game_id": 401910239,
-"player_id": 4871144,
-"name": "Alperen Sengun",
-"market": "tpm",
+"player_id": 2991230,
+"name": "Fred VanVleet",
+"market": "blk",
 "line": 0.5,
-"dec": 1.9523809523809523,
-"updated": "2027-01-02T01:02Z",
+"dec": 1.3496503496503496,
+"updated": "2027-01-02T01:42Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "HOU",
 "opp": "DAL",
@@ -5042,19 +4939,19 @@
 "started": false
 },
 {
-"mu": 1.8922131774490556,
-"q_under": 0.45811518324607337,
-"p_under": 0.4618283591114556,
-"ev": -0.057870147412630635,
-"bet_at": "+123",
+"mu": 1.892213177449055,
+"q_under": 0.45494346518445195,
+"p_under": 0.45936274797555376,
+"ev": -0.053712739170359236,
+"bet_at": "+124",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+453"
+"bet_at": "+458"
 },
 {
 "line": 2.5,
-"bet_at": "-215"
+"bet_at": "-213"
 }
 ],
 "key": "401910238:tpm:4351851",
@@ -5063,7 +4960,7 @@
 "name": "Anfernee Simons",
 "market": "tpm",
 "line": 1.5,
-"dec": 2.04,
+"dec": 2.06,
 "updated": "2027-01-01T10:50Z",
 "start": "2027-01-02T01:00:00+00:00",
 "team": "PHI",
@@ -5085,19 +4982,166 @@
 "started": false
 },
 {
+"mu": 2.9334890991537357,
+"q_under": 0.46086548976722386,
+"p_under": 0.46611589687033406,
+"ev": -0.05378472935322176,
+"bet_at": "+121",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+300"
+},
+{
+"line": 3.5,
+"bet_at": "-176"
+}
+],
+"key": "401910238:tpm:4395725",
+"game_id": 401910238,
+"player_id": 4395725,
+"name": "Tyler Herro",
+"market": "tpm",
+"line": 2.5,
+"dec": 2.0300000000000002,
+"updated": "2027-01-01T22:00Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "MIL",
+"opp": "PHI",
+"game": "PHI @ MIL",
+"flags": [
+"Waiting on teammate: Ryan Rollins (questionable)"
+],
+"wait": [
+[
+4591725,
+"Ryan Rollins"
+]
+],
+"started": false
+},
+{
+"mu": 1.1408075743170096,
+"q_under": 0.34420723147156385,
+"p_under": 0.34649927731981045,
+"ev": -0.05405697291691747,
+"bet_at": "+197",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-202"
+}
+],
+"key": "401910239:tpm:4433192",
+"game_id": 401910239,
+"player_id": 4433192,
+"name": "Tari Eason",
+"market": "tpm",
+"line": 0.5,
+"dec": 2.73,
+"updated": "2027-01-02T01:43Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"He's questionable: confirm he's active",
+"Waiting on teammate: Marcus Smart (questionable)"
+],
+"wait": [
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
+},
+{
+"mu": 1.501509772040864,
+"q_under": 0.5621716287215411,
+"p_under": 0.5666887826784937,
+"ev": -0.05551869553584399,
+"bet_at": "-122",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+309"
+},
+{
+"line": 2.5,
+"bet_at": "-343"
+}
+],
+"key": "401910238:tpm:5124612",
+"game_id": 401910238,
+"player_id": 5124612,
+"name": "VJ Edgecombe",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.6666666666666665,
+"updated": "2027-01-01T10:44Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "PHI",
+"opp": "MIL",
+"game": "PHI @ MIL",
+"flags": [
+"He's questionable: confirm he's active",
+"Waiting on teammate: Kentavious Caldwell-Pope (questionable)"
+],
+"wait": [
+[
+2581018,
+"Kentavious Caldwell-Pope"
+]
+],
+"started": false
+},
+{
+"mu": 2.0812705039833297,
+"q_under": 0.41814495691839837,
+"p_under": 0.420622670337917,
+"ev": -0.05780521844306585,
+"bet_at": "+145",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+530"
+},
+{
+"line": 2.5,
+"bet_at": "-179"
+}
+],
+"key": "401910237:tpm:4065778",
+"game_id": 401910237,
+"player_id": 4065778,
+"name": "Max Strus",
+"market": "tpm",
+"line": 1.5,
+"dec": 2.24,
+"updated": "2027-01-02T01:35Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "LAC",
+"opp": "TOR",
+"game": "LAC @ TOR",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 18.459802374886255,
-"q_under": 0.48581617766250607,
-"p_under": 0.4886028594967373,
-"ev": -0.05898708541369102,
-"bet_at": "+111",
+"q_under": 0.47881355932203395,
+"p_under": 0.4824449662012319,
+"ev": -0.058083637416642464,
+"bet_at": "+113",
 "alts": [
 {
 "line": 15.5,
-"bet_at": "+137"
+"bet_at": "+140"
 },
 {
 "line": 17.5,
-"bet_at": "-111"
+"bet_at": "-108"
 }
 ],
 "key": "401910236:pr:6478",
@@ -5106,7 +5150,7 @@
 "name": "Nikola Vucevic",
 "market": "pr",
 "line": 16.5,
-"dec": 1.925925925925926,
+"dec": 1.9523809523809523,
 "updated": "2027-01-01T21:35Z",
 "start": "2027-01-02T00:30:00+00:00",
 "team": "ORL",
@@ -5117,10 +5161,78 @@
 "started": false
 },
 {
+"mu": 2.8546414458055285,
+"q_under": 0.48581617766250607,
+"p_under": 0.48893501286247165,
+"ev": -0.05834738263523975,
+"bet_at": "+111",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+275"
+},
+{
+"line": 3.5,
+"bet_at": "-193"
+}
+],
+"key": "401910237:tpm:4395724",
+"game_id": 401910237,
+"player_id": 4395724,
+"name": "Immanuel Quickley",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.925925925925926,
+"updated": "2027-01-01T09:51Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "TOR",
+"opp": "LAC",
+"game": "LAC @ TOR",
+"flags": [
+"He's questionable: confirm he's active"
+],
+"wait": [],
+"started": false
+},
+{
+"mu": 23.339709346880287,
+"q_under": 0.4919057833178194,
+"p_under": 0.4949182625721509,
+"ev": -0.0592094288042897,
+"bet_at": "+108",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+131"
+},
+{
+"line": 22.5,
+"bet_at": "-112"
+}
+],
+"key": "401910237:pr:4395724",
+"game_id": 401910237,
+"player_id": 4395724,
+"name": "Immanuel Quickley",
+"market": "pr",
+"line": 21.5,
+"dec": 1.900900900900901,
+"updated": "2027-01-01T11:59Z",
+"start": "2027-01-02T00:30:00+00:00",
+"team": "TOR",
+"opp": "LAC",
+"game": "LAC @ TOR",
+"flags": [
+"He's questionable: confirm he's active"
+],
+"wait": [],
+"started": false
+},
+{
 "mu": 0.5761377513169077,
-"q_under": 0.5768551093529612,
-"p_under": 0.5791471777330461,
-"ev": -0.06113407833338491,
+"q_under": 0.576271186440678,
+"p_under": 0.578852044781764,
+"ev": -0.05936542722963356,
 "bet_at": "-128",
 "alts": [
 {
@@ -5134,7 +5246,7 @@
 "name": "Amen Thompson",
 "market": "blk",
 "line": 0.5,
-"dec": 1.62111801242236,
+"dec": 1.625,
 "updated": "2027-01-01T22:54Z",
 "start": "2027-01-02T01:30:00+00:00",
 "team": "HOU",
@@ -5156,19 +5268,62 @@
 "started": false
 },
 {
-"mu": 2.049293607075674,
-"q_under": 0.4312167075336095,
-"p_under": 0.43243140555064596,
-"ev": -0.06162384995509829,
+"mu": 24.760735832201835,
+"q_under": 0.5191532258064516,
+"p_under": 0.5222928148001384,
+"ev": -0.059872933359750746,
+"bet_at": "-103",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+118"
+},
+{
+"line": 24.5,
+"bet_at": "-124"
+}
+],
+"key": "401910238:pr:1966",
+"game_id": 401910238,
+"player_id": 1966,
+"name": "LeBron James",
+"market": "pr",
+"line": 23.5,
+"dec": 1.8,
+"updated": "2027-01-02T01:46Z",
+"start": "2027-01-02T01:00:00+00:00",
+"team": "PHI",
+"opp": "MIL",
+"game": "PHI @ MIL",
+"flags": [
+"Waiting on teammates: Kentavious Caldwell-Pope, VJ Edgecombe (questionable)"
+],
+"wait": [
+[
+2581018,
+"Kentavious Caldwell-Pope"
+],
+[
+5124612,
+"VJ Edgecombe"
+]
+],
+"started": false
+},
+{
+"mu": 2.0492936070756738,
+"q_under": 0.4318405930157435,
+"p_under": 0.43291604642860415,
+"ev": -0.06057217924992897,
 "bet_at": "+138",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+506"
+"bet_at": "+505"
 },
 {
 "line": 2.5,
-"bet_at": "-188"
+"bet_at": "-189"
 }
 ],
 "key": "401910238:tpm:4591725",
@@ -5190,7 +5345,46 @@
 "started": false
 },
 {
-"mu": 1.5892372659066336,
+"mu": 0.7486336734330418,
+"q_under": 0.4898785425101214,
+"p_under": 0.491345121927492,
+"ev": -0.06197749450206069,
+"bet_at": "+110",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-411"
+}
+],
+"key": "401910239:tpm:4871144",
+"game_id": 401910239,
+"player_id": 4871144,
+"name": "Alperen Sengun",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.9090909090909092,
+"updated": "2027-01-02T01:02Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
+],
+"wait": [
+[
+4433192,
+"Tari Eason"
+],
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
+},
+{
+"mu": 1.5892372659066334,
 "q_under": 0.5522607163828537,
 "p_under": 0.5532197735966504,
 "ev": -0.06259982807234232,
@@ -5234,18 +5428,18 @@
 },
 {
 "mu": 19.818703926261477,
-"q_under": 0.48581617766250607,
-"p_under": 0.48645108632359657,
-"ev": -0.06313124115455471,
-"bet_at": "+112",
+"q_under": 0.48784883956417835,
+"p_under": 0.4882378983281497,
+"ev": -0.06383742430657535,
+"bet_at": "+111",
 "alts": [
 {
 "line": 16.5,
-"bet_at": "+137"
+"bet_at": "+136"
 },
 {
 "line": 18.5,
-"bet_at": "-109"
+"bet_at": "-110"
 }
 ],
 "key": "401910238:pr:4591725",
@@ -5254,7 +5448,7 @@
 "name": "Ryan Rollins",
 "market": "pr",
 "line": 17.5,
-"dec": 1.925925925925926,
+"dec": 1.9174311926605505,
 "updated": "2027-01-01T22:21Z",
 "start": "2027-01-02T01:00:00+00:00",
 "team": "MIL",
@@ -5269,8 +5463,8 @@
 {
 "mu": 45.031842178476325,
 "q_under": 0.5162199424192044,
-"p_under": 0.5155824933516313,
-"ev": -0.06524474782590417,
+"p_under": 0.5155824933516314,
+"ev": -0.06524474782590406,
 "bet_at": "-100",
 "alts": [
 {
@@ -5300,18 +5494,18 @@
 },
 {
 "mu": 28.60878888954391,
-"q_under": 0.5141838223374939,
-"p_under": 0.5128131791138366,
-"ev": -0.0668481494813793,
-"bet_at": "+101",
+"q_under": 0.48378005758079556,
+"p_under": 0.480159734519261,
+"ev": -0.07109285004217736,
+"bet_at": "+115",
 "alts": [
 {
-"line": 25.5,
-"bet_at": "+122"
+"line": 24.5,
+"bet_at": "+139"
 },
 {
-"line": 27.5,
-"bet_at": "-120"
+"line": 26.5,
+"bet_at": "-106"
 }
 ],
 "key": "401910240:pr:4066336",
@@ -5319,9 +5513,9 @@
 "player_id": 4066336,
 "name": "Lauri Markkanen",
 "market": "pr",
-"line": 26.5,
-"dec": 1.819672131147541,
-"updated": "2027-01-02T00:38Z",
+"line": 25.5,
+"dec": 1.9345794392523366,
+"updated": "2027-01-02T00:43Z",
 "start": "2027-01-02T02:30:00+00:00",
 "team": "UTAH",
 "opp": "BOS",
@@ -5331,7 +5525,7 @@
 "started": false
 },
 {
-"mu": 3.3755800182995688,
+"mu": 3.3755800182995674,
 "q_under": 0.58835188290898,
 "p_under": 0.5841308457787737,
 "ev": -0.0722627743513593,
@@ -5363,7 +5557,7 @@
 "started": true
 },
 {
-"mu": 3.8309426754058737,
+"mu": 3.830942675405873,
 "q_under": 0.5363398589205042,
 "p_under": 0.5311982157724902,
 "ev": -0.07238520529281578,
@@ -5395,46 +5589,7 @@
 "started": false
 },
 {
-"mu": 0.6224241428887357,
-"q_under": 0.5802008012897253,
-"p_under": 0.5746703561060915,
-"ev": -0.07277114321532474,
-"bet_at": "-126",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "-597"
-}
-],
-"key": "401910239:tpm:4684740",
-"game_id": 401910239,
-"player_id": 4684740,
-"name": "Amen Thompson",
-"market": "tpm",
-"line": 0.5,
-"dec": 1.6134969325153374,
-"updated": "2027-01-02T01:02Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "HOU",
-"opp": "DAL",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
-"started": false
-},
-{
-"mu": 1.803521460222487,
+"mu": 1.8035214602224865,
 "q_under": 0.5244090964566128,
 "p_under": 0.518407693270098,
 "ev": -0.07339727265895879,
@@ -5477,7 +5632,7 @@
 "started": false
 },
 {
-"mu": 2.5300553060042636,
+"mu": 2.530055306004263,
 "q_under": 0.6012291860215822,
 "p_under": 0.5936322995985908,
 "ev": -0.07472954420107913,
@@ -5509,50 +5664,7 @@
 "started": false
 },
 {
-"mu": 2.610517765562387,
-"q_under": 0.5851269573897311,
-"p_under": 0.5772702709861559,
-"ev": -0.07497655372097911,
-"bet_at": "-128",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+196"
-},
-{
-"line": 3.5,
-"bet_at": "-275"
-}
-],
-"key": "401910239:tpm:2991230",
-"game_id": 401910239,
-"player_id": 2991230,
-"name": "Fred VanVleet",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.6024096385542168,
-"updated": "2027-01-01T07:43Z",
-"start": "2027-01-02T01:30:00+00:00",
-"team": "HOU",
-"opp": "DAL",
-"game": "DAL @ HOU",
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
-"started": false
-},
-{
-"mu": 19.305185377597287,
+"mu": 19.305185377597297,
 "q_under": 0.5203045685279188,
 "p_under": 0.5136081543241766,
 "ev": -0.0755053222164821,
@@ -5584,10 +5696,49 @@
 "started": false
 },
 {
+"mu": 0.6224241428887358,
+"q_under": 0.5909989586320349,
+"p_under": 0.5830914939119776,
+"ev": -0.07591932836171977,
+"bet_at": "-130",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "-615"
+}
+],
+"key": "401910239:tpm:4684740",
+"game_id": 401910239,
+"player_id": 4684740,
+"name": "Amen Thompson",
+"market": "tpm",
+"line": 0.5,
+"dec": 1.5847953216374269,
+"updated": "2027-01-02T01:02Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
+],
+"wait": [
+[
+4433192,
+"Tari Eason"
+],
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
+},
+{
 "mu": 1.7526432603549675,
 "q_under": 0.5477320922551467,
-"p_under": 0.5395591958191615,
-"ev": -0.07777470785519203,
+"p_under": 0.5395591958191616,
+"ev": -0.07777470785519192,
 "bet_at": "-110",
 "alts": [
 {
@@ -5616,7 +5767,7 @@
 "started": false
 },
 {
-"mu": 2.345771400878792,
+"mu": 2.345771400878791,
 "q_under": 0.4058694973462378,
 "p_under": 0.3983034084729923,
 "ev": -0.07991912642738785,
@@ -5653,6 +5804,49 @@
 ]
 ],
 "started": true
+},
+{
+"mu": 2.610517765562387,
+"q_under": 0.6042086285336,
+"p_under": 0.5921941514565738,
+"ev": -0.08062675934089925,
+"bet_at": "-135",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+185"
+},
+{
+"line": 3.5,
+"bet_at": "-291"
+}
+],
+"key": "401910239:tpm:2991230",
+"game_id": 401910239,
+"player_id": 2991230,
+"name": "Fred VanVleet",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.5524861878453038,
+"updated": "2027-01-01T07:43Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
+],
+"wait": [
+[
+4433192,
+"Tari Eason"
+],
+[
+2990992,
+"Marcus Smart"
+]
+],
+"started": false
 },
 {
 "mu": 2.2303278398048456,
@@ -5717,6 +5911,46 @@
 "flags": [],
 "wait": [],
 "started": true
+},
+{
+"mu": 1.6097256562641467,
+"q_under": 0.6232712194381937,
+"p_under": 0.6073844738821492,
+"ev": -0.08585569082383593,
+"bet_at": "-144",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+259"
+},
+{
+"line": 2.5,
+"bet_at": "-388"
+}
+],
+"key": "401910239:tpm:2990992",
+"game_id": 401910239,
+"player_id": 2990992,
+"name": "Marcus Smart",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.5050505050505052,
+"updated": "2027-01-02T01:27Z",
+"start": "2027-01-02T01:30:00+00:00",
+"team": "HOU",
+"opp": "DAL",
+"game": "DAL @ HOU",
+"flags": [
+"He's questionable: confirm he's active",
+"Waiting on teammate: Tari Eason (questionable)"
+],
+"wait": [
+[
+4433192,
+"Tari Eason"
+]
+],
+"started": false
 }
 ],
 "plays": [
@@ -5755,23 +5989,23 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T16:26-06:00",
+"ts": "2027-01-01T16:56-06:00",
 "line": 2.5,
-"dec": 1.6849315068493151,
-"price": "-146",
-"ev": 0.025674324214659983,
-"mu": 1.657080785588512,
-"p_under": 0.6087335420135787,
-"q_under": 0.5548317046688382,
-"bet_at": "-145",
+"dec": 1.5780346820809248,
+"price": "-173",
+"ev": 0.0056209599554479794,
+"mu": 1.6570807855885115,
+"p_under": 0.6372616339644415,
+"q_under": 0.5930839171262483,
+"bet_at": "-162",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+195"
+"bet_at": "+173"
 },
 {
 "line": 3.5,
-"bet_at": "-372"
+"bet_at": "-414"
 }
 ],
 "updated": "2027-01-01T07:42Z"
@@ -5832,23 +6066,23 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T16:26-06:00",
+"ts": "2027-01-01T16:56-06:00",
 "line": 18.5,
-"dec": 1.9090909090909092,
-"price": "-110",
-"ev": 0.04218763930167402,
+"dec": 1.8928571428571428,
+"price": "-112",
+"ev": 0.04005006278187695,
 "mu": 12.731458982706954,
-"p_under": 0.5459078110627816,
-"q_under": 0.4908312958435208,
-"bet_at": "-113",
+"p_under": 0.5494604105262746,
+"q_under": 0.49490917976704407,
+"bet_at": "-114",
 "alts": [
 {
 "line": 17.5,
-"bet_at": "+111"
+"bet_at": "+110"
 },
 {
 "line": 19.5,
-"bet_at": "-142"
+"bet_at": "-144"
 }
 ],
 "updated": "2027-01-01T21:19Z"
@@ -5909,26 +6143,26 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T16:26-06:00",
-"line": 14.5,
-"dec": 1.7751937984496124,
-"price": "-129",
-"ev": 0.013052167953796934,
-"mu": 10.156878658247496,
-"p_under": 0.5706713085853267,
-"q_under": 0.5273190869354054,
-"bet_at": "-124",
+"ts": "2027-01-01T16:56-06:00",
+"line": 13.5,
+"dec": 1.9615384615384617,
+"price": "-104",
+"ev": 0.018327641017301888,
+"mu": 10.156878658247491,
+"p_under": 0.51914742483235,
+"q_under": 0.47677518377898054,
+"bet_at": "-102",
 "alts": [
 {
-"line": 13.5,
-"bet_at": "+102"
+"line": 12.5,
+"bet_at": "+125"
 },
 {
-"line": 15.5,
-"bet_at": "-158"
+"line": 14.5,
+"bet_at": "-129"
 }
 ],
-"updated": "2027-01-01T20:57Z"
+"updated": "2027-01-02T01:20Z"
 },
 "ok": false,
 "flags": [
@@ -5982,12 +6216,12 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T16:26-06:00",
+"ts": "2027-01-01T16:56-06:00",
 "line": 0.5,
 "dec": 2.2199999999999998,
 "price": "+122",
 "ev": 0.010502727908800802,
-"mu": 0.7629023719713754,
+"mu": 0.7629023719713753,
 "p_under": 0.45518140896792836,
 "q_under": 0.421465800141561,
 "bet_at": "+126",
@@ -6047,24 +6281,24 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T16:26-06:00",
+"ts": "2027-01-01T16:56-06:00",
 "line": 0.5,
-"dec": 1.8547008547008548,
-"price": "-117",
-"ev": 0.06097106625349902,
+"dec": 1.7352941176470589,
+"price": "-136",
+"ev": 0.02275077758871147,
 "mu": 0.47410578245075025,
-"p_under": 0.5720443076113335,
-"q_under": 0.5040451438048623,
-"bet_at": "-125",
+"p_under": 0.5893818040341727,
+"q_under": 0.5391345102327763,
+"bet_at": "-134",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "-617"
+"bet_at": "-654"
 }
 ],
 "updated": "2027-01-01T22:50Z"
 },
-"ok": true,
+"ok": false,
 "flags": [
 "Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
 ],
@@ -6083,7 +6317,7 @@
 "Cooper Flagg"
 ]
 ],
-"status": "pending"
+"status": "faded"
 },
 {
 "key": "401910239:blk:5211175",
@@ -6116,24 +6350,24 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T16:26-06:00",
+"ts": "2027-01-01T16:56-06:00",
 "line": 0.5,
-"dec": 2.12,
-"price": "+112",
-"ev": 0.059164687960479245,
-"mu": 0.6173073787994193,
-"p_under": 0.49960598488701846,
-"q_under": 0.44080158617759524,
-"bet_at": "+106",
+"dec": 1.8547008547008548,
+"price": "-117",
+"ev": -0.01381926565737468,
+"mu": 0.6173073787994194,
+"p_under": 0.5317195664427979,
+"q_under": 0.5040451438048623,
+"bet_at": "-107",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "-434"
+"bet_at": "-485"
 }
 ],
 "updated": "2027-01-01T22:50Z"
 },
-"ok": true,
+"ok": false,
 "flags": [
 "Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
 ],
@@ -6152,7 +6386,7 @@
 "Cooper Flagg"
 ]
 ],
-"status": "pending"
+"status": "faded"
 },
 {
 "key": "401910237:blk:5093267",
@@ -6189,52 +6423,39 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T16:26-06:00",
+"ts": "2027-01-01T16:56-06:00",
 "line": 1.5,
 "dec": 1.7194244604316546,
 "price": "-139",
-"ev": 0.039200631001901076,
-"mu": 1.223583161044829,
-"p_under": 0.6043886515031978,
+"ev": 0.02450971615528097,
+"mu": 1.2732071639961537,
+"p_under": 0.5958445629522345,
 "q_under": 0.5438496039698444,
-"bet_at": "-142",
+"bet_at": "-137",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+279"
+"bet_at": "+287"
 },
 {
 "line": 2.5,
-"bet_at": "-417"
+"bet_at": "-399"
 }
 ],
 "updated": "2027-01-01T16:22Z"
 },
-"ok": true,
+"ok": false,
 "flags": [
-"Waiting on teammates: Immanuel Quickley, Jakob Poeltl (questionable)",
-"Waiting on teammates: Jamal Shead, Allen Graves (no DraftKings props posted, may be sitting)"
+"Waiting on teammate: Immanuel Quickley (questionable)"
 ],
 "start": "2027-01-02T00:30:00+00:00",
 "wait": [
 [
 4395724,
 "Immanuel Quickley"
-],
-[
-3134908,
-"Jakob Poeltl"
-],
-[
-4432241,
-"Jamal Shead"
-],
-[
-5149115,
-"Allen Graves"
 ]
 ],
-"status": "pending"
+"status": "faded"
 },
 {
 "key": "401910235:blk:5160992",
