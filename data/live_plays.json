@@ -2453,5 +2453,212 @@
 "start": "2027-01-02T01:30:00+00:00",
 "wait": [],
 "status": "faded"
+},
+"401910244:tpm:4431772": {
+"key": "401910244:tpm:4431772",
+"game_id": 401910244,
+"player_id": 4431772,
+"name": "Myron Gardner",
+"market": "tpm",
+"team": "MIA",
+"opp": "NO",
+"game": "MIA @ NO",
+"date": "2027-01-02",
+"first": {
+"ts": "2027-01-02T00:51-06:00",
+"line": 1.5,
+"dec": 1.925925925925926,
+"price": "-108",
+"ev": 0.0731525955082939,
+"mu": 0.9181131776536784,
+"p_under": 0.5572138476677679,
+"q_under": 0.48581617766250607,
+"bet_at": "-118",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+375"
+},
+{
+"line": 2.5,
+"bet_at": "-425"
+}
+],
+"updated": "2027-01-02T08:34Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-02T00:51-06:00",
+"line": 1.5,
+"dec": 1.925925925925926,
+"price": "-108",
+"ev": 0.0731525955082939,
+"mu": 0.9181131776536784,
+"p_under": 0.5572138476677679,
+"q_under": 0.48581617766250607,
+"bet_at": "-118",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+375"
+},
+{
+"line": 2.5,
+"bet_at": "-425"
+}
+],
+"updated": "2027-01-02T08:34Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammate: Pelle Larsson (questionable)"
+],
+"start": "2027-01-03T00:00:00+00:00",
+"wait": [
+[
+4601025,
+"Pelle Larsson"
+]
+],
+"status": "pending"
+},
+"401910244:pr:4431772": {
+"key": "401910244:pr:4431772",
+"game_id": 401910244,
+"player_id": 4431772,
+"name": "Myron Gardner",
+"market": "pr",
+"team": "MIA",
+"opp": "NO",
+"game": "MIA @ NO",
+"date": "2027-01-02",
+"first": {
+"ts": "2027-01-02T00:51-06:00",
+"line": 14.5,
+"dec": 1.8695652173913042,
+"price": "-115",
+"ev": 0.05587429073446737,
+"mu": 8.353365991629026,
+"p_under": 0.5647699694626221,
+"q_under": 0.5,
+"bet_at": "-121",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+108"
+},
+{
+"line": 15.5,
+"bet_at": "-159"
+}
+],
+"updated": "2027-01-02T08:53Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-02T00:51-06:00",
+"line": 14.5,
+"dec": 1.8695652173913042,
+"price": "-115",
+"ev": 0.05587429073446737,
+"mu": 8.353365991629026,
+"p_under": 0.5647699694626221,
+"q_under": 0.5,
+"bet_at": "-121",
+"alts": [
+{
+"line": 13.5,
+"bet_at": "+108"
+},
+{
+"line": 15.5,
+"bet_at": "-159"
+}
+],
+"updated": "2027-01-02T08:53Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammate: Pelle Larsson (questionable)"
+],
+"start": "2027-01-03T00:00:00+00:00",
+"wait": [
+[
+4601025,
+"Pelle Larsson"
+]
+],
+"status": "pending"
+},
+"401910246:pr:4395626": {
+"key": "401910246:pr:4395626",
+"game_id": 401910246,
+"player_id": 4395626,
+"name": "Tre Jones",
+"market": "pr",
+"team": "CHI",
+"opp": "LAL",
+"game": "LAL @ CHI",
+"date": "2027-01-02",
+"first": {
+"ts": "2027-01-02T00:51-06:00",
+"line": 18.5,
+"dec": 1.8064516129032258,
+"price": "-124",
+"ev": 0.030767194134376785,
+"mu": 12.621710869609668,
+"p_under": 0.5706032681815301,
+"q_under": 0.5182600227235838,
+"bet_at": "-124",
+"alts": [
+{
+"line": 17.5,
+"bet_at": "+101"
+},
+{
+"line": 19.5,
+"bet_at": "-156"
+}
+],
+"updated": "2027-01-02T08:18Z"
+},
+"result": null,
+"counted": null,
+"last": {
+"ts": "2027-01-02T00:51-06:00",
+"line": 18.5,
+"dec": 1.8064516129032258,
+"price": "-124",
+"ev": 0.030767194134376785,
+"mu": 12.621710869609668,
+"p_under": 0.5706032681815301,
+"q_under": 0.5182600227235838,
+"bet_at": "-124",
+"alts": [
+{
+"line": 17.5,
+"bet_at": "+101"
+},
+{
+"line": 19.5,
+"bet_at": "-156"
+}
+],
+"updated": "2027-01-02T08:18Z"
+},
+"ok": true,
+"flags": [
+"Waiting on teammate: Josh Giddey (questionable)"
+],
+"start": "2027-01-03T01:00:00+00:00",
+"wait": [
+[
+4871145,
+"Josh Giddey"
+]
+],
+"status": "pending"
 }
 }
