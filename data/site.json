@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01T19:49-06:00",
+"updated": "2027-01-01T20:15-06:00",
 "today": "2027-01-01",
 "box_latest": "2026-12-31",
 "warnings": [],
@@ -504,6 +504,38 @@
 ],
 "props": [
 {
+"mu": 6.733469027237525,
+"q_under": 0.47881355932203395,
+"p_under": 0.5212700801196237,
+"ev": 0.017717775471646213,
+"bet_at": "-102",
+"alts": [
+{
+"line": 8.5,
+"bet_at": "+129"
+},
+{
+"line": 10.5,
+"bet_at": "-136"
+}
+],
+"key": "401910240:pr:4065663",
+"game_id": 401910240,
+"player_id": 4065663,
+"name": "Josh Okogie",
+"market": "pr",
+"line": 9.5,
+"dec": 1.9523809523809523,
+"updated": "2027-01-02T04:49Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 1.3478878386695314,
 "q_under": 0.5302041802585478,
 "p_under": 0.576638144658838,
@@ -575,29 +607,29 @@
 "started": true
 },
 {
-"mu": 2.014119541373465,
-"q_under": 0.5162199424192044,
-"p_under": 0.5557366758462914,
-"ev": 0.007555111493682709,
-"bet_at": "-117",
+"mu": 0.8794184487472186,
+"q_under": 0.5977145522388059,
+"p_under": 0.645368275134661,
+"ev": 0.012054795097536708,
+"bet_at": "-168",
 "alts": [
 {
-"line": 1.5,
-"bet_at": "+226"
+"line": 0.5,
+"bet_at": "+265"
 },
 {
-"line": 3.5,
-"bet_at": "-279"
+"line": 2.5,
+"bet_at": "-596"
 }
 ],
-"key": "401910240:tpm:4065804",
+"key": "401910240:tpm:4277951",
 "game_id": 401910240,
-"player_id": 4065804,
-"name": "Sam Hauser",
+"player_id": 4277951,
+"name": "Luka Garza",
 "market": "tpm",
-"line": 2.5,
-"dec": 1.8130081300813008,
-"updated": "2027-01-01T22:23Z",
+"line": 1.5,
+"dec": 1.5681818181818183,
+"updated": "2027-01-02T05:04Z",
 "start": "2027-01-02T02:30:00+00:00",
 "team": "BOS",
 "opp": "UTAH",
@@ -646,64 +678,32 @@
 "started": true
 },
 {
-"mu": 6.733469027237525,
-"q_under": 0.47268091306459437,
-"p_under": 0.5071308609335001,
-"ev": 0.0043179794957552975,
-"bet_at": "+103",
+"mu": 11.56184625286411,
+"q_under": 0.4959548561951378,
+"p_under": 0.5316569422546549,
+"ev": 0.002149811506561905,
+"bet_at": "-107",
 "alts": [
 {
-"line": 7.5,
-"bet_at": "+137"
+"line": 13.5,
+"bet_at": "+118"
 },
 {
-"line": 9.5,
-"bet_at": "-128"
+"line": 15.5,
+"bet_at": "-134"
 }
 ],
-"key": "401910240:pr:4065663",
+"key": "401910240:pr:4277919",
 "game_id": 401910240,
-"player_id": 4065663,
-"name": "Josh Okogie",
+"player_id": 4277919,
+"name": "Mo Bamba",
 "market": "pr",
-"line": 8.5,
-"dec": 1.9803921568627452,
-"updated": "2027-01-01T22:08Z",
+"line": 14.5,
+"dec": 1.8849557522123894,
+"updated": "2027-01-02T04:53Z",
 "start": "2027-01-02T02:30:00+00:00",
 "team": "UTAH",
 "opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 10.178656351010856,
-"q_under": 0.5141838223374939,
-"p_under": 0.55168416800594,
-"ev": 0.0038843057157269545,
-"bet_at": "-115",
-"alts": [
-{
-"line": 12.5,
-"bet_at": "+110"
-},
-{
-"line": 14.5,
-"bet_at": "-146"
-}
-],
-"key": "401910240:pr:4065804",
-"game_id": 401910240,
-"player_id": 4065804,
-"name": "Sam Hauser",
-"market": "pr",
-"line": 13.5,
-"dec": 1.819672131147541,
-"updated": "2027-01-01T23:35Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
 "game": "BOS @ UTAH",
 "flags": [],
 "wait": [],
@@ -766,38 +766,6 @@
 "started": true
 },
 {
-"mu": 24.868714551905782,
-"q_under": 0.5071288903372984,
-"p_under": 0.5400641748626254,
-"ev": -0.0022543210165056893,
-"bet_at": "-110",
-"alts": [
-{
-"line": 27.5,
-"bet_at": "+109"
-},
-{
-"line": 29.5,
-"bet_at": "-133"
-}
-],
-"key": "401910240:pr:4251",
-"game_id": 401910240,
-"player_id": 4251,
-"name": "Paul George",
-"market": "pr",
-"line": 28.5,
-"dec": 1.847457627118644,
-"updated": "2027-01-02T00:23Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 11.2425957057645,
 "q_under": 0.4908312958435208,
 "p_under": 0.5225665334203229,
@@ -830,6 +798,38 @@
 "started": true
 },
 {
+"mu": 9.82627102897322,
+"q_under": 0.5162199424192044,
+"p_under": 0.549018709519939,
+"ev": -0.004624616073606536,
+"bet_at": "-114",
+"alts": [
+{
+"line": 11.5,
+"bet_at": "+112"
+},
+{
+"line": 13.5,
+"bet_at": "-145"
+}
+],
+"key": "401910240:pr:4277951",
+"game_id": 401910240,
+"player_id": 4277951,
+"name": "Luka Garza",
+"market": "pr",
+"line": 12.5,
+"dec": 1.8130081300813008,
+"updated": "2027-01-02T05:06Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 16.3877156149561,
 "q_under": 0.48173997727641615,
 "p_under": 0.5109799136654375,
@@ -860,6 +860,38 @@
 "flags": [],
 "wait": [],
 "started": true
+},
+{
+"mu": 24.868714551905782,
+"q_under": 0.4908312958435208,
+"p_under": 0.5200062438790887,
+"ev": -0.00726080713992161,
+"bet_at": "-102",
+"alts": [
+{
+"line": 26.5,
+"bet_at": "+118"
+},
+{
+"line": 28.5,
+"bet_at": "-123"
+}
+],
+"key": "401910240:pr:4251",
+"game_id": 401910240,
+"player_id": 4251,
+"name": "Paul George",
+"market": "pr",
+"line": 27.5,
+"dec": 1.9090909090909092,
+"updated": "2027-01-02T03:35Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
 },
 {
 "mu": 0.7308383388037898,
@@ -920,38 +952,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 1.6484323754603278,
-"q_under": 0.4300893911283522,
-"p_under": 0.45439451135493136,
-"ev": -0.009419965246249773,
-"bet_at": "+127",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+476"
-},
-{
-"line": 2.5,
-"bet_at": "-219"
-}
-],
-"key": "401910240:tpm:4593841",
-"game_id": 401910240,
-"player_id": 4593841,
-"name": "Baylor Scheierman",
-"market": "tpm",
-"line": 1.5,
-"dec": 2.1799999999999997,
-"updated": "2027-01-01T22:24Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 16.68086328230736,
@@ -1096,51 +1096,19 @@
 "started": true
 },
 {
-"mu": 19.601820197530557,
-"q_under": 0.48173997727641615,
-"p_under": 0.5087180187113656,
-"ev": -0.011359322126968774,
-"bet_at": "+102",
-"alts": [
-{
-"line": 20.5,
-"bet_at": "+124"
-},
-{
-"line": 22.5,
-"bet_at": "-118"
-}
-],
-"key": "401910240:pr:4397424",
-"game_id": 401910240,
-"player_id": 4397424,
-"name": "Neemias Queta",
-"market": "pr",
-"line": 21.5,
-"dec": 1.9433962264150944,
-"updated": "2027-01-02T04:04Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 0.8699910181031,
-"q_under": 0.6546672247802428,
-"p_under": 0.6883194416862612,
-"ev": -0.012411235841451318,
-"bet_at": "-201",
+"q_under": 0.652395082662145,
+"p_under": 0.6866457276645527,
+"ev": -0.01219386546502943,
+"bet_at": "-200",
 "alts": [
 {
 "line": 0.5,
-"bet_at": "+220"
+"bet_at": "+222"
 },
 {
 "line": 2.5,
-"bet_at": "-700"
+"bet_at": "-696"
 }
 ],
 "key": "401910240:tpm:4065663",
@@ -1149,8 +1117,8 @@
 "name": "Josh Okogie",
 "market": "tpm",
 "line": 1.5,
-"dec": 1.434782608695652,
-"updated": "2027-01-01T22:08Z",
+"dec": 1.4385964912280702,
+"updated": "2027-01-02T05:05Z",
 "start": "2027-01-02T02:30:00+00:00",
 "team": "UTAH",
 "opp": "BOS",
@@ -1355,6 +1323,38 @@
 "started": true
 },
 {
+"mu": 19.601820197530557,
+"q_under": 0.4989820846905537,
+"p_under": 0.523863770207798,
+"ev": -0.0166066068029056,
+"bet_at": "-104",
+"alts": [
+{
+"line": 20.5,
+"bet_at": "+117"
+},
+{
+"line": 22.5,
+"bet_at": "-126"
+}
+],
+"key": "401910240:pr:4397424",
+"game_id": 401910240,
+"player_id": 4397424,
+"name": "Neemias Queta",
+"market": "pr",
+"line": 21.5,
+"dec": 1.8771929824561404,
+"updated": "2027-01-02T05:04Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 22.879817923354626,
 "q_under": 0.48378005758079556,
 "p_under": 0.5082363770483911,
@@ -1427,18 +1427,18 @@
 },
 {
 "mu": 19.29920707952483,
-"q_under": 0.5203045685279188,
-"p_under": 0.5444246899981096,
-"ev": -0.02003555800340273,
-"bet_at": "-112",
+"q_under": 0.48378005758079556,
+"p_under": 0.5063548855721443,
+"ev": -0.020416249407160136,
+"bet_at": "+103",
 "alts": [
 {
-"line": 20.5,
-"bet_at": "+108"
+"line": 19.5,
+"bet_at": "+126"
 },
 {
-"line": 22.5,
-"bet_at": "-136"
+"line": 21.5,
+"bet_at": "-117"
 }
 ],
 "key": "401910240:pr:3078576",
@@ -1446,9 +1446,9 @@
 "player_id": 3078576,
 "name": "Derrick White",
 "market": "pr",
-"line": 21.5,
-"dec": 1.8,
-"updated": "2027-01-02T00:23Z",
+"line": 20.5,
+"dec": 1.9345794392523366,
+"updated": "2027-01-02T04:02Z",
 "start": "2027-01-02T02:30:00+00:00",
 "team": "BOS",
 "opp": "UTAH",
@@ -1522,6 +1522,38 @@
 "started": true
 },
 {
+"mu": 2.4445415148552945,
+"q_under": 0.4908312958435208,
+"p_under": 0.5122210726360834,
+"ev": -0.02212340678565894,
+"bet_at": "+101",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+257"
+},
+{
+"line": 3.5,
+"bet_at": "-220"
+}
+],
+"key": "401910240:tpm:3078576",
+"game_id": 401910240,
+"player_id": 3078576,
+"name": "Derrick White",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.9090909090909092,
+"updated": "2027-01-01T22:18Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 12.014191758923584,
 "q_under": 0.5162199424192044,
 "p_under": 0.5388951453183337,
@@ -1554,61 +1586,29 @@
 "started": true
 },
 {
-"mu": 13.955113813385207,
-"q_under": 0.5121511604358217,
-"p_under": 0.5348958731698501,
-"ev": -0.023041421731100242,
-"bet_at": "-108",
+"mu": 21.48340953832659,
+"q_under": 0.5223540887660544,
+"p_under": 0.5446200921096064,
+"ev": -0.023141739549436213,
+"bet_at": "-112",
 "alts": [
 {
-"line": 14.5,
-"bet_at": "+115"
+"line": 22.5,
+"bet_at": "+108"
 },
 {
-"line": 16.5,
-"bet_at": "-134"
+"line": 24.5,
+"bet_at": "-136"
 }
 ],
-"key": "401910240:pr:4593841",
+"key": "401910240:pr:4066354",
 "game_id": 401910240,
-"player_id": 4593841,
-"name": "Baylor Scheierman",
+"player_id": 4066354,
+"name": "Payton Pritchard",
 "market": "pr",
-"line": 15.5,
-"dec": 1.8264462809917354,
-"updated": "2027-01-02T02:49Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
-"mu": 2.4445415148552945,
-"q_under": 0.4898785425101214,
-"p_under": 0.5114815728764255,
-"ev": -0.023535179054096744,
-"bet_at": "+101",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+258"
-},
-{
-"line": 3.5,
-"bet_at": "-220"
-}
-],
-"key": "401910240:tpm:3078576",
-"game_id": 401910240,
-"player_id": 3078576,
-"name": "Derrick White",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.9090909090909092,
-"updated": "2027-01-01T22:18Z",
+"line": 23.5,
+"dec": 1.7936507936507935,
+"updated": "2027-01-02T05:08Z",
 "start": "2027-01-02T02:30:00+00:00",
 "team": "BOS",
 "opp": "UTAH",
@@ -1772,8 +1772,15 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
 "started": true
 },
 {
@@ -1836,8 +1843,15 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
 "started": true
 },
 {
@@ -1963,8 +1977,15 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
 "started": true
 },
 {
@@ -2035,38 +2056,6 @@
 "started": true
 },
 {
-"mu": 15.766986739581677,
-"q_under": 0.5071288903372984,
-"p_under": 0.5246647184818565,
-"ev": -0.030704164160638037,
-"bet_at": "-104",
-"alts": [
-{
-"line": 15.5,
-"bet_at": "+119"
-},
-{
-"line": 17.5,
-"bet_at": "-127"
-}
-],
-"key": "401910240:pr:5105839",
-"game_id": 401910240,
-"player_id": 5105839,
-"name": "Brice Sensabaugh",
-"market": "pr",
-"line": 16.5,
-"dec": 1.847457627118644,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 11.713500954572536,
 "q_under": 0.47062398703403563,
 "p_under": 0.48689755715582017,
@@ -2097,38 +2086,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 21.48340953832659,
-"q_under": 0.5060689431946916,
-"p_under": 0.5244668089177744,
-"ev": -0.0310697936942812,
-"bet_at": "-104",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+117"
-},
-{
-"line": 23.5,
-"bet_at": "-125"
-}
-],
-"key": "401910240:pr:4066354",
-"game_id": 401910240,
-"player_id": 4066354,
-"name": "Payton Pritchard",
-"market": "pr",
-"line": 22.5,
-"dec": 1.847457627118644,
-"updated": "2027-01-02T02:50Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 1.2312604268039788,
@@ -2222,8 +2179,15 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
 "started": true
 },
 {
@@ -2454,6 +2418,38 @@
 "started": true
 },
 {
+"mu": 22.66208956869268,
+"q_under": 0.5182600227235838,
+"p_under": 0.5339478035855021,
+"ev": -0.035449129006834945,
+"bet_at": "-108",
+"alts": [
+{
+"line": 22.5,
+"bet_at": "+112"
+},
+{
+"line": 24.5,
+"bet_at": "-130"
+}
+],
+"key": "401910240:pr:4433627",
+"game_id": 401910240,
+"player_id": 4433627,
+"name": "Keyonte George",
+"market": "pr",
+"line": 23.5,
+"dec": 1.8064516129032258,
+"updated": "2027-01-02T05:06Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 14.00863620129081,
 "q_under": 0.5141838223374939,
 "p_under": 0.5296531575600126,
@@ -2513,8 +2509,15 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
 "started": true
 },
 {
@@ -2609,8 +2612,15 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
 "started": true
 },
 {
@@ -2769,7 +2779,9 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
+"flags": [
+"He's questionable: confirm he's active"
+],
 "wait": [],
 "started": true
 },
@@ -2804,6 +2816,38 @@
 "flags": [],
 "wait": [],
 "started": true
+},
+{
+"mu": 3.118207858780582,
+"q_under": 0.57225837591332,
+"p_under": 0.5873407274622087,
+"ev": -0.03855689835804066,
+"bet_at": "-133",
+"alts": [
+{
+"line": 2.5,
+"bet_at": "+159"
+},
+{
+"line": 4.5,
+"bet_at": "-260"
+}
+],
+"key": "401910240:tpm:4066354",
+"game_id": 401910240,
+"player_id": 4066354,
+"name": "Payton Pritchard",
+"market": "tpm",
+"line": 3.5,
+"dec": 1.6369426751592355,
+"updated": "2027-01-02T04:02Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
 },
 {
 "mu": 1.0619654053525283,
@@ -2868,6 +2912,38 @@
 "flags": [],
 "wait": [],
 "started": true
+},
+{
+"mu": 3.340868573559787,
+"q_under": 0.5363398589205042,
+"p_under": 0.5502042665940572,
+"ev": -0.03919553445515389,
+"bet_at": "-115",
+"alts": [
+{
+"line": 2.5,
+"bet_at": "+182"
+},
+{
+"line": 4.5,
+"bet_at": "-221"
+}
+],
+"key": "401910240:tpm:4251",
+"game_id": 401910240,
+"player_id": 4251,
+"name": "Paul George",
+"market": "tpm",
+"line": 3.5,
+"dec": 1.7462686567164178,
+"updated": "2027-01-01T22:18Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "BOS",
+"opp": "UTAH",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
 },
 {
 "mu": 0.6977706673501013,
@@ -3086,6 +3162,38 @@
 "started": true
 },
 {
+"mu": 12.304857822912053,
+"q_under": 0.47969543147208116,
+"p_under": 0.49060103345522865,
+"ev": -0.04215988706360119,
+"bet_at": "+110",
+"alts": [
+{
+"line": 10.5,
+"bet_at": "+139"
+},
+{
+"line": 12.5,
+"bet_at": "-114"
+}
+],
+"key": "401910240:pr:3133602",
+"game_id": 401910240,
+"player_id": 3133602,
+"name": "Svi Mykhailiuk",
+"market": "pr",
+"line": 11.5,
+"dec": 1.9523809523809523,
+"updated": "2027-01-01T22:08Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 14.188254231610504,
 "q_under": 0.48378005758079556,
 "p_under": 0.49498116964198824,
@@ -3246,38 +3354,6 @@
 "started": true
 },
 {
-"mu": 22.66208956869268,
-"q_under": 0.5132555673382821,
-"p_under": 0.5236857385458358,
-"ev": -0.04351613042454794,
-"bet_at": "-103",
-"alts": [
-{
-"line": 21.5,
-"bet_at": "+117"
-},
-{
-"line": 23.5,
-"bet_at": "-125"
-}
-],
-"key": "401910240:pr:4433627",
-"game_id": 401910240,
-"player_id": 4433627,
-"name": "Keyonte George",
-"market": "pr",
-"line": 22.5,
-"dec": 1.8264462809917354,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 0.5898165437549295,
 "q_under": 0.548456916819047,
 "p_under": 0.5612179729562485,
@@ -3333,9 +3409,48 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
+"started": true
+},
+{
+"mu": 2.2024385043254964,
+"q_under": 0.5856739393563204,
+"p_under": 0.598166441711801,
+"ev": -0.043650060257180545,
+"bet_at": "-139",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+186"
+},
+{
+"line": 3.5,
+"bet_at": "-315"
+}
+],
+"key": "401910240:tpm:3133602",
+"game_id": 401910240,
+"player_id": 3133602,
+"name": "Svi Mykhailiuk",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.5988023952095807,
+"updated": "2027-01-02T02:49Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
 "flags": [],
 "wait": [],
-"started": true
+"started": false
 },
 {
 "mu": 0.37417442275809193,
@@ -3398,38 +3513,6 @@
 "started": true
 },
 {
-"mu": 3.118207858780582,
-"q_under": 0.5856739393563204,
-"p_under": 0.5976566084468138,
-"ev": -0.04446518290239965,
-"bet_at": "-138",
-"alts": [
-{
-"line": 2.5,
-"bet_at": "+153"
-},
-{
-"line": 4.5,
-"bet_at": "-271"
-}
-],
-"key": "401910240:tpm:4066354",
-"game_id": 401910240,
-"player_id": 4066354,
-"name": "Payton Pritchard",
-"market": "tpm",
-"line": 3.5,
-"dec": 1.5988023952095807,
-"updated": "2027-01-02T04:02Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 19.110050750039164,
 "q_under": 0.49694600537503053,
 "p_under": 0.506876045578283,
@@ -3457,8 +3540,15 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
 "started": true
 },
 {
@@ -3622,6 +3712,38 @@
 "started": true
 },
 {
+"mu": 15.766986739581677,
+"q_under": 0.5162199424192044,
+"p_under": 0.5261851112261073,
+"ev": -0.046022115419333876,
+"bet_at": "-104",
+"alts": [
+{
+"line": 14.5,
+"bet_at": "+118"
+},
+{
+"line": 16.5,
+"bet_at": "-128"
+}
+],
+"key": "401910240:pr:5105839",
+"game_id": 401910240,
+"player_id": 5105839,
+"name": "Brice Sensabaugh",
+"market": "pr",
+"line": 15.5,
+"dec": 1.8130081300813008,
+"updated": "2027-01-02T05:09Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 15.486486774271304,
 "q_under": 0.47881355932203395,
 "p_under": 0.4886014119459088,
@@ -3686,38 +3808,6 @@
 "started": true
 },
 {
-"mu": 2.147045007300951,
-"q_under": 0.6090534979423868,
-"p_under": 0.6191500903815637,
-"ev": -0.04617418508786142,
-"bet_at": "-151",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+172"
-},
-{
-"line": 3.5,
-"bet_at": "-344"
-}
-],
-"key": "401910240:tpm:5105839",
-"game_id": 401910240,
-"player_id": 5105839,
-"name": "Brice Sensabaugh",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.5405405405405406,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 3.123144476701235,
 "q_under": 0.4143260606436796,
 "p_under": 0.4220133156175243,
@@ -3745,41 +3835,16 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
-"started": true
-},
-{
-"mu": 1.3874426885262534,
-"q_under": 0.5687832924663905,
-"p_under": 0.5797293301415556,
-"ev": -0.04625174718647318,
-"bet_at": "-129",
-"alts": [
-{
-"line": 0.5,
-"bet_at": "+299"
-},
-{
-"line": 2.5,
-"bet_at": "-372"
-}
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
 ],
-"key": "401910240:tpm:4432174",
-"game_id": 401910240,
-"player_id": 4432174,
-"name": "Cam Thomas",
-"market": "tpm",
-"line": 1.5,
-"dec": 1.6451612903225805,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
+"started": true
 },
 {
 "mu": 10.497305160188814,
@@ -3840,38 +3905,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 14.920230756378029,
-"q_under": 0.5101214574898785,
-"p_under": 0.5198939074206756,
-"ev": -0.0468611697287612,
-"bet_at": "-102",
-"alts": [
-{
-"line": 13.5,
-"bet_at": "+122"
-},
-{
-"line": 15.5,
-"bet_at": "-126"
-}
-],
-"key": "401910240:pr:4432174",
-"game_id": 401910240,
-"player_id": 4432174,
-"name": "Cam Thomas",
-"market": "pr",
-"line": 14.5,
-"dec": 1.8333333333333335,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 17.63388109149704,
@@ -4009,38 +4042,6 @@
 "started": true
 },
 {
-"mu": 3.340868573559787,
-"q_under": 0.5560047648269141,
-"p_under": 0.56539682751671,
-"ev": -0.04734507144444744,
-"bet_at": "-122",
-"alts": [
-{
-"line": 2.5,
-"bet_at": "+171"
-},
-{
-"line": 4.5,
-"bet_at": "-234"
-}
-],
-"key": "401910240:tpm:4251",
-"game_id": 401910240,
-"player_id": 4251,
-"name": "Paul George",
-"market": "tpm",
-"line": 3.5,
-"dec": 1.6849315068493151,
-"updated": "2027-01-01T22:18Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "BOS",
-"opp": "UTAH",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
-},
-{
 "mu": 29.94438361462917,
 "q_under": 0.5132555673382821,
 "p_under": 0.5215886817313182,
@@ -4103,6 +4104,38 @@
 "flags": [],
 "wait": [],
 "started": true
+},
+{
+"mu": 2.147045007300951,
+"q_under": 0.6109371399135115,
+"p_under": 0.6205984389663477,
+"ev": -0.047530738056995814,
+"bet_at": "-152",
+"alts": [
+{
+"line": 1.5,
+"bet_at": "+171"
+},
+{
+"line": 3.5,
+"bet_at": "-346"
+}
+],
+"key": "401910240:tpm:5105839",
+"game_id": 401910240,
+"player_id": 5105839,
+"name": "Brice Sensabaugh",
+"market": "tpm",
+"line": 2.5,
+"dec": 1.53475935828877,
+"updated": "2027-01-02T05:05Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
 },
 {
 "mu": 1.480606926489383,
@@ -4174,38 +4207,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 12.304857822912053,
-"q_under": 0.4979776735156123,
-"p_under": 0.5066794941275905,
-"ev": -0.04886480926925996,
-"bet_at": "+103",
-"alts": [
-{
-"line": 10.5,
-"bet_at": "+130"
-},
-{
-"line": 12.5,
-"bet_at": "-121"
-}
-],
-"key": "401910240:pr:3133602",
-"game_id": 401910240,
-"player_id": 3133602,
-"name": "Svi Mykhailiuk",
-"market": "pr",
-"line": 11.5,
-"dec": 1.8771929824561404,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 1.5121339183239781,
@@ -4304,6 +4305,38 @@
 "started": true
 },
 {
+"mu": 14.920230756378029,
+"q_under": 0.4747311393223903,
+"p_under": 0.4820791037298505,
+"ev": -0.04988293148388678,
+"bet_at": "+114",
+"alts": [
+{
+"line": 12.5,
+"bet_at": "+142"
+},
+{
+"line": 14.5,
+"bet_at": "-109"
+}
+],
+"key": "401910240:pr:4432174",
+"game_id": 401910240,
+"player_id": 4432174,
+"name": "Cam Thomas",
+"market": "pr",
+"line": 13.5,
+"dec": 1.970873786407767,
+"updated": "2027-01-02T04:49Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 16.06767637128264,
 "q_under": 0.5264701091382962,
 "p_under": 0.5332105139863543,
@@ -4334,38 +4367,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 2.2024385043254964,
-"q_under": 0.6076047308500054,
-"p_under": 0.6150496338109877,
-"ev": -0.05068426085695388,
-"bet_at": "-148",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+174"
-},
-{
-"line": 3.5,
-"bet_at": "-336"
-}
-],
-"key": "401910240:tpm:3133602",
-"game_id": 401910240,
-"player_id": 3133602,
-"name": "Svi Mykhailiuk",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.5434782608695652,
-"updated": "2027-01-02T02:49Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 31.36282318960915,
@@ -4616,6 +4617,38 @@
 "started": true
 },
 {
+"mu": 1.3874426885262534,
+"q_under": 0.5946385773885257,
+"p_under": 0.5996901270901331,
+"ev": -0.055660374582204186,
+"bet_at": "-139",
+"alts": [
+{
+"line": 0.5,
+"bet_at": "+275"
+},
+{
+"line": 2.5,
+"bet_at": "-400"
+}
+],
+"key": "401910240:tpm:4432174",
+"game_id": 401910240,
+"player_id": 4432174,
+"name": "Cam Thomas",
+"market": "tpm",
+"line": 1.5,
+"dec": 1.5747126436781609,
+"updated": "2027-01-01T22:08Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 1.5082493197821005,
 "q_under": 0.5566882639050919,
 "p_under": 0.5619886018479536,
@@ -4646,6 +4679,38 @@
 "flags": [],
 "wait": [],
 "started": true
+},
+{
+"mu": 28.60878888954391,
+"q_under": 0.5182600227235838,
+"p_under": 0.5222292178212307,
+"ev": -0.056618187161647904,
+"bet_at": "-103",
+"alts": [
+{
+"line": 26.5,
+"bet_at": "+117"
+},
+{
+"line": 28.5,
+"bet_at": "-124"
+}
+],
+"key": "401910240:pr:4066336",
+"game_id": 401910240,
+"player_id": 4066336,
+"name": "Lauri Markkanen",
+"market": "pr",
+"line": 27.5,
+"dec": 1.8064516129032258,
+"updated": "2027-01-01T11:24Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
 },
 {
 "mu": 23.339709346880287,
@@ -5148,29 +5213,29 @@
 "started": true
 },
 {
-"mu": 28.60878888954391,
-"q_under": 0.5203045685279188,
-"p_under": 0.5181945796959002,
-"ev": -0.06724975654737964,
-"bet_at": "-101",
+"mu": 3.830942675405873,
+"q_under": 0.5162199424192044,
+"p_under": 0.5155688886663798,
+"ev": -0.06526941323087232,
+"bet_at": "-100",
 "alts": [
 {
-"line": 25.5,
-"bet_at": "+120"
+"line": 2.5,
+"bet_at": "+205"
 },
 {
-"line": 27.5,
-"bet_at": "-122"
+"line": 4.5,
+"bet_at": "-188"
 }
 ],
-"key": "401910240:pr:4066336",
+"key": "401910240:tpm:4066336",
 "game_id": 401910240,
 "player_id": 4066336,
 "name": "Lauri Markkanen",
-"market": "pr",
-"line": 26.5,
-"dec": 1.8,
-"updated": "2027-01-02T04:03Z",
+"market": "tpm",
+"line": 3.5,
+"dec": 1.8130081300813008,
+"updated": "2027-01-01T22:08Z",
 "start": "2027-01-02T02:30:00+00:00",
 "team": "UTAH",
 "opp": "BOS",
@@ -5304,28 +5369,28 @@
 "started": true
 },
 {
-"mu": 3.830942675405873,
-"q_under": 0.5343073571442848,
-"p_under": 0.5296182967196288,
-"ev": -0.07217245762651503,
-"bet_at": "-106",
+"mu": 2.530055306004263,
+"q_under": 0.5941305026537621,
+"p_under": 0.5880919554803636,
+"ev": -0.07197049799919497,
+"bet_at": "-133",
 "alts": [
 {
-"line": 2.5,
-"bet_at": "+194"
+"line": 1.5,
+"bet_at": "+189"
 },
 {
-"line": 4.5,
-"bet_at": "-198"
+"line": 3.5,
+"bet_at": "-289"
 }
 ],
-"key": "401910240:tpm:4066336",
+"key": "401910240:tpm:4433627",
 "game_id": 401910240,
-"player_id": 4066336,
-"name": "Lauri Markkanen",
+"player_id": 4433627,
+"name": "Keyonte George",
 "market": "tpm",
-"line": 3.5,
-"dec": 1.7518796992481203,
+"line": 2.5,
+"dec": 1.5780346820809248,
 "updated": "2027-01-01T22:08Z",
 "start": "2027-01-02T02:30:00+00:00",
 "team": "UTAH",
@@ -5400,6 +5465,38 @@
 "started": true
 },
 {
+"mu": 19.305185377597287,
+"q_under": 0.5,
+"p_under": 0.4957540107741232,
+"ev": -0.07315554507446542,
+"bet_at": "+108",
+"alts": [
+{
+"line": 15.5,
+"bet_at": "+133"
+},
+{
+"line": 17.5,
+"bet_at": "-114"
+}
+],
+"key": "401910240:pr:4277961",
+"game_id": 401910240,
+"player_id": 4277961,
+"name": "Jaren Jackson Jr.",
+"market": "pr",
+"line": 16.5,
+"dec": 1.8695652173913042,
+"updated": "2027-01-02T04:49Z",
+"start": "2027-01-02T02:30:00+00:00",
+"team": "UTAH",
+"opp": "BOS",
+"game": "BOS @ UTAH",
+"flags": [],
+"wait": [],
+"started": false
+},
+{
 "mu": 1.5912936154966408,
 "q_under": 0.5872859430824195,
 "p_under": 0.5803291557514659,
@@ -5430,38 +5527,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 2.530055306004263,
-"q_under": 0.6095030038230475,
-"p_under": 0.6001017045722777,
-"ev": -0.07726297038886332,
-"bet_at": "-140",
-"alts": [
-{
-"line": 1.5,
-"bet_at": "+180"
-},
-{
-"line": 3.5,
-"bet_at": "-303"
-}
-],
-"key": "401910240:tpm:4433627",
-"game_id": 401910240,
-"player_id": 4433627,
-"name": "Keyonte George",
-"market": "tpm",
-"line": 2.5,
-"dec": 1.5376344086021505,
-"updated": "2027-01-01T22:08Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 1.7526432603549675,
@@ -5522,38 +5587,6 @@
 "flags": [],
 "wait": [],
 "started": true
-},
-{
-"mu": 19.305185377597287,
-"q_under": 0.4747311393223903,
-"p_under": 0.4670428401833189,
-"ev": -0.07951750915326472,
-"bet_at": "+121",
-"alts": [
-{
-"line": 14.5,
-"bet_at": "+150"
-},
-{
-"line": 16.5,
-"bet_at": "-102"
-}
-],
-"key": "401910240:pr:4277961",
-"game_id": 401910240,
-"player_id": 4277961,
-"name": "Jaren Jackson Jr.",
-"market": "pr",
-"line": 15.5,
-"dec": 1.970873786407767,
-"updated": "2027-01-02T04:33Z",
-"start": "2027-01-02T02:30:00+00:00",
-"team": "UTAH",
-"opp": "BOS",
-"game": "BOS @ UTAH",
-"flags": [],
-"wait": [],
-"started": false
 },
 {
 "mu": 2.3457714008787907,
@@ -5622,8 +5655,15 @@
 "team": "DET",
 "opp": "ORL",
 "game": "ORL @ DET",
-"flags": [],
-"wait": [],
+"flags": [
+"Waiting on teammate: Paul Reed (questionable)"
+],
+"wait": [
+[
+4278562,
+"Paul Reed"
+]
+],
 "started": true
 },
 {
