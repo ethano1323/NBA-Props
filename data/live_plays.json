@@ -1984,7 +1984,7 @@
 "updated": "2027-01-01T07:42Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2027-01-01T19:27-06:00",
 "line": 2.5,
@@ -2046,7 +2046,7 @@
 "updated": "2027-01-01T08:33Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2027-01-01T19:27-06:00",
 "line": 18.5,
@@ -2108,7 +2108,7 @@
 "updated": "2027-01-01T07:42Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2027-01-01T19:27-06:00",
 "line": 12.5,
@@ -2321,7 +2321,7 @@
 "updated": "2027-01-01T22:54Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2027-01-01T19:27-06:00",
 "line": 0.5,
@@ -2375,7 +2375,7 @@
 "updated": "2027-01-01T22:50Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2027-01-01T19:27-06:00",
 "line": 0.5,
@@ -2429,7 +2429,7 @@
 "updated": "2027-01-01T22:50Z"
 },
 "result": null,
-"counted": null,
+"counted": false,
 "last": {
 "ts": "2027-01-01T19:27-06:00",
 "line": 0.5,
