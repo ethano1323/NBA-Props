@@ -1986,46 +1986,31 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T17:49-06:00",
+"ts": "2027-01-01T18:14-06:00",
 "line": 2.5,
-"dec": 1.6289308176100628,
-"price": "-159",
-"ev": 0.01695190930250612,
-"mu": 1.657080785588512,
-"p_under": 0.6243063844752837,
-"q_under": 0.5756811219056669,
-"bet_at": "-154",
+"dec": 1.6329113924050633,
+"price": "-158",
+"ev": -0.06661323200314107,
+"mu": 2.5285990573792625,
+"p_under": 0.5716089509438128,
+"q_under": 0.5728618257673587,
+"bet_at": "-125",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "+182"
+"bet_at": "+202"
 },
 {
 "line": 3.5,
-"bet_at": "-394"
+"bet_at": "-272"
 }
 ],
 "updated": "2027-01-01T07:42Z"
 },
 "ok": false,
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
+"flags": [],
 "start": "2027-01-02T01:30:00+00:00",
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
+"wait": [],
 "status": "faded"
 },
 "401910239:pr:4278594": {
@@ -2063,47 +2048,32 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T17:49-06:00",
+"ts": "2027-01-01T18:14-06:00",
 "line": 18.5,
 "dec": 1.9523809523809523,
 "price": "-105",
-"ev": 0.04682129639954513,
-"mu": 12.731458982706954,
-"p_under": 0.5361767615704988,
-"q_under": 0.47969543147208116,
-"bet_at": "-109",
+"ev": -0.035061278204779,
+"mu": 18.58076723691878,
+"p_under": 0.4942369062853571,
+"q_under": 0.47881355932203395,
+"bet_at": "+108",
 "alts": [
 {
 "line": 17.5,
-"bet_at": "+116"
+"bet_at": "+133"
 },
 {
 "line": 19.5,
-"bet_at": "-136"
+"bet_at": "-112"
 }
 ],
-"updated": "2027-01-02T02:15Z"
+"updated": "2027-01-02T02:58Z"
 },
-"ok": true,
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
+"ok": false,
+"flags": [],
 "start": "2027-01-02T01:30:00+00:00",
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
-"status": "pending"
+"wait": [],
+"status": "faded"
 },
 "401910239:pr:4432582": {
 "key": "401910239:pr:4432582",
@@ -2140,46 +2110,31 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T17:49-06:00",
+"ts": "2027-01-01T18:14-06:00",
 "line": 14.5,
-"dec": 1.8064516129032258,
-"price": "-124",
-"ev": 0.016732324674464394,
-"mu": 10.156878658247496,
-"p_under": 0.5628339654447928,
-"q_under": 0.5182600227235838,
-"bet_at": "-120",
+"dec": 1.8333333333333335,
+"price": "-120",
+"ev": -0.06020947093340856,
+"mu": 16.020839640221524,
+"p_under": 0.5126130158545044,
+"q_under": 0.5101214574898785,
+"bet_at": "+101",
 "alts": [
 {
 "line": 13.5,
-"bet_at": "+106"
+"bet_at": "+125"
 },
 {
 "line": 15.5,
-"bet_at": "-153"
+"bet_at": "-122"
 }
 ],
 "updated": "2027-01-02T01:45Z"
 },
 "ok": false,
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
+"flags": [],
 "start": "2027-01-02T01:30:00+00:00",
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
+"wait": [],
 "status": "faded"
 },
 "401910235:blk:5160992": {
@@ -2286,13 +2241,13 @@
 "result": null,
 "counted": true,
 "last": {
-"ts": "2027-01-01T17:49-06:00",
+"ts": "2027-01-01T18:14-06:00",
 "line": 1.5,
 "dec": 1.7462686567164178,
 "price": "-134",
-"ev": 0.032999473387206546,
+"ev": 0.03299947338720677,
 "mu": 1.273207163996154,
-"p_under": 0.5915467069824174,
+"p_under": 0.5915467069824176,
 "q_under": 0.5351054952914531,
 "bet_at": "-135",
 "alts": [
@@ -2368,38 +2323,27 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T17:49-06:00",
+"ts": "2027-01-01T18:14-06:00",
 "line": 0.5,
-"dec": 2.16,
-"price": "+116",
-"ev": -0.00404176933394651,
-"mu": 0.7629023719713754,
-"p_under": 0.4610917734565062,
-"q_under": 0.4329742261011864,
+"dec": 2.12,
+"price": "+112",
+"ev": -0.022937282912426582,
+"mu": 0.7823602312379709,
+"p_under": 0.46087864013564783,
+"q_under": 0.44080158617759524,
 "bet_at": "+123",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "-351"
+"bet_at": "-348"
 }
 ],
 "updated": "2027-01-01T22:54Z"
 },
 "ok": false,
-"flags": [
-"Waiting on teammates: Tari Eason, Marcus Smart (questionable)"
-],
+"flags": [],
 "start": "2027-01-02T01:30:00+00:00",
-"wait": [
-[
-4433192,
-"Tari Eason"
-],
-[
-2990992,
-"Marcus Smart"
-]
-],
+"wait": [],
 "status": "faded"
 },
 "401910239:blk:4873153": {
@@ -2433,42 +2377,27 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T17:49-06:00",
+"ts": "2027-01-01T18:14-06:00",
 "line": 0.5,
 "dec": 1.7407407407407407,
 "price": "-135",
-"ev": 0.024238849772880933,
-"mu": 0.47410578245075025,
-"p_under": 0.5883925307205912,
+"ev": -0.008920400218192404,
+"mu": 0.538977192450235,
+"p_under": 0.5693435998746554,
 "q_under": 0.5371282253299192,
-"bet_at": "-133",
+"bet_at": "-124",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "-652"
+"bet_at": "-581"
 }
 ],
 "updated": "2027-01-01T22:50Z"
 },
 "ok": false,
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
+"flags": [],
 "start": "2027-01-02T01:30:00+00:00",
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
+"wait": [],
 "status": "faded"
 },
 "401910239:blk:5211175": {
@@ -2502,42 +2431,27 @@
 "result": null,
 "counted": null,
 "last": {
-"ts": "2027-01-01T17:49-06:00",
+"ts": "2027-01-01T18:14-06:00",
 "line": 0.5,
-"dec": 1.9090909090909092,
-"price": "-110",
-"ev": 0.0014523781468822605,
-"mu": 0.6173073787994194,
-"p_under": 0.5245702933150336,
-"q_under": 0.4898785425101214,
-"bet_at": "-104",
+"dec": 1.900900900900901,
+"price": "-111",
+"ev": -0.03935545048701872,
+"mu": 0.6977706673501013,
+"p_under": 0.505362772492611,
+"q_under": 0.49095295536791317,
+"bet_at": "+104",
 "alts": [
 {
 "line": 1.5,
-"bet_at": "-474"
+"bet_at": "-424"
 }
 ],
 "updated": "2027-01-01T22:50Z"
 },
 "ok": false,
-"flags": [
-"Waiting on teammates: Caleb Martin, Daniel Gafford, Cooper Flagg (questionable)"
-],
+"flags": [],
 "start": "2027-01-02T01:30:00+00:00",
-"wait": [
-[
-3138160,
-"Caleb Martin"
-],
-[
-4278049,
-"Daniel Gafford"
-],
-[
-5041939,
-"Cooper Flagg"
-]
-],
+"wait": [],
 "status": "faded"
 }
 }
